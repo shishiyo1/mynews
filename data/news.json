@@ -1,230 +1,230 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-04T20:25:41.853Z",
+  "updatedAt": "2026-12-05T02:46:54.540Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "『第10回 ももいろ歌合戦』第1弾出場者発表！初のチーム分けについて「すでにグループ内でも火花が散っています」（ももいろクローバーＺ）",
-          "description": "『第10回 ももいろ歌合戦』が、12月31日11時30分からABEMAにて全編無料で生放送されることが決定。このたび、第1弾出場者が発表された。【動画】『第10回 ももいろ歌合戦』予告■第1弾出場者",
-          "url": "https://news.yahoo.co.jp/articles/b3fc7fa2a4f80f44d709a5e82ffafb4ed10b2aeb",
+          "title": "U-17日本代表のW杯ラウンド16スタメン発表!! コロンビアと大会初戦のリベンジマッチ",
+          "description": "U-17日本代表は4日にU-17ワールドカップ決勝トーナメント2回戦(ラウンド16)のコロンビア戦を行う。現地時間4日午後7時(日本時間5日午前1時)のキックオフを前に先発メンバーが発表された。ラウンド32の韓国戦か...",
+          "url": "https://web.gekisaka.jp/news/japan/detail/?464554-464554-fl",
+          "source": {
+            "name": "ゲキサカ"
+          },
+          "publishedAt": "2026-12-04T14:33:00Z",
+          "image": "https://f.image.geki.jp/data/image/news/2560/465000/464554/news_464554_1.jpeg?time=20261204233341",
+          "language": "ja"
+        },
+        {
+          "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+          "description": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。",
+          "url": "https://gigazine.net/news/20261204-winhance/",
+          "source": {
+            "name": "GIGAZINE"
+          },
+          "publishedAt": "2026-12-04T14:00:00Z",
+          "image": "https://i.gzn.jp/img/2026/12/04/winhance/00.png",
+          "language": "ja"
+        },
+        {
+          "title": "【速報】カナダ・11月雇用者数は2.39万人増、失業率は6.4％｜FX・為替ニュース",
+          "description": "日本時間4日22時30分に発表されたカナダ・11月雇用統計によると、雇用者数は前月比2.39万人増となり、市場予想の1.92万人増を上回った。前回の0.47万人減から増加に転じた。失業率は6.4％となり",
+          "url": "https://zai.diamond.jp/articles/-/500254",
+          "source": {
+            "name": "ザイFX！"
+          },
+          "publishedAt": "2026-12-04T13:31:00Z",
+          "image": "https://zai.diamond.jp/mwimgs/2/0/-/img_20903e52d98f817a93e14de3f3fd2d8645923.png",
+          "language": "ja"
+        },
+        {
+          "title": "『ミュージックステーション SUPER LIVE 2026』第2弾出演アーティスト解禁！衝撃コラボも",
+          "description": "12月25日（金）、今年も年末の大型音楽プログラム『ミュージックステーション SUPER LIVE 2026』が6時間40分、生放送される。豪華アーティストがクリスマスの幕張メッセに大集結。第1弾では54組の豪華アーティストが解禁された。今回は第2弾解禁として、新た",
+          "url": "https://post.tv-asahi.co.jp/post-911202/",
+          "source": {
+            "name": "テレ朝POST"
+          },
+          "publishedAt": "2026-12-04T12:56:15Z",
+          "image": "https://post.tv-asahi.co.jp/wp-content/uploads/2026/12/mste021204_01.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "「MステSUPER LIVE」第2弾出演者解禁 中島健人×渡辺直美コラボ曲テレビ初披露・Snow Man＆M!LKはそれぞれ中継で登場",
+          "description": "【モデルプレス＝2026/12/04】テレビ朝日では12月25日に「ミュージックステーション」の年末大型音楽プログラム「ミュージックステーション SUPER LIVE 2026」（午後4時30分～よ",
+          "url": "https://news.yahoo.co.jp/articles/29787dfaa646e7ebd4ff746637f0ee584683034a",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-04T08:01:48Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000039-mnet-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-04T12:54:06Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-04888364-mdpr-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "プレステ独自ワイヤレス「PS Link」、JBLなどパートナーに提供へ",
-          "description": "米Sony Interactive Entertainmentは、プレイステーション独自のワイヤレス技術「PlayStation Link」(PS Link)を、傘下のAudezeのほか、JBL、Razerといったパートナー企業にも提供すると発表した。",
-          "url": "https://av.watch.impress.co.jp/docs/news/2162032.html",
-          "source": {
-            "name": "AV Watch"
-          },
-          "publishedAt": "2026-12-04T07:30:00Z",
-          "image": "https://av.watch.impress.co.jp/img/avw/list/2162/032/97d137e2dd1dfb98c9d093bd3b09875a3feb8338.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "年間王者・細野勇策が29年ぶり“3冠”へ首位ターン 今平周吾と米澤蓮が並走",
-          "description": "◇国内男子◇ゴルフ日本シリーズJTカップ 2日目（4日）◇東京よみうりCC（東京）◇7002yd（パー70）◇晴れ（観衆1123人）【画像】年間王者への軌跡 ポイントランク推移をグラフで見る11位か",
-          "url": "https://news.yahoo.co.jp/articles/d141311570f32b418b7bd822e70de7360b7cb56a",
+          "title": "FC東京が多摩川クラシコ制しリーグ3戦ぶり勝利で首位堅持…俵積田＆ヒアン演出で仕上げはエースの長倉（サッカーキング）",
+          "description": "2026/27明治安田J1リーグ第18節が4日に行われ、FC東京と川崎フロンターレが対戦した。【ゴール動画】仕上げはエース長倉！ FC東京の多摩川クラシコ決勝点 現在16戦無敗でリーグ首位も直近2試",
+          "url": "https://news.yahoo.co.jp/articles/75960b59e4a76a366d0e0871132616ba3037f708",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-04T06:27:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000005-gdo-000-3-view.jpg?exp=10800",
+          "publishedAt": "2026-12-04T11:29:37Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-02234515-soccerk-000-2-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "『第10回ももいろ歌合戦』第1弾出場者67組発表 初出場は32組【一覧あり】",
-          "description": "12月31日の大みそかに東京・有明アリーナで開催される『第10回 ももいろ歌合戦』の第1弾出場者が4日、発表された。「ABEMA（アベマ）」では、開催日の午前11時30分から全編無料生放送されること",
-          "url": "https://news.yahoo.co.jp/articles/338c75d5c64ccb49f8dc19186baab7c8b9351a66",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-04T06:15:02Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000487-oric-000-5-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "原宿発「Zolita TOKYO」のアイウェアがオンラインで購入可能に！",
-          "description": "株式会社インターメスティックのプレスリリース（2026年12月4日 14時32分）原宿発「Zolita TOKYO」のアイウェアがオンラインで購入可能に！",
-          "url": "https://prtimes.jp/main/html/rd/p/000001067.000002864.html",
+          "title": "オフィシャルコラボが実現！RED HOT CHILI PEPPERS × JOURNAL STANDARD ファンにはたまらない90s復刻デザインや別注デザインをローンチ",
+          "description": "株式会社ベイクルーズのプレスリリース（2026年12月4日 19時31分）オフィシャルコラボが実現！RED HOT CHILI PEPPERS × JOURNAL STANDARD ファンにはたまらない90s復刻デザインや別注デザインをローンチ",
+          "url": "https://prtimes.jp/main/html/rd/p/000002835.000011498.html",
           "source": {
             "name": "PR TIMES"
           },
-          "publishedAt": "2026-12-04T05:32:22Z",
-          "image": "https://prcdn.freetls.fastly.net/release_image/2864/1067/2864-1067-de98db190a883c705ddb37d269e1610a-2400x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+          "publishedAt": "2026-12-04T10:31:20Z",
+          "image": "https://prcdn.freetls.fastly.net/release_image/11498/2835/11498-2835-b5f39bcdbc9469a8a49aebfc5bf8ac2e-1145x1374.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
           "language": "ja"
         },
         {
-          "title": "高速道路の深夜割引の変更日時について",
-          "description": "NEXCO東日本からのプレスリリースです。「高速道路の深夜割引の変更日時について」。【NEXCO東日本オフィシャルサイト】NEXCO東日本（東日本高速道路株式会社）は関東以北、長野、新潟から北海道までの高速道路を管理しています。",
-          "url": "https://www.e-nexco.co.jp/pressroom/head_office/2026/1204/00016904.html",
+          "title": "【ステイヤーズS予想】器用さが求められる舞台で大型馬は苦戦!? 有力馬が該当した消去法データとは",
+          "description": "今週の土曜日は、中山競馬場でステイヤーズステークス(GII・芝3600m)が行われます。【写真】ショウナンラプンタのこれまでの軌跡 過去10年のステイヤーズSは、すべて中山芝3600mで開催されてい",
+          "url": "https://news.yahoo.co.jp/articles/696d4c108ecedd064025098b487a37af654e46e1",
           "source": {
-            "name": "NEXCO 東日本"
+            "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-04T05:23:12Z",
-          "image": "https://www.e-nexco.co.jp/images/common/og_image.jpg",
+          "publishedAt": "2026-12-04T09:45:02Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-00000009-kiba-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "ゲーミングキーボードは、ロジクールの「G512」「G715」の“タクタイル”採用モデルが1位、2位！ ソフマップ・ドットコム販売ランキング（11月1日～15日）",
-          "description": "ゲーミングキーボードは、ロジクールの「G512」「G715」の“タクタイル”採用モデルが1位、2位！ ソフマップ・ドットコムの協力のもと、2026年11月1日～15日の期間で売れたゲーミングキーボードを紹介しよう。",
-          "url": "https://ascii.jp/elem/000/004/455/4455150/",
+          "title": "ロシア核開発拠点で事故 5人死亡",
+          "description": "ロシア国営原子力企業ロスアトム傘下の「ロシア核センター・全ロシア実験物理学研究所」は4日、中部ニジニーノブゴロド州の閉鎖都市サロフの施設内で3日に事故が発生したとSNSで発表した。",
+          "url": "https://news.yahoo.co.jp/pickup/6605051",
           "source": {
-            "name": "ASCII.jp"
+            "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-04T04:01:49Z",
-          "image": "https://ascii.jp/img/2026/11/26/4557130/xl/6d8070c5cca2e910.jpg",
+          "publishedAt": "2026-12-04T09:39:07Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/27083ad6016e670f5da3bcd38af222ae79650f8ce0f29b4e8ff4c6197db22525.jpg",
           "language": "ja"
         },
         {
-          "title": "iFi audioから、LDACやaptX AdaptiveをサポートするBluetoothトランスミッター「UP Play」「UP Play Max」が発表。iPhoneでLDACが使える",
-          "description": "エミライから、iFi audioのBluetoothトランスミッターの新製品として「UP Play」「UP Play Max」が発表された。発売は12月11日で、価格はオープン。それぞれの想定市場価格はUP Playは10,780円前後、UP Play Maxは16,500円前後。\n新製品2モデルは、スマートフォンやPCのUSB Type-C端子に挿して使う、Bluetoothトランスミッター。\nBluetoothコーデックはともに、LDAC、aptX Adaptive、aptX HD、aptX、AAC、SBCをサポートしており、UP Play MaxはさらにaptX Losslessに対応するのが違い。主にiPhoneでLDACやaptX 、aptX Adaptiveが使えるようになるのは福音だろう。流行りの音楽ストリーミングサービスを、高音質Bluetoothコーデックで楽しめる...",
-          "url": "https://online.stereosound.co.jp/_ct/17880171",
+          "title": "妻の遺体をセメント工場に運び遺棄疑いで逮捕の55歳夫 “行方不明当日”仕事に遅刻 娘とともに行方不明届を提出も 三重・いなべ市",
+          "description": "三重県いなべ市で、妻の遺体をセメント製造工場に運び込んで遺棄したとして夫が逮捕された事件。夫婦の間に何があったのでしょうか。けさ送検された三重県いなべ市の無職・片山明宏容疑者（55）。警察によります",
+          "url": "https://news.yahoo.co.jp/articles/16c351b425060d297087a0f3c988150fc3298c2d",
           "source": {
-            "name": "Stereo Sound ONLINE"
+            "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-04T03:56:33Z",
-          "image": "https://d1uzk9o9cg136f.cloudfront.net/f/16783364/rc/2026/12/04/29279945c3254174faf67852fc0cd3d577967d54_xlarge.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "【卓球】日本と中国が破竹の8連勝 首位突破の日本は4日GL最終・オーストラリア戦へ＜混合団体W杯＞",
-          "description": "◇卓球混合団体ワールドカップ2026(11月29日～12月6日、 中国・成都市)",
-          "url": "https://news.ntv.co.jp/category/sports/c66d2e90b6e24ab3b91d470c7b20f988",
-          "source": {
-            "name": "日テレNEWS NNN"
-          },
-          "publishedAt": "2026-12-04T03:54:00Z",
-          "image": "https://news.ntv.co.jp/gimage/n24/articles/d1cfab12f18b498892962e342e1dcd71/990b62af-0dc5-4b47-8b7e-974ec51480d2.jpg?w=1200",
-          "language": "ja"
-        },
-        {
-          "title": "「GTA 6」の海賊版が急拡散 円滑プレイの保証なし 削除も相次ぐ",
-          "description": "「グランド・セフト・オートVI」（GTA 6）の世界では犯罪が日常茶飯事だが、現実でもゲームそのものを「盗む」プレイヤーが現れた。",
-          "url": "https://japan.cnet.com/article/35255832/",
-          "source": {
-            "name": "CNET Japan"
-          },
-          "publishedAt": "2026-12-04T03:33:00Z",
-          "image": "https://japan.cnet.com/storage/2026/12/04/36495889ad9e3a7be5a4f53f802478ad/Grand-Theft-Auto-VI-box-art_1280x960.jpg",
+          "publishedAt": "2026-12-04T09:27:01Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261204-07340827-jnn-000-2-thumb.jpg?exp=10800",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Ninja Van ends consumer-to-consumer deliveries, pick-up and drop-off services in S'pore",
-          "description": "Ninja Van will cease pick-up and drop-off services in Singapore on Dec 23, while continuing doorstep deliveries for online retail orders. Read more at straitstimes.com.",
-          "url": "https://www.straitstimes.com/business/ninja-van-to-end-pick-up-drop-off-services-and-consumer-to-consumer-deliveries-in-singapore",
+          "title": "Hero drags unconscious biker out of path of speeding train",
+          "description": "Heart-pounding footage shows the moment a hero granddad pulled an unconscious man out of the path of a speeding train with milliseconds to spare.",
+          "url": "https://nypost.com/2026/12/04/world-news/hero-drags-unconscious-biker-out-of-path-of-speeding-train/",
           "source": {
-            "name": "The Straits Times"
+            "name": "New York Post"
           },
-          "publishedAt": "2026-12-04T08:25:00Z",
-          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/70f50f65d7e56ba0adddd963c99f566b0c7cf5d95625871ea5632849b09d925a?t=og",
+          "publishedAt": "2026-12-04T14:45:00Z",
+          "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/dramatic-surveillance-footage-captured-moment-150972527.jpg?quality=75&strip=all&w=1200",
           "language": "en"
         },
         {
-          "title": "KUTRRH, doctors' union reach deal to avert strike",
-          "description": "KUTRRH and KMPDU have signed a return-to-work deal, averting a doctors' strike and ensuring continued healthcare services",
-          "url": "https://www.the-star.co.ke/news/2026-12-04-kutrrh-doctors-union-reach-deal-to-avert-strike",
+          "title": "Is this the start of a new and uncharted era of warfare?",
+          "description": "Trump has reportedly refused to support embattled Netanyahu’s Iran war plan as smaller foes rattle US and its allies",
+          "url": "https://www.opendemocracy.net/new-era-warfare-donald-trump-netanyahu-israel-iran-war-saudi-arabia-yemen/",
           "source": {
-            "name": "The Star, Kenya"
+            "name": "openDemocracy"
           },
-          "publishedAt": "2026-12-04T08:25:00Z",
-          "image": "https://cdn.radioafrica.digital/image/2026/12/46d5d616-f6fa-4432-a785-72d78b8afb68.webp?1796388565035",
+          "publishedAt": "2026-12-04T14:43:30Z",
+          "image": "https://storage.ghost.io/c/3f/80/3f804bea-4b2d-4ddf-9ff0-6ec7d0afa5fa/content/images/size/w1200/2026/12/GettyImages-2302225196.jpg",
           "language": "en"
         },
         {
-          "title": "Oil Slips as U.S. Stockpile Build Offsets Gulf Shipping Attacks; Brent Holds Weekly Gain",
-          "description": "Oil futures fell Friday, with Brent down 0.85% to $92.15 a barrel and WTI down 0.76% to $83.72, after U.S. crude stockpiles rose 3.3 million barrels,…",
-          "url": "https://finance.biggo.com/news/9c41239e-54de-455a-a0d7-ef02a1c8ddeb",
+          "title": "'I need my best friend': Woman's plea to West Cork court as she offers to stand surety for partner",
+          "description": "When Judge Carroll raised concerns about her independence, Rowena O’Connell said she had lived with Mr Mulders for 23 years and missed him while he was in custody.",
+          "url": "https://www.irishexaminer.com/news/munster/arid-41946543.html",
           "source": {
-            "name": "finance.biggo.com"
+            "name": "Irish Examiner"
           },
-          "publishedAt": "2026-12-04T08:25:00Z",
-          "image": "https://img.biggo.com/az5asGy2jSN-uvsvZrLqMOhpp0i2-3nRl8VYZk8xsX0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTIvOWM0MTIzOWUtNTRkZS00NTVhLWEwZDctZWYwMmExYzhkZGViXzE3OTYzNzI3NjBfZGVmYXVsdC53ZWJw.jpg",
+          "publishedAt": "2026-12-04T14:43:00Z",
+          "image": "https://www.irishexaminer.com/cms_media/module_img/10626/5313231_3_org_dan_20cloncourt_202.jpg",
           "language": "en"
         },
         {
-          "title": "McKibbin tied fourth in Australia as McIlroy fights back",
-          "description": "Rory McIlroy carded a two-under 69 at Kingston Heath on Friday to make up for a scrappy opening round of even par at the Australian Open with Tom McKibbin just three shots off the lead.",
-          "url": "https://www.rte.ie/sport/golf/2026/1204/1601676-mckibbin-tied-fourth-in-australia-as-mcilroy-fights-back/",
+          "title": "‘Education can transform San community’",
+          "description": "Zebaldt Ngaruka \nBORN and raised in Namibia’s marginalised San community, Petrus Askoek has turned his personal educational journey into a missi",
+          "url": "https://neweralive.na/education-can-transform-san-community/",
           "source": {
-            "name": "RTE.ie"
+            "name": "New Era"
           },
-          "publishedAt": "2026-12-04T08:24:53Z",
-          "image": "https://www.rte.ie/images/00257372-1600.jpg",
+          "publishedAt": "2026-12-04T14:41:49Z",
+          "image": "https://neweralive.na/wp-content/uploads/2026/12/San-2.jpg",
           "language": "en"
         },
         {
-          "title": "Strong winds expected at Lüderitz ‘could damage buildings’",
-          "description": "Strong south-easterly winds of up to 64 kilometres per hour are expected at Lüderitz and surrounding areas on Friday.",
-          "url": "https://www.namibian.com.na/strong-winds-expected-at-luderitz-could-damage-buildings/",
+          "title": "Delhi bizman kidnapped for third time in 4 yrs, Rs 14 cr ransom sought",
+          "description": "A Greater Kailash-based businessman was allegedly extorted of Rs 3.25 crore in 2022 and Rs 5 crore in 2024 by a gang posing as police. He was kidnapped again last month, with kidnappers demanding Rs 14 crore. Police have arrested nine people, uncovering a syndicate that used impersonation, false allegations, and insider information to target the victim three times over four years.",
+          "url": "https://m.rediff.com/news/report/delhi-bizman-kidnapped-for-third-time-in-4-yrs-rs-14-cr-ransom-sought/20261204.htm",
           "source": {
-            "name": "The Namibian"
+            "name": "Rediff.com"
           },
-          "publishedAt": "2026-12-04T08:23:49Z",
-          "image": "https://www.namibian.com.na/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-9.40.50-AM.jpeg",
+          "publishedAt": "2026-12-04T14:41:33Z",
+          "image": "https://im.rediff.com/1200-630/news/2026/dec/04delhi-police.jpg",
           "language": "en"
         },
         {
-          "title": "Toulouse predicted XI v PSG: Rasmus Nicolaisen out, Cristian Casseres to captain",
-          "description": "Rasmus Nicolaisen will miss tonight’s game against Paris Saint-Germain. The Toulouse FC captain has sustained a knee injury that will rule him out for “several weeks”, according to manager Jens ...",
-          "url": "https://sports.yahoo.com/soccer/articles/toulouse-predicted-xi-v-psg-082300116.html",
+          "title": "Remote support can help older people with health conditions reconnect with daily life",
+          "description": "Older people living with multiple health conditions often view depression as an inevitable part of aging and hide their struggles so they do not burden relatives.",
+          "url": "https://medicalxpress.com/news/2026-12-remote-older-people-health-conditions.html",
           "source": {
-            "name": "Yahoo Sports"
+            "name": "Medical Xpress"
           },
-          "publishedAt": "2026-12-04T08:23:00Z",
-          "image": "https://s.yimg.com/lo/mysterio/api/9ea81dcd4be5e1861e95b0e3b6d7f3e02cd61eb36b917934dd4b3ae8edcfb58f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fget_french_football_news_702%2F46e98c116be10016dd3359e98dadf658.jpg_up.jpg",
+          "publishedAt": "2026-12-04T14:40:01Z",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/older.jpg",
           "language": "en"
         },
         {
-          "title": "Mum who kept diary while family starved to death made bizarre Amazon orders",
-          "description": "The skeletal remains of Sally Anne Cash, 54, Paul Cash, 55, and their 22-year-old son, Brian Cash, were found at their Burlington home in June.",
-          "url": "https://metro.co.uk/2026/12/04/mum-kept-diary-family-starved-death-made-bizarre-amazon-orders-29835362/",
+          "title": "Putin issued 'collapse' warning as boasted 2.2% figure branded a 'death sentence'",
+          "description": "EXCLUSIVE: A new report warns Moscow is facing a 'severe labour shortage' as a Russian recruitment web in Africa is allegedly uncovered.",
+          "url": "https://www.express.co.uk/news/world/2271704/putin-issued-collapse-warning-boasted-figure-death-sentence-russia",
           "source": {
-            "name": "Metro.co.uk"
+            "name": "Daily Express"
           },
-          "publishedAt": "2026-12-04T08:23:00Z",
-          "image": "https://metro.co.uk/wp-content/uploads/2026/12/comp-1796372437_1796372603.png?w=1200&h=630&crop=1",
+          "publishedAt": "2026-12-04T14:39:00Z",
+          "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7260908.jpg",
           "language": "en"
         },
         {
-          "title": "UFC Saudi Arabia official weigh-in results for Adesanya vs. Kopylov",
-          "description": "All 28 fighters scheduled to compete at UFC Saudi Arabia stepped on the scale at Friday's official weigh-ins.",
-          "url": "https://mmajunkie.usatoday.com/story/sports/ufc/2026/12/03/ufc-fight-night-295-saudi-arabia-official-weigh-in-results-adesanya-vs-kopylov/93065663007/",
+          "title": "Donald Trump says Israeli strikes on Iran 'make sense' as Tehran threatens Hormuz",
+          "description": "Earlier this week, Trump told Axios that he did not believe Israel should attack Iran before a stable government with a clear political mandate is formed.",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-917124",
           "source": {
-            "name": "MMA Junkie"
+            "name": "The Jerusalem Post"
           },
-          "publishedAt": "2026-12-04T08:20:52Z",
-          "image": "https://mmajunkie.usatoday.com/gcdn/authoring/authoring-images/2026/12/04/SMMA/93081439007-you-tube-channel-art-copy-2.jpg?crop=2559,1439,x0,y0&width=2559&height=1439&format=pjpg&auto=webp",
+          "publishedAt": "2026-12-04T14:38:01Z",
+          "image": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749256",
           "language": "en"
         },
         {
-          "title": "FedProtoSeg: a federated prototype segmentation framework for thyroid ultrasound image segmentation",
-          "description": "Federated learning enables collaborative medical image segmentation without sharing local patient data, but client heterogeneity caused by differences in imaging conditions can lead to inconsistent semantic representations. Existing federated segmentation methods mainly rely on parameter aggregation or class-level prototypes and may overlook structural differences within the same class. We propose a federated prototype segmentation (FedProtoSeg) framework for thyroid ultrasound image segmentation, which leverages structure-aware prototypes to enhance semantic consistency across heterogeneous clients. Specifically, local structure-aware prototypes are aggregated into global prototypes, which subsequently guide multi-level alignment among pixel features, local prototypes, and global prototypes. Experiments on DDTI, TN3K, and TG3K demonstrate the effectiveness of FedProtoSeg for thyroid ultrasound image segmentation under simulated non-IID settings.",
-          "url": "https://www.nature.com/articles/s41598-026-81261-y?error=cookies_not_supported&code=9135220e-a643-4bc5-b4b2-860bf2d519dd",
+          "title": "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
+          "description": "RBI hikes repo rate by 50 bps to 6%, making loans costlier while outlining growth and financial-market measures.",
+          "url": "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece",
           "source": {
-            "name": "Nature"
+            "name": "The Hindu"
           },
-          "publishedAt": "2026-12-04T08:19:55Z",
-          "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+          "publishedAt": "2026-12-04T14:37:44Z",
+          "image": "https://th-i.thgim.com/public/incoming/hhgrsz/article71775883.ece/alternates/LANDSCAPE_1200/PTI12_04_2026_000017B.jpg",
           "language": "en"
         },
         {
-          "title": "Chronic intermittent hypoxia conditioning protects the isolated rat heart against ischemia and reperfusion injury via prosurvival signalling",
-          "description": "Despite advances in the treatment of ischemic heart disease, alternative strategies remain desirable. Intermittent hypoxic conditioning (IHC) utilizes repeated moderate hypoxia episodes to trigger endogenous cardioprotective mechanisms against myocardial injury. This study investigates the cardioprotective effects of IHC (10% O2, 8 h/day, once per week, 4 weeks) and underlying mechanisms in rat hearts subjected to ex vivo ischemia/reperfusion (I/R) injury. IHC significantly improved post-ischemic functional recovery, with left ventricular developed pressure reaching 58.5 ± 5.8% of baseline compared to 38.1 ± 4.7% in normoxic controls. Molecular analysis revealed selective activation of the RISK pathway, evidenced by significantly enhanced phosphorylation of Akt, GSK-3β, and increased PKCε protein abundance. In contrast, the SAFE pathway was not activated (unchanged STAT3 phosphorylation), as well as MAP-kinases activities. Proteomic analysis identified unique mitochondrial remodeling: structural proteins VDAC1 and VDAC2 were downregulated, while the redox sensor VDAC3 was upregulated. This was accompanied by an antioxidant shift, specifically the downregulation of MnSOD—potentially to stabilize HIF-1α signalling—and compensatory upregulation of PRDX5. These results demonstrate that IHC enhances myocardial tolerance to I/R injury through RISK pathway signalling and fundamental changes in mitochondrial redox sensors and antioxidants. These findings support IHC as a promising non-pharmacological strategy for cardioprotection.",
-          "url": "https://www.nature.com/articles/s41598-026-82605-4?error=cookies_not_supported&code=4b806d9e-aaa7-4ebd-85ed-7a87924489a7",
+          "title": "NFL Week 13 bold predictions: Micah Parsons records three sacks, Joe Burrow dominates Browns",
+          "description": "Our NFL Week 13 bold predictions feature Joe Burrow, Bijan Robinson and Bryce Young thriving, plus a huge game for Micah Parsons.",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-13-bold-predictions-micah-parsons-joe-burrow-browns/",
           "source": {
-            "name": "Nature"
+            "name": "CBS Sports"
           },
-          "publishedAt": "2026-12-04T08:19:55Z",
-          "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+          "publishedAt": "2026-12-04T14:37:31Z",
+          "image": "https://sportshub.cbsistatic.com/i/r/2026/12/04/8e832bdc-bb26-494d-bfe8-9c2fe0f37ad8/thumbnail/1200x675/479563b72d5620a85c0ab6deb8cae473/parsons.jpg",
           "language": "en"
         }
       ]
