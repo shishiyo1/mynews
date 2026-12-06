@@ -1,230 +1,230 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-05T19:58:36.171Z",
+  "updatedAt": "2026-12-06T02:06:29.265Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "NVIDIAフアン氏「知らない」122回 米下院が議事録公開",
-          "description": "【シリコンバレー=山田遼太郎】米連邦議会下院は4日、米エヌビディアのジェンスン・フアン最高経営責任者（CEO）の1日の非公開聴取の議事録を公開した。フアン氏が取引先の実態や国家安全保障について「知らない」と繰り返し答え、議員らの不信を強めた様子が浮き彫りになった。下院外交委員会と中国特別委員会が議事録を公開した。1日のフアン氏の聴取は11時間半にわたり、議事録は253ページに上った。両委員会",
-          "url": "https://www.nikkei.com/article/DGXZQOGN050U40V01C26A2000000/",
+          "title": "ウェッブ宇宙望遠鏡がまた記録更新。史上最も遠い銀河（しかも超宇宙初期）の画像が公開",
+          "description": "ジェームズ・ウェッブ宇宙望遠鏡がビッグバンから2億8000万年後の銀河MoM-z14を観測。赤方偏移z=14.4を記録しました。",
+          "url": "https://www.gizmodo.jp/article/2612-jwst-most-distant-galaxy-mom-z14/",
           "source": {
-            "name": "日本経済新聞"
+            "name": "Gizmodo"
           },
-          "publishedAt": "2026-12-05T06:21:44Z",
-          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3985756005122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-y=0.33&h=630&w=1200&s=c7234d8fb0083caef88ea44e758ea61b",
+          "publishedAt": "2026-12-05T14:00:00Z",
+          "image": "https://media.loom-app.com/gizmodo/dist/images/2025/05/28/MoM_webb-896x597.jpeg?w=1200&h=630",
           "language": "ja"
         },
         {
-          "title": "トランプ氏、大統領報道官にウォルツ国連大使を任命 対中強硬派",
-          "description": "【ワシントン=飛田臨太郎】トランプ米大統領は4日、空席となっている大統領報道官にウォルツ国連大使を起用すると発表した。ウォルツ氏は対中強硬派として知られ、第2次トランプ政権発足当初は大統領補佐官（国家安全保障担当）を務めた。2027年1月1日に就任する。トランプ氏はSNSで「（ウォルツ氏が）偉大な報道官となることに疑いの余地はない」と記した。ウォルツ氏はホワイトハウスの安保政策の司令塔となる",
-          "url": "https://www.nikkei.com/article/DGXZQOGN051H60V01C26A2000000/",
-          "source": {
-            "name": "日本経済新聞"
-          },
-          "publishedAt": "2026-12-05T06:17:10Z",
-          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3985809005122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.84&fp-y=0.43&h=630&w=1200&s=6b686103a0f409d02636699182137367",
-          "language": "ja"
-        },
-        {
-          "title": "『GTA6』の無許可PC版移植作業を手がけていた人物、「逮捕された」との報告。原因は著作権違反……ではなく、「Claudeトークンの不正利用」​",
-          "description": "12月3日、『グランド・セフト・オートVI（GTA6）』の非公式PC向け移植プロジェクトを手がけていた人物より、開発終了が発表された。しかし開発中止の理由は、Rockstar Gamesからの要請ではなかったようだ。",
-          "url": "https://automaton-media.com/articles/newsjp/20261205-482984/",
-          "source": {
-            "name": "AUTOMATON"
-          },
-          "publishedAt": "2026-12-05T06:15:47Z",
-          "image": "https://automaton-media.com/wp-content/uploads/2026/11/202611190-479938-header.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "米津玄師『劇場版 薬屋のひとりごと』主題歌デジタルリリース決定 緊迫の最終予告映像も公開",
-          "description": "米津玄師が、『劇場版 薬屋のひとりごと 亡妃の秘宝』主題歌として書き下ろした新曲「春が灯り」を12月14日（月）にデジタルリリースすることが決定した。あわせて、主題歌「春が灯り」が物語を鮮やかに彩る",
-          "url": "https://news.yahoo.co.jp/articles/b3d8d08591c1e427f46cfdc725c1ea3b619a408b",
+          "title": "【ステイヤーズS】ルメール「乗りやすくなった」ローシャムパークが復活V（競馬のおはなし）",
+          "description": "12月5日、中山競馬場で行われた冬の名物レース、ステイヤーズステークス（G2・芝3600m）は、C.ルメール騎乗のローシャムパークが約3年ぶりの復活Vで重賞3勝目をマークした。【動画】冬の名物マラソ",
+          "url": "https://news.yahoo.co.jp/articles/832cc71c94287df161915f7da123f2b069cb2c53",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-05T06:05:56Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00010004-musicv-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-05T13:23:33Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00144503-keibana-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "【Amazonブラックフライデー】Spigen iPhone 18 Pro / 17 Pro / 17 / 16 Pro ガラスフィルム 1枚入 EZ Fit Proが1,432円など、Spigenのガラスフィルム6製品がセール",
-          "description": "Amazonブラックフライデーで、Spigenのスマートフォン用ガラスフィルム6製品が値下げされています。対応機種はiPhone 18 Pro / 17 Pro / 17 / 16 Proから、iPhone 13までです。セールは12月7日",
-          "url": "https://www.appbank.net/2026/12/05/iphone-news/3184241.php",
+          "title": "『GT7』山内一典氏インタビュー。「アプデを続けて『GT7』は85点。次作のための開発は続けています」。過去コースの今後の収録は「ありえる」（ファミ通.com）",
+          "description": "2026年12月5～6日、東京・渋谷で『グランツーリスモ』シリーズの世界大会である“グランツーリスモワールドシリーズ”の最終戦が行われている。世界最高峰のeスポーツドライバーたちが一堂に集う大会とあ",
+          "url": "https://news.yahoo.co.jp/articles/8cf44ffe506c7556c2f32983887bb6ef40a2ae34",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-05T13:00:00Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00015002-famitsu-000-1-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "【写真・画像 2/10枚】森香澄：ミニスカ冬コーデのビジュアル公開 フェミニンなオール白コーデも",
+          "description": "写真 2/10枚目：森香澄：ミニスカ冬コーデのビジュアル公開　フェミニンなオール白コーデも。　元テレビ東京のアナウンサーでタレントの森香澄さんが起用されたファッションブランド「COCO DEAL（ココ ディール）」のホリデーコレクション第1弾がこのほど、同ブランドの公式サ…",
+          "url": "https://mantan-web.jp/article/20261205dog00m200012000a/photopage/002.html",
+          "source": {
+            "name": "Mantan Web"
+          },
+          "publishedAt": "2026-12-05T12:21:00Z",
+          "image": "https://storage.mantan-web.jp/w=760,h=1140,f=webp:auto/images/2026/12/05/20261205dog00m200012000a/002.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "ゲーミングPCではおなじみの水冷システムをタブレットにも！ REDMAGIC「Astra 2」が約7000円引き",
+          "description": "REDMAGICのゲーミングタブレット「Astra 2」がAmazonのブラックフライデーセールの対象に。過去価格139,800円から5％オフの132,810円で販売中。Snapdragon 8 Elite Gen 5を搭載し、水冷システムなどを組み合わせた12層の冷却構造で、ゲーム中の熱による性能低下を抑える設計だ。",
+          "url": "https://ascii.jp/elem/000/004/458/4458215/",
+          "source": {
+            "name": "ASCII.jp"
+          },
+          "publishedAt": "2026-12-05T12:06:15Z",
+          "image": "https://ascii.jp/img/2026/12/05/4561023/xl/a615cb877e2337f1.jpg?20200122",
+          "language": "ja"
+        },
+        {
+          "title": "大沢あかね：“鯖崎”松田元太と2人きりで禁断の夜を迎える 「はだかんぼうたち」9話が放送",
+          "description": "人気グループ「Travis Japan」の松田元太さんが主演、俳優の加藤ローサさんと大沢あかねさんがダブルヒロインを務める連続ドラマ「はだかんぼうたち」（テレビ朝日系、土曜午後11時）の第9話が12月…",
+          "url": "https://mainichikirei.jp/article/20261204dog00m100018000a.html",
+          "source": {
+            "name": "毎日キレイ"
+          },
+          "publishedAt": "2026-12-05T12:00:00Z",
+          "image": "https://storage.mainichikirei.jp/w=1280,h=720,icr=0:0.1:1:1,a=2,g=2,f=webp:auto/images/2026/12/04/20261204dog00m100018000a/001.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "ゲーミングPCではおなじみの水冷システムをタブレットにも！ REDMAGIC「Astra 2」が約7000円引き",
+          "description": "REDMAGICのゲーミングタブレット「Astra 2」がAmazonのブラックフライデーセールの対象に。過去価格139,800円から5％オフの132,810円で販売中。Snapdragon 8 Elite Gen 5を搭載し、水冷システムなどを組み合わせた12層の冷却構造で、ゲーム中の熱による性能低下を抑える設計だ。",
+          "url": "https://weekly.ascii.jp/elem/000/004/458/4458215/",
+          "source": {
+            "name": "週刊アスキー"
+          },
+          "publishedAt": "2026-12-05T12:00:00Z",
+          "image": "https://ascii.jp/img/2026/12/05/4561023/l/a615cb877e2337f1.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "【Amazonブラックフライデー】Spigen Galaxy S26 カメラフィルム Optik Pro 2枚入が2,203円など、Spigenのカメラフィルム3製品がセール",
+          "description": "Amazonブラックフライデーで、Spigenのカメラレンズ保護フィルム「Optik Pro」のGalaxy S26シリーズ向け3製品がセールになっています。期限は3製品とも2026年12月7日 23:59です。 Spigen Galaxy",
+          "url": "https://www.appbank.net/2026/12/05/iphone-news/3192564.php",
           "source": {
             "name": "AppBank"
           },
-          "publishedAt": "2026-12-05T05:52:09Z",
-          "image": "https://www.appbank.net/wp-content/uploads/2026/11/amazon-deal-appbank-b0hdsck6x4-20261130-b0hdsck6x4-hero.jpg",
+          "publishedAt": "2026-12-05T10:52:32Z",
+          "image": "https://www.appbank.net/wp-content/uploads/2026/12/amazon-deal-appbank-b0g7rjh146-20261205-b0g7rjh146-hero.jpg",
           "language": "ja"
         },
         {
-          "title": "田中希実が衝撃、1万m日本一で北京世界陸上内定！ 参加標準突破でも「もっとすさまじいスパートをお見せしたかった」 女子初の1500m＆5000m＆1万mの3種目制覇【日本選手権1万m】",
-          "description": "陸上の日本選手権1万メートルは5日、東京・世田谷区立総合運動場陸上競技場で行われ、女子は1500メートル、5000メートルの日本記録保持者、田中希実（豊田自動織機）が30分38秒82で初優勝を飾った",
-          "url": "https://news.yahoo.co.jp/articles/69ec14a09d11ee7bd6876e1c3e0dfaa713e25a83",
+          "title": "【イベントレポート】「劇場版 薬屋のひとりごと」舞台挨拶、悠木碧が沢城みゆきの圧倒的な演技に感動",
+          "description": "「劇場版 薬屋のひとりごと 亡妃の秘宝」の完成披露上映会が、本日12月5日に東京・TOHOシネマズ六本木ヒルズで開催された。上映前に行われたトークイベントには猫猫役の悠木碧、壬氏役の大塚剛央、銀山役",
+          "url": "https://news.yahoo.co.jp/articles/c6fdbc8ba65afa9e9405c72ace2fab9cdd84bcc6",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-05T05:35:50Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00760987-theanswer-000-9-view.jpg?exp=10800",
+          "publishedAt": "2026-12-05T10:37:11Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000062-nataliec-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "【高校ラグビー】花園の組み合わせが決定 「死のブロック」は？ 桐蔭学園と常翔学園が同じブロック",
-          "description": "第106回全国高校ラグビー大会の組み合わせ抽選会が5日、大阪府内で行われた。 史上3校目となる4連覇を狙うAシードの桐蔭学園（神奈川）はシード校のため、2回戦から登場。初戦で石見智翠館（島根）と米子",
-          "url": "https://news.yahoo.co.jp/articles/8abd8fa8cb53e89bfabd7dd4328e2aeab4a5e22a",
+          "title": "HRC、公式eモータースポーツイベント「Honda Racing eMS 2026 Online Time Trial」を12月11日から開催。オリジナル車両「HRC Prelude Gr.3」を採用（motorsport.com 日本版）",
+          "description": "株式会社ホンダ・レーシング（HRC）はグランツーリスモ7（GT7）の“グランツーリスモ ワールドシリーズオフィシャルパートナー”に就任。さらにこのパートナーシップに基いて、GT7向けオリジナル車両「",
+          "url": "https://news.yahoo.co.jp/articles/015390e4858cd8cff3f9d63da89ece67a4c4b494",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-05T05:00:16Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000166-spnannex-000-2-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "エヌビディア、四半期報告の提出を延期 フアン氏の利益相反疑惑を調査",
-          "description": "（CNN） 米半導体大手エヌビディアは4日、米証券取引委員会（SEC）に対し、四半期報告の提出を延期すると届け出た。同社に重大な影響を及ぼす恐れのある内部統制と情報開示の問題について、見直しを進める",
-          "url": "https://news.yahoo.co.jp/articles/62e4ec370bed7562ae2fb620cb475a8988ebf2f7",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-05T04:54:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-35255885-cnn-000-1-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "ロシアの核開発施設で爆発、職員5人死亡 放射線量は正常と当局",
-          "description": "緊急対応当局は、核兵器開発研究施設での事故後、「脅威はない」と述べている。",
-          "url": "https://www.bbc.com/japanese/articles/c6vg2jr7e40no",
-          "source": {
-            "name": "BBC"
-          },
-          "publishedAt": "2026-12-05T04:21:52Z",
-          "image": "https://ichef.bbci.co.uk/news/1200/branded_japanese/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "「会議にすら出られないのはおかしい」との声も… 日本は不参加 核兵器禁止条約の初再検討会議 “核抑止は誤り”政治宣言採択し閉幕",
-          "description": "アメリカ・ニューヨークの国連本部で開かれた核兵器禁止条約の初めての再検討会議は、政治宣言を採択し閉幕しました。5日間にわたって開かれた核兵器禁止条約初の再検討会議は4日、傍聴席で被爆者らが見守るなか",
-          "url": "https://news.yahoo.co.jp/articles/4c224106e6fc024cea5839742c4e133545c455c9",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-05T04:18:45Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+          "publishedAt": "2026-12-05T10:30:46Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261205-00000013-msportcom-000-1-view.jpg?exp=10800",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Polarization-dependent angle-insensitive EIT-like response in a one-dimensional hyperbolic-metamaterial-based topological photonic crystal heterostructure",
-          "description": "Optical electromagnetically induced transparency (EIT)-like response in one-dimensional (1D) photonic crystals is a coherent interference phenomenon that creates a narrow transparency window within a broad optical resonance, enabling enhanced control of light propagation. However, the strong angular dispersion of conventional 1D photonic crystals limits the angular stability of the EIT-like response. Here, we propose a 1D hyperbolic-metamaterial (HMM)-based topological photonic-crystal heterostructure to realize an angle-insensitive EIT-like response under TM polarization through weak coherent coupling between Tamm plasmon states (TPSs) and topological interface states (TISs). By tailoring the mirror repetition numbers, the coupling strength is tuned from the strong- to the weak-coupling regime, resulting in an EIT-like spectral response. The proposed heterostructure exhibits EIT-like responses with excellent angular robustness under TM polarization, achieving angular sensitivities of 0.6% for the TPS and 0.3% for the TIS and EIT-like response, compared with 4%–5% under TE polarization. These results offer a promising platform for angle-insensitive, polarisation-dependent EIT-like photonic devices.",
-          "url": "https://www.nature.com/articles/s41598-026-81883-2?error=cookies_not_supported&code=8df5b64c-cdae-4bd1-a1e0-bd539b1f9418",
+          "title": "Nidal Hasan execution today: Fort Hood shooter set to die by firing squad after Supreme Court rejects last-minute appeal, first by the US military since 1961",
+          "description": "Nidal Hasan execution latest news: Former US Army Major Nidal Hasan, convicted of killing 13 people in the 2009 Fort Hood shooting in Texas, is scheduled",
+          "url": "https://timesofindia.indiatimes.com/world/us/nidal-hasan-execution-today-fort-hood-shooter-set-to-die-by-firing-squad-after-supreme-court-rejects-last-minute-appeal-first-by-the-us-military-since-1961/articleshow/136482902.cms",
           "source": {
-            "name": "Nature"
+            "name": "The Times of India"
           },
-          "publishedAt": "2026-12-05T07:57:48Z",
-          "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+          "publishedAt": "2026-12-05T14:05:00Z",
+          "image": "https://static.toiimg.com/thumb/msid-136482927,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
           "language": "en"
         },
         {
-          "title": "Morolong urges journalists to tell Africa’s stories at SADC Media Awards",
-          "description": "Deputy Minister in the Presidency Kenny Morolong said the Southern African Development Community (SADC) Media Awards help shape how Africa is understood and urged journalists to hold governments and institutions accountable.",
-          "url": "https://insidepolitic.co.za/morolong-urges-journalists-to-tell-africas-stories-at-sadc-media-awards-launch/",
+          "title": "Roger Waters and David Gilmour Timeline of Beef",
+          "description": "Pink Floyd's Roger Waters and David Gilmour feel such raging animosity toward one another that there's almost no precedent for it in rock history.",
+          "url": "https://www.rollingstone.com/music/music-features/roger-waters-david-gilmour-feud-pink-floyd-1235670225/",
           "source": {
-            "name": "Inside Politic"
+            "name": "Rolling Stone"
           },
-          "publishedAt": "2026-12-05T07:57:34Z",
-          "image": "https://insidepolitic.co.za/wp-content/uploads/2026/12/Kenny-.jpg",
+          "publishedAt": "2026-12-05T14:05:00Z",
+          "image": "https://www.rollingstone.com/wp-content/uploads/2026/12/Roger-Waters-and-David-Gilmour.jpg?crop=0px%2C58px%2C1800px%2C1014px&resize=1600%2C900",
           "language": "en"
         },
         {
-          "title": "IRGC Navy captures US unmanned vessel in an intelligence op.",
-          "description": "TEHRAN, Dec. 05 (MNA) – The Islamic Revolutionary Guards Corps (IRGC) Navy on Saturday announced that it seized a US unmanned vessel in the Strait of Hormuz last night during an intelligence and operational mission.",
-          "url": "https://en.mehrnews.com/news/249900/IRGC-Navy-captures-US-unmanned-vessel-in-an-intelligence-op",
+          "title": "Shame on Ohio State: Buckeyes ditching Bowl Season helps accelerate traditional postseason's slow death",
+          "description": "The Buckeyes cited roster concerns and the transfer portal for passing on a postseason opportunity Friday",
+          "url": "https://www.cbssports.com/college-football/news/ohio-state-opts-out-bowl-game-2026-postseason-death/",
           "source": {
-            "name": "Mehr News Agency"
+            "name": "CBS Sports"
           },
-          "publishedAt": "2026-12-05T07:56:00Z",
-          "image": "https://media.mehrnews.com/d/2026/10/17/4/6221397.jpg?ts=1792215672854",
+          "publishedAt": "2026-12-05T14:04:00Z",
+          "image": "https://sportshub.cbsistatic.com/i/r/2026/12/04/9bffd56c-a69d-4d79-b621-a3be14ec4be4/thumbnail/1200x675/937ccef04a247fac5a4ea0f79cde56e6/osu.png",
           "language": "en"
         },
         {
-          "title": "Uganda Hands Over Eastern Africa Standby Force Chairmanship to Sudan",
-          "description": "Uganda has handed over the chairmanship of the Eastern Africa Standby Force (EASF) Policy Organs to Sudan following the conclusion of the organisation’s 37th Ordinary Policy Organs Meetings in Kampala. The handover took place at the 37th Ordinary Session of the EASF Council of Ministers of Defence and Security held at Marriott Hotel, which brought […]",
-          "url": "https://softpower.ug/uganda-hands-over-eastern-africa-standby-force-chairmanship-to-sudan/",
+          "title": "NBA Fans Have Plenty to Say After Josh Hart Calls Out New LeBron James Book’s “Outrageous” Title",
+          "description": "A new book about LeBron James is drawing attention titled The King James Bible: The Greatest NBA Story Ever Told. The upcoming release has sparked a debate that goes beyond the NBA superstar’s legendary basketball career, with Josh Hart among those questioning the choice of words.",
+          "url": "https://sports.yahoo.com/nba/articles/nba-fans-plenty-josh-hart-140356785.html",
           "source": {
-            "name": "SoftPower News"
+            "name": "Yahoo Sports"
           },
-          "publishedAt": "2026-12-05T07:55:10Z",
-          "image": "https://softpower.ug/wp-content/uploads/2026/12/HYu-_iuWsAATeZE.jpeg",
+          "publishedAt": "2026-12-05T14:03:56Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/a12c9dd3917113bd9bd209dbdc0a54a506e36fa3aef5452722468f68d433ef41/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F988398af25193c85e779f3bd95c13396.jpg",
           "language": "en"
         },
         {
-          "title": "Ruto Assigns Mudavadi New Role as CS for Executive Office of the President",
-          "description": "Ruto announced the new changes via a gazette notice where he confirmed that the CS will now take on the additional responsibilities within his office.",
-          "url": "https://www.kenyans.co.ke/news/130030-ruto-assigns-mudavadi-new-role-cs-executive-office-president",
-          "source": {
-            "name": "Kenyans.co.ke"
-          },
-          "publishedAt": "2026-12-05T07:53:51Z",
-          "image": "https://www.kenyans.co.ke/files/styles/article_style/public/images/media/ruto%20and%20musalia.jpg.webp?itok=sMOyFmaA",
-          "language": "en"
-        },
-        {
-          "title": "People with chronic kidney disease account for one-fifth of hospital inpatient deaths - study",
-          "description": "Irish research finds patients with CKD spend average of just under 12 days in acute care – almost twice national rate",
-          "url": "https://www.imt.ie/news/people-with-chronic-kidney-disease-account-for-one-fifth-of-hospital-inpatient-deaths-study-05-12-2026/",
-          "source": {
-            "name": "Irish Medical Times"
-          },
-          "publishedAt": "2026-12-05T07:53:35Z",
-          "image": "https://d1l0gza1nowsqe.cloudfront.net/wp-content/uploads/sites/4/2026/12/L-R-Dr-Leonard-Browne_Prof-Austin-Stack_University-of-Limerick-620.webp",
-          "language": "en"
-        },
-        {
-          "title": "Cannabis farm worth £750k found in Luton industrial park",
-          "description": "More than 870 plants are found during a raid a unit on an industrial park, say police.",
-          "url": "https://www.bbc.com/news/articles/cm15exq1vkw3o",
+          "title": "Vaccination push after flu hospital admissions",
+          "description": "The NHS urges people in the Black Country to get vaccinated as hospitals see more flu cases.",
+          "url": "https://www.bbc.com/news/articles/cm4gn46ev7xzo",
           "source": {
             "name": "BBC"
           },
-          "publishedAt": "2026-12-05T07:52:58Z",
-          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0874/live/c9da7360-f076-11f1-bc5d-dded2efb965f.jpg",
+          "publishedAt": "2026-12-05T14:02:57Z",
+          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/388c/live/184e96f0-f0b0-11f1-a018-a520eb14a056.jpg",
           "language": "en"
         },
         {
-          "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
-          "description": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media.",
-          "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+          "title": "Inside Lewis Hamilton's sold-out $19,500 suite at the F1 Abu Dhabi GP",
+          "description": "Hamilton's Soho House pop-up sits above the team garages at Yas Marina, with his helmets on the walls and the man himself dropping in",
+          "url": "https://sports.yahoo.com/f1/articles/inside-lewis-hamiltons-sold-19-140256767.html",
           "source": {
-            "name": "Al Jazeera"
+            "name": "Yahoo Sports"
           },
-          "publishedAt": "2026-12-05T07:48:59Z",
-          "image": "https://www.aljazeera.com/wp-content/uploads/2025/01/AFP__20180311__12B6DG__v1__HighRes__ChinaPolitics-1735983252.jpg?resize=1920%2C1440",
+          "publishedAt": "2026-12-05T14:02:56Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/b89ff0808ab7f1405c93634194224336788c0828b4ff8763576b0932d501b14c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F1364c5691989d8b8b0c1b99c7f264123.jpg_up.jpg",
           "language": "en"
         },
         {
-          "title": "2027 Politics Watch: From Obasanjo’s call for Tinubu, Atiku to quit to legal hurdles facing candidate withdrawals",
-          "description": "Obasanjo’s endorsement of the Obi–Kwankwaso ticket comes as rival opposition coalitions pursue consensus after candidate withdrawal deadlines have passed and court judgements unsettle party nominations.",
-          "url": "https://www.premiumtimesng.com/news/top-news/930256-2027-politics-watch-from-obasanjos-call-for-tinubu-atiku-to-quit-to-legal-hurdles-facing-candidate-withdrawals.html",
+          "title": "Talk on ‘The Birth of Suns’",
+          "description": "Dr. Mark R. Krumholz, Professor at the Research School of Astronomy & Astrophysics, Australian National University, delivering a talk on ‘The Birth of Suns’ at Vijnana Bhavan, Manasagangothri, Mysuru, last evening. He explained the processes that shaped the birth of stars and the mysteries that astronomers were still striving to unravel at the programme organised...",
+          "url": "https://starofmysore.com/talk-on-the-birth-of-suns-2/",
           "source": {
-            "name": "Premium Times Nigeria"
+            "name": "Star of Mysore"
           },
-          "publishedAt": "2026-12-05T07:48:21Z",
-          "image": "https://media.premiumtimesng.com/wp-content/files/2026/12/Untitled-Design-20.jpg",
+          "publishedAt": "2026-12-05T14:02:45Z",
+          "image": "https://starofmysore.com/wp-content/uploads/2026/12/talk.jpg",
           "language": "en"
         },
         {
-          "title": "Minecraft Deep Freeze to be out this month: Release date, features",
-          "description": "Mojang Studios announced Minecraft Deep Freeze, releasing December 8 in the 26.4 update. Explore the Ice Caves biome, face the Frostbite mob, and more.",
-          "url": "https://www.cnbctv18.com/entertainment/minecraft-deep-freeze-to-be-out-this-month-release-date-features-20048808.htm",
+          "title": "SADC, UN move closer to formal peace, human rights agreement",
+          "description": "The Southern African Development Community (SADC) and the United Nations (UN) human rights office are looking to deepen ties to protect human rights,",
+          "url": "https://www.channelafrica.co.za/channelafrica/news/sadc-un-move-closer-to-formal-peace-human-rights-agreement/",
           "source": {
-            "name": "CNBC TV18"
+            "name": "Channel Africa"
           },
-          "publishedAt": "2026-12-05T07:47:44Z",
-          "image": "https://images.cnbctv18.com/uploads/2026/12/minecraft-games-2026-12-b6ece88ff765643923558beb93a78834.jpg?im=FitAndFill,width=1200,height=675",
+          "publishedAt": "2026-12-05T14:01:24Z",
+          "image": "https://www.channelafrica.co.za/channelafrica/wp-content/uploads/2026/05/SADC-ED.jpg",
+          "language": "en"
+        },
+        {
+          "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
+          "description": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price.",
+          "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
+          "source": {
+            "name": "The Motley Fool"
+          },
+          "publishedAt": "2026-12-05T14:01:02Z",
+          "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23eaf03f463bf5c545fe29b0f8be3a09505eefac-2309x1299.jpg&w=1200&op=resize",
+          "language": "en"
+        },
+        {
+          "title": "‘We can’t live in perpetual fear’: sorrow and resilience in Sydney’s Jewish community a year on from the Bondi massacre",
+          "description": "A ‘heaviness’ remains as the community celebrates Hanukah, but rabbis and secular leaders refuse to let the attack dampen the vitality of Jewish life",
+          "url": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/06/bondi-massacre-sydney-jewish-community-sorrow-resilience-ntwnfb",
+          "source": {
+            "name": "The Guardian"
+          },
+          "publishedAt": "2026-12-05T14:01:00Z",
+          "image": "https://i.guim.co.uk/img/media/2730f6a0dc218e2fd83bb10d89e0ffdb9491989c/190_0_6571_5259/master/6571.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=48885d343939e81a90b529bd6284c7e7",
           "language": "en"
         }
       ]
