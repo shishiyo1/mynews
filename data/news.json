@@ -1,230 +1,230 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-20T16:57:19.001Z",
+  "updatedAt": "2026-12-20T21:11:27.981Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "『ダンダダン』劇場版2028年公開！第3期は来年7月放送で監督など一部スタッフ変更（オリコン）",
-          "description": "アニメ『ダンダダン』の劇場版が制作されることが決定し、2028年に公開されることが発表された。原作屈指の人気エピソード「ズマ篇」が描かれる。また、テレビアニメ第3期が2027年7月より放送され、スタ",
-          "url": "https://news.yahoo.co.jp/articles/212b549e58a22a2c13936f539dc3c7a1e3a785e5",
+          "title": "2030年までに完成予定の新築マンション、東京23区が51%占める 主要都市3900物件中",
+          "description": "2030年までに完成予定の新築マンションやアパートの5割超が東京23区内に集中していることがわかった。建築費高騰を受け、デベロッパー各社は高価格が見込める都心の富裕層向けマンションの開発に注力しており、全体の供給が減る中で23区の占める割合が半数を超えた。一般世帯が新築マンションに住むハードルは一段と高まる。23区に開発計画の50%日本経済新聞は不動産調査会社TRUSTART（東京・中央）の",
+          "url": "https://www.nikkei.com/article/DGXZQOUC094JQ0Z01C26A0000000/",
+          "source": {
+            "name": "日本経済新聞"
+          },
+          "publishedAt": "2026-12-20T08:53:40Z",
+          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3976570003122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=a485575e744ab4c5a6a394f5210db0a6",
+          "language": "ja"
+        },
+        {
+          "title": "非核三原則の堅持、自民がこだわった「一線」 地方の声も後押し",
+          "description": "「自民党は我々をだますのか。『現実的検討』という文言を入れてもらいたい」 　安全保障関連3文書改定の閣議決定を3日後に控えた12月15日。国会内で開かれた与党実務者協議で、日本維新の会の阿部圭史安保調査会事務局長が厳しい口調で自民党側に要求を突きつけた。既に自民側では非核三原則を「堅持する」と3文",
+          "url": "https://mainichi.jp/articles/20261220/k00/00m/010/241000c",
+          "source": {
+            "name": "毎日新聞"
+          },
+          "publishedAt": "2026-12-20T08:50:24Z",
+          "image": "https://cdn.mainichi.jp/vol1/2025/07/03/20250703k0000m010031000p/0c10.jpg?2",
+          "language": "ja"
+        },
+        {
+          "title": "【速報】東京初雪 平年より14日早い 21日にかけて積雪の恐れ 路面凍結に注意を",
+          "description": "今日20日の午後5時半頃、東京で初雪観測の発表がありました。平年より14日早く、昨シーズンより13日早い初雪です。また、今日20日午後は水戸や熊谷、前橋でも初雪となりました。明日21日にかけて関東では雪が降り、東京都心など平地でも積雪となる所がありそうです。関東北部山沿いや埼玉県秩父地方では大雪に注意が必要です。明日21日の朝にかけて路面の凍結に十分な注意が必要です。",
+          "url": "https://tenki.jp/forecaster/deskpart/2026/12/20/41701.html",
+          "source": {
+            "name": "tenki.jp"
+          },
+          "publishedAt": "2026-12-20T08:43:50Z",
+          "image": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/417/41701/main/20261220174642/large.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "スマホの3つのレンズ、回せばよくない？ その発想にむせる",
+          "description": "三つのレンズに、三つのセンサー。\n誰が定めた、スマホの掟。\nその掟に牙を剥いたのは、TECNO。\nふたつのセンサーをかなぐり捨て、残るひとつに叩き込んだ、執念の2億画素。\n広角15mm。標準23mm。望遠70mm。\n指先ひとつでターレットが回り、三つのレンズが、ただひとつの標的に狙いをさだめる。",
+          "url": "https://www.gizmodo.jp/article/2612-tecno-future-lens-2026-turret-camera/",
+          "source": {
+            "name": "Gizmodo"
+          },
+          "publishedAt": "2026-12-20T08:35:00Z",
+          "image": "https://media.loom-app.com/loom/2026/12/16/4fd33250-95bc-403d-9235-02db144ac796/original.png?w=1200&h=630",
+          "language": "ja"
+        },
+        {
+          "title": "親子が海転落 ヘリ救助も容体不明",
+          "description": "浜田海上保安部によりますと、20日午後2時41分、島根県警察本部から「浜田市生湯町で魚釣り中の親子（父54歳、子供11歳）が海中転落し、漂流中。」との通報があったということです。",
+          "url": "https://news.yahoo.co.jp/pickup/6606960",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T04:40:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000336-oric-000-3-view.jpg?exp=10800",
+          "publishedAt": "2026-12-20T08:18:38Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/c29a760fdb8978ef84f4d5edb02402819cf1d8ee9e128cce387540c90f147027.jpg",
           "language": "ja"
         },
         {
-          "title": "HANA、『マッシュル』第3期のオープニングテーマに決定 MOMOKA＆KOHARU＆MAHINAが作詞・作曲担当【コメントあり】",
-          "description": "7人組ガールズグループ・HANAが、テレビアニメ『マッシュル-MASHLE- 三魔対争神覚者最終試験編』（2027年1月9日放送開始）のオープニングテーマに決定したことが、20日に発表された。【画像",
-          "url": "https://news.yahoo.co.jp/articles/fd41c85e1b124bc21e8319f77ba2b8f53b675c7d",
+          "title": "36万円超の折りたたみスマホ「iPhone Duo」の性能はiPhone 18 Proと互角なのか？処理性能・発熱・バッテリー持ちを検証してみた",
+          "description": "Appleの折りたたみ式スマートフォン「iPhone Duo」はiPhone 18 Proと同じSoC「A20 Pro」を搭載しています。しかし同じSoCを搭載していても、筐体の形状や内部の部品配置、放熱設計によって処理性能や発熱に差が生じる可能性があります。また、大小2つのディスプレイを備えるiPhone Duoでは、本体を開いた状態と閉じた状態でバッテリーの持ちがどれほど変わるのかも気になるところ。そこで、各種ベンチマークアプリを使ってiPhone DuoのCPUやGPU、AIの処理性能をiPhone 18 ProおよびiPhone 17 Proと比較したほか、高負荷時の発熱やバッテリーの駆動時間、充電速度についても検証してみました。",
+          "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
+          "source": {
+            "name": "GIGAZINE"
+          },
+          "publishedAt": "2026-12-20T08:00:00Z",
+          "image": "https://i.gzn.jp/img/2026/12/20/apple-iphone-duo-benchmark/00.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "2026年クリスマス休暇：ポケモンの予定を日ごとに紹介",
+          "description": "色違いのゼルネアスは1月7日まで。『Pokémon GO』の色違いのタンドン、『ぽこ あ ポケモン』、『Pokémon Sleep』など、休暇中のポケモンの予定と無料プレゼントを日ごとに紹介します。",
+          "url": "https://www.pokemon-france.com/ja/jeux-video/christmas-holidays-2026-day-by-day-pokemon-calendar-free-gifts/",
+          "source": {
+            "name": "Pokemon-France.com"
+          },
+          "publishedAt": "2026-12-20T07:57:58Z",
+          "image": "https://cdn.pokemon-france.com/wp-content/uploads/2026/12/pokopia-cadoizo-evenement-fetes.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "23日に国会会期末 再延長論も",
+          "description": "今国会は23日の会期末に向け、与野党の攻防が再び大詰めを迎える。",
+          "url": "https://news.yahoo.co.jp/pickup/6606950",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T04:15:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000354-oric-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-20T07:31:31Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/667e59eec6b2a6b274a81153cd82ed0b17f0d21670dec1da8042609ffc515e71.jpg",
           "language": "ja"
         },
         {
-          "title": "【試合結果速報】立命大が甲子園ボウル3連覇 名門・関学大を17",
-          "description": "全日本アメリカンフットボール選手権決勝・第81回甲子園ボウル（関学大10ー17立命大、20日、甲子園球場）学生アメリカンフットボールの頂点を決める大会。関西学院大ファイターズ（関西1位）と3連覇を狙う立命館大パンサーズ（関西2位）が激突。…",
-          "url": "https://www.sanspo.com/article/20261220-363MWGGK2BDKHPBF5VPZYGA2XI/",
-          "source": {
-            "name": "サンスポ"
-          },
-          "publishedAt": "2026-12-20T04:10:12Z",
-          "image": "https://www.sanspo.com/resizer/v2/YPHMAPFKMFJLFDU4VO4UXXEJSY.jpg?auth=d31ba22b0cecc55c76c3fc0909881e3f4f0df1d773504f0c76c173984ea3807f&quality=50&focal=1014%2C346&width=1200&height=675",
-          "language": "ja"
-        },
-        {
-          "title": "“ヒロアカ”完全新作アニメ映画製作決定！製作総指揮は原作者・堀越耕平 描かれるのは「OFAが、残り火が、デクの中から完全に消えた瞬間」",
-          "description": "「週刊少年ジャンプ」（集英社刊）で10年にわたって連載された、堀越耕平氏による大人気コミック「僕のヒーローアカデミア」（通称“ヒロアカ”）。このほど、完全新作アニメ映画「劇場版 僕のヒーローアカデミ",
-          "url": "https://news.yahoo.co.jp/articles/ccdaa8d24569da051dd88d5a8cc05311b7e0678d",
+          "title": "1グランプリ2026」敗者復活戦、Aブロック勝者はダブルヒガシ（お笑いナタリー）",
+          "description": "本日12月20日にABCテレビ・テレビ朝日系で生放送されている「M-1グランプリ2026」敗者復活戦のAブロックをダブルヒガシが勝ち上がった。【解説】今年のファイナリストをおさらいしたい人はこちら！",
+          "url": "https://news.yahoo.co.jp/articles/fc2f6280c5189ce331db7688695a781ca0b4a64b",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T04:00:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000013-eiga-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-20T07:11:11Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000066-natalieo-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "伊藤大海 移籍会見で感極まる場面",
-          "description": "カブスへ移籍…エスコンフィールドで公開会見　日本ハムからカブスへの移籍が決まった伊藤大海投手が20日、エスコンフィールドで公開記者会見を行った。会見はライブ配信され、スタンドには多くのファンが詰めか",
-          "url": "https://news.yahoo.co.jp/pickup/6606924",
+          "title": "【M-1】敗者復活Aブロック勝者はダブルヒガシ キュウとの激戦制す",
+          "description": "漫才日本一決定戦『M-1グランプリ2026』（ABCテレビ・テレビ朝日系）最後の1枠をかけて行われる敗者復活戦が、20日に生放送（後3：00）。Aブロックは、ダブルヒガシが勝ち上がった。【写真】残り",
+          "url": "https://news.yahoo.co.jp/articles/fe3afde82a3e860802671acc5f8d524c139b74a4",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T03:48:17Z",
-          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/33adda728515be339050ff80b5c6d41609d3cabf09101b91bc901dd464f0a91e.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "『家庭教師ヒットマンREBORN!』新アニメの制作が決定。原作・天野明氏による描き下ろしイラスト＆コメントも公開【リボーン新アニメ】",
-          "description": "ジャンプフェスタ2027にて『家庭教師ヒットマンREBORN!』新プロジェクトとして、新作アニメの制作が発表された。",
-          "url": "https://www.famitsu.com/article/202612/98025",
-          "source": {
-            "name": "ファミ通"
-          },
-          "publishedAt": "2026-12-20T03:20:00Z",
-          "image": "https://cimg.kgl-systems.io/camion/files/98025/thumbnail_erPK.jpg?x=1280",
-          "language": "ja"
-        },
-        {
-          "title": "高速道路の一部で予防的通行止め",
-          "description": "中日本高速道路（ネクスコ中日本）や首都高速道路などは20日午前9時以降から、大雪が予想されるとして、中央自動車道や首都高速など高速道路6路線9区間で、予防的通行止めを開始した。解除の見通しは未定。",
-          "url": "https://news.yahoo.co.jp/pickup/6606915",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-20T02:45:00Z",
-          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/20/29f641d968ac30d17a6aec14fc3ce985d068a379e324017e0af16dfd50fa13ce.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "『ペルソナ』シリーズが最大80％オフ！『フロントミッション』『聖剣伝説』『すばせか』『イース』シリーズもお手頃価格に【eショップ・PS Storeのお薦めセール】",
-          "description": "次に遊ぶゲームを探している方は、セールでお得に手に入れてみてはいかがでしょうか。",
-          "url": "https://www.inside-games.jp/article/2026/12/20/193021.html",
-          "source": {
-            "name": "インサイド"
-          },
-          "publishedAt": "2026-12-20T02:15:03Z",
-          "image": "https://www.inside-games.jp/imgs/ogp_f/1823010.png",
-          "language": "ja"
-        },
-        {
-          "title": "＜駅伝365＞兄は「シン・山の神」初の全国高校駅伝に挑む仙台育英・黒田六花（毎日新聞）",
-          "description": "偉大な兄に続く活躍を目指す。 全国高校駅伝（20日・京都）の女子に出場する宮城・仙台育英の黒田六花（りっか）選手（3年）は4区（3キロ）で初めて出場メンバーに名を連ねた。最初で最後の都大路へ向けて「",
-          "url": "https://news.yahoo.co.jp/articles/fde0caa35c7c4980a9aa7ec6b37bc4f29d35295b",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-20T02:08:57Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000009-mai-000-3-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "通院や買い物で毎日着てしまう…！ワークマンの“大人かわいいアウター”羽織った瞬間からあたたかい！「ダボッと感が可愛い」「とても暖かいです」《購入レビュー》（ダイヤモンド・オンライン）",
-          "description": "「明日はなにを着て出かけよう」プチプラを愛する河合さんが、コスパのいいファッションアイテムをご紹介します。【画像17枚】ワークマンの“大人かわいいアウター”羽織った瞬間からあたたかい！● ワークマン",
-          "url": "https://news.yahoo.co.jp/articles/2dff9451470e6bc5044aa85fe29bca4094d280c0",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-20T01:12:17Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00406032-diamond-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-20T07:06:42Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261220-00000411-oric-000-3-view.jpg?exp=10800",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Ewura Karim Adams, Dr Sammy Ayeh emerge as NDC Deputy National Communications Officers",
-          "description": "Ewura Karim Adams and Dr Sammy Ayeh have emerged as winners of the National Democratic Congress (NDC) Deputy National Communications Officer positions, according to provisional results from the party’s 11th National Delegates Congress held at the Accra Sports Stadium. The two are reported to have secured the highest number of votes among six aspirants who […]",
-          "url": "https://www.myjoyonline.com/ewura-karim-adams-dr-sammy-ayeh-emerge-as-ndc-deputy-national-communications-officers/",
+          "title": "Boy, 4, critical in Randwick after Miranda ‘hazardous substance’ scare",
+          "description": "A young boy is fighting for life after an incident at a home in Sydney’s south, prompting a major emergency response and a police investigation.",
+          "url": "https://www.news.com.au/national/nsw-act/news/fouryearold-boy-in-critical-condition-after-reportedly-consuming-hazardous-substance-at-miranda-home/news-story/1a385da0ba2e0d30cb73c815b2871b67",
           "source": {
-            "name": "MyJoyOnline"
+            "name": "News.com.au"
           },
-          "publishedAt": "2026-12-20T04:56:18Z",
-          "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/One-3-1200x630.jpg",
+          "publishedAt": "2026-12-20T09:09:32Z",
+          "image": "https://content.api.news/v3/images/bin/48ed74a67ef98d5b12d2e44196068da9",
           "language": "en"
         },
         {
-          "title": "Cameras down: 'No phone' concerts catching on around the world",
-          "description": "American folk singer Phoebe Bridgers has become the latest major artist to impose a no-phones policy at her concerts.",
-          "url": "https://www.rnz.co.nz/life/music/cameras-down-no-phone-concerts-catching-on-around-the-world",
+          "title": "Jake LaRavia said the Lakers’ Saturday night victory over the Denver Nuggets “continues to set the standard of who we are as a team.”",
+          "description": "Benjamin Royer: Jake LaRavia said the Lakers’ Saturday night victory over the Denver Nuggets “continues to set the standard of who we are as a team.”",
+          "url": "https://sports.yahoo.com/nba/articles/jake-laravia-said-lakers-saturday-090844858.html",
           "source": {
-            "name": "RNZ"
+            "name": "Yahoo Sports"
           },
-          "publishedAt": "2026-12-20T04:55:26Z",
-          "image": "https://media.rnztools.nz/rnz/image/upload/s--i3r9vQDG--/t_tohu-badge-facebook/f_auto/q_auto/4JDBEVQ_AFP__20260209__96MG67M__v1__HighRes__ElSalvadorMusicConcert_jpg",
+          "publishedAt": "2026-12-20T09:08:44Z",
+          "image": "https://s.yimg.com/cv/apiv2/default/icons/favicon_y24_48x48.svg",
           "language": "en"
         },
         {
-          "title": "Double injury concern for Australia in Adelaide",
-          "description": "Australia sweat over injury concerns for Mitchell Starc and Alex Carey in the Adelaide Test.",
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/double-injury-concern-for-australia-in-adelaide",
+          "title": "Cyberattack hits Australia’s Home Affairs Department",
+          "description": "Department says it is “responding to a cyber incident affecting a limited number of non-core online services”.",
+          "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department",
           "source": {
-            "name": "ICC"
+            "name": "Al Jazeera"
           },
-          "publishedAt": "2026-12-20T04:50:54Z",
-          "image": "https://images.icc-cricket.com/image/upload/t_ratio16_9-size20-webp/prd/uv4nhw4jozoc7omtjd8i",
+          "publishedAt": "2026-12-20T09:08:25Z",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/2026-05-28T100002Z_1135925787_RC28ILAQV7NQ_RTRMADP_3_USA-MILITARY-SURVEILLANCE-1782183365.jpg?resize=1920%2C1440",
           "language": "en"
         },
         {
-          "title": "9 Dead, 11 Injured In Massive Fire At Furniture Factory In Gujarat",
-          "description": "According to officials at the New Civil Hospital, all nine workers died due to suffocation.",
-          "url": "https://www.ndtv.com/india-news/surat-factory-fire-9-dead-11-injured-in-massive-fire-at-furniture-factory-in-gujarat-12489321",
+          "title": "El Niño Nearly Doubles the Rate of Atmospheric CO₂ Growth - What Are the Risks?",
+          "description": "Driven by the El Niño climate phenomenon, atmospheric carbon dioxide has been accumulating at nearly twice its 10-year average rate this autumn, according to satellite data published in Nature",
+          "url": "https://news.by/eng/news/krugozor/el-nino-nearly-doubles-the-rate-of-atmospheric-co-growth-what-are-the-risks",
           "source": {
-            "name": "NDTV"
+            "name": "News.by"
           },
-          "publishedAt": "2026-12-20T04:49:02Z",
-          "image": "https://c.ndtvimg.com/2026-12/2bt3vo0h3_surat_625x300_20_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+          "publishedAt": "2026-12-20T09:08:05Z",
+          "image": "https://s3-minsk.becloud.by/media-assets/news-by/082f4b86-5d15-45c6-8efe-3a1c345f0fba/conversions/b4e13588-8187-4c46-a0f6-5cb59fcfa849-xl-___webp_1920.webp",
           "language": "en"
         },
         {
-          "title": "Pegg 'deeply disappointed' after failed space flight bid",
-          "description": "Astronaut Katherine Bennell-Pegg says she will continue to advocate for investment in space, writing that she always hoped her astronaut training \"would be the beginning of something for Australia, rather than the culmination of it\".",
-          "url": "https://www.abc.net.au/news/2026-12-20/katherine-bennell-pegg-responds-to-failed-bid-for-space-flight/107521480",
+          "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+          "description": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’",
+          "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
           "source": {
-            "name": "ABC News & Headlines – Australian Broadcasting Corporation"
+            "name": "The Guardian"
           },
-          "publishedAt": "2026-12-20T04:48:07Z",
-          "image": "https://live-production.wcms.abc-cdn.net.au/85711adfc07adfd714a2645a4fe223e3?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=261&width=862&height=485&imformat=generic",
+          "publishedAt": "2026-12-20T09:08:00Z",
+          "image": "https://i.guim.co.uk/img/media/162e6620601acd2ad087a90f27b31c03c147c733/254_0_2368_1894/master/2368.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7a18ee415eaa2ebfee345b20f5e14bc9",
           "language": "en"
         },
         {
-          "title": "When nearly half the homes are holiday houses, how does a town plan for growth?",
-          "description": "Hanmer Springs is looking to manage its growing pains as it balances an influx of holiday homes with an ageing permanent population.",
-          "url": "https://www.rnz.co.nz/news/regions_local-democracy-reporting/3281640/when-nearly-half-the-homes-are-holiday-houses-how-does-a-town-plan-for-growth",
+          "title": "50+ last-minute Amazon deals 2026: Save on Apple, Kindles, streaming and more",
+          "description": "We found over 50 great deals at Amazon that arrive before Christmas. Shop AirPods, Kindle e-readers, and Amazon Echo devices.",
+          "url": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-sundayy-deals-2026-clone",
           "source": {
-            "name": "RNZ"
+            "name": "Mashable"
           },
-          "publishedAt": "2026-12-20T04:48:01Z",
-          "image": "https://media.rnztools.nz/rnz/image/upload/s--79E64lG7--/t_tohu-badge-facebook/f_auto/q_auto/4JDLCX3_Hur1227LDRhanmer1_jpg",
+          "publishedAt": "2026-12-20T09:05:23Z",
+          "image": "https://helios-i.mashable.com/imagery/articles/00xsOOMFeGDzFwIC2Mk9zuO/hero-image.fill.size_1200x675.v1797757486.jpg",
           "language": "en"
         },
         {
-          "title": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean, Pentagon says",
-          "description": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-          "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
+          "title": "Africa Is Not Poor, but Much of Its Wealth Goes Uncounted: Director's Commentary in Al Jazeera",
+          "description": "Much of Africa's wealth leaks at the first sale, where the seller cannot check the price.",
+          "url": "https://unu.edu/africa-natural-resources/commentary/africa-not-poor-much-its-wealth-goes-uncounted-directors",
           "source": {
-            "name": "CBS News"
+            "name": "UNU | United Nations University"
           },
-          "publishedAt": "2026-12-20T04:47:46Z",
-          "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/5535b884-ec2c-4ad2-a21b-3ca93ea46703/thumbnail/1200x630/a062c9319c1488ee374e8cb10095ccd5/saturday-drug-boat-strike.jpg",
+          "publishedAt": "2026-12-20T09:04:56Z",
+          "image": "https://unu.edu/sites/default/files/styles/og_image/public/2026-12/aj_field_cover.jpg?itok=1H2pb3pS",
           "language": "en"
         },
         {
-          "title": "Mustapha Gbande, Felicia Dzifa Tegah elected NDC Deputy General Secretaries",
-          "description": "Mustapha Gbande and Felicia Dzifa Tegah have been elected Deputy General Secretaries of the National Democratic Congress (NDC) at the party’s 11th National Delegates Congress. The two emerged victorious in the contest for the two deputy general secretary positions held alongside other national executive elections at the Accra Sports Stadium on Saturday, December 19, 2026. Mr Gbande, a former Deputy General Secretary and member of the party’s communications team, is returning to the position. Ms Tegah, the incumbent National Deputy Women’s Organiser, moves into the party’s national administrative leadership after securing one of the two positions.",
-          "url": "https://www.myjoyonline.com/mustapha-gbande-felicia-dzifa-tegah-elected-ndc-deputy-general-secretaries/",
+          "title": "Chinese sea goddess Mazu gets her own boarding pass for flight to Thailand",
+          "description": "A statue of the Chinese sea goddess Mazu boarded a flight to Bangkok, complete with her own boarding pass and an assigned seat.",
+          "url": "https://mustsharenews.com/mazu-flight-thailand/",
           "source": {
-            "name": "MyJoyOnline"
+            "name": "Must Share News"
           },
-          "publishedAt": "2026-12-20T04:46:06Z",
-          "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-20-at-03.18.18-1200x630.jpeg",
+          "publishedAt": "2026-12-20T09:04:33Z",
+          "image": "https://mustsharenews.com/wp-content/uploads/2026/12/mazu-flight-thailand.jpg",
           "language": "en"
         },
         {
-          "title": "NTSA warns Kenyans against fake traffic fine messages, clarifies payment channels",
-          "description": "The National Transport and Safety Authority (NTSA) has warned motorists against fraudulent traffic violation notifications, cautioning Kenyans against clicking suspicious links or making payments through unofficial platforms. In…",
-          "url": "https://peopledaily.digital/news/ntsa-warns-kenyans-against-fake-traffic-fine-messages-clarifies-payment-channels",
+          "title": "'I refuse to go down like this': Hamilton man on how he navigates homelessness with 3 pets",
+          "description": "Jeff Cha, who was born and raised in Hamilton, started documenting his life of living on the streets as a way to \"showcase a different perspective,\" and has found as small, mostly supportive community in the process.",
+          "url": "https://www.cbc.ca/news/canada/hamilton/jeff-cha-hamilton-homelessness-9.7467142",
           "source": {
-            "name": "People Daily"
+            "name": "CBC"
           },
-          "publishedAt": "2026-12-20T04:45:47Z",
-          "image": "https://peopledaily.digital/wp-content/uploads/2026/12/NTSA-fake-message.png",
+          "publishedAt": "2026-12-20T09:03:55Z",
+          "image": "https://i.cbc.ca/ais/90c96488-3354-4948-ae17-cda983b79e41,1797609965394/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C4240%2C2385%29%3BResize%3D620",
           "language": "en"
         },
         {
-          "title": "Zimbabwean Whizkid Shines In Australia With 98.4 ATAR, Becomes College Dux",
-          "description": "By Dorrothy Moyo | From juggling three part-time jobs to studying university-level mathematics while still in secondary school, Zimbabwean teenager Shayne Manyere has reportedly emerged as the top academic student at Marymede Catholic College in South Morang, Victoria, Australia. The 18-year-old school captain has reportedly been named the college’s 2026 Dux after achieving an outstanding…",
-          "url": "https://www.zimeye.net/2026/12/20/zimbabwean-whizkid-shines-in-australia-with-98-4-atar-becomes-college-dux/",
+          "title": "Clicking 'no tip' more often? You're not alone, survey finds",
+          "description": "A recent poll found that fewer Canadians are almost always leaving a tip, especially for food delivery drivers and at the coffee shop. The results indicate consumers are genuinely changing their tipping habits — and that could have a cascading effect for workers and businesses.",
+          "url": "https://www.cbc.ca/news/business/canadians-tipping-less-no-tipping-model-9.7467008",
           "source": {
-            "name": "ZimEye"
+            "name": "CBC"
           },
-          "publishedAt": "2026-12-20T04:43:28Z",
-          "image": "https://www.zimeye.net/wp-content/uploads/2026/12/IMG_9128.jpeg",
+          "publishedAt": "2026-12-20T09:03:02Z",
+          "image": "https://i.cbc.ca/ais/aa317d0c-8d82-4edc-837e-fde1202214c6,1795210715929/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620",
           "language": "en"
         }
       ]
