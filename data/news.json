@@ -1,10 +1,98 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-19T23:47:37.718Z",
+  "updatedAt": "2026-12-20T03:57:19.577Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
+        {
+          "title": "【経過】最上位Ｌに復帰の日大アメフト「有志の会」監督は甲子園＆ライスボウル３連覇の伝説QB（日刊スポーツ）",
+          "description": "＜アメリカンフットボール関東大学リーグ・チャレンジマッチ（入れ替え戦）：日大28－9日体大＞◇19日◇東京・アミノバイタルフィールド【写真】昇格が決まり涙を流す日大DL会田空都 部員の違法薬物事件で",
+          "url": "https://news.yahoo.co.jp/articles/f4923c6aeb245d3edb1d4772066287547c8b5ca8",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-19T14:55:17Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-42191336-nksports-000-4-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携（ギズモード・ジャパン）",
+          "description": "あれ、これってずっとAppleのAIにやってほしかったことでは？OpenAIが12月18日（日本時間）、ChatGPTとiPhoneの連携機能を発表しました。Apple Watchとdotsの連携も",
+          "url": "https://news.yahoo.co.jp/articles/d1c61dd56a33d119a0c8fc145acdae4c94f7ed1d",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-19T13:00:02Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000018-giz-000-1-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "【J1】小林悠、涙のラストマッチ！ 川崎Fが4発大勝、試合終了の笛とともに仲間たちが駆け寄り熱い抱擁",
+          "description": "試合終了を告げるホイッスルは、ひとりのレジェンドの現役生活に終わりを告げる笛でもあった。【動画】涙の小林悠に仲間たちが次々と駆け寄る…現役最後のホイッスルが鳴り響いた瞬間12月19日、2026/27",
+          "url": "https://news.yahoo.co.jp/articles/8a345dd0ef88074d7397b13e02aeb38fe23190bc",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-19T12:59:27Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015029-sporting-000-1-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "Siriに求めていたのはこれなんですけど。ChatGPTがiPhoneの標準アプリと連携",
+          "description": "OpenAIが12月18日に発表したiPhone連携機能により、ChatGPTからリマインダーやアラームなどの標準アプリを操作できるようになりました。\n過去の会話からタスクを自動でリストアップして登録するなど、複数のアプリを横断した作業が可能になったんです。",
+          "url": "https://www.gizmodo.jp/article/2612-chatgpt-iphone-integration/",
+          "source": {
+            "name": "Gizmodo"
+          },
+          "publishedAt": "2026-12-19T12:30:00Z",
+          "image": "https://media.loom-app.com/loom/2026/12/19/0d00aaff-e3bb-436e-a5b1-2ddb349d3d44/original.png?w=1200&h=630",
+          "language": "ja"
+        },
+        {
+          "title": "最新iOS 27.3はこれがべんり。古めなiPhoneでも使える機能が登場したよ",
+          "description": "12月15日から配信が始まったiOS 27.3では、スタンバイの新文字盤やSafariの適応型ダークモードがiPhone 11以降の機種で利用可能に。登場した新機能をまとめました。",
+          "url": "https://www.gizmodo.jp/article/ios27-3-features-older-iphone-siriai-healthcare/",
+          "source": {
+            "name": "Gizmodo"
+          },
+          "publishedAt": "2026-12-19T12:15:00Z",
+          "image": "https://media.loom-app.com/loom/2026/12/19/b1f7819e-aabc-456a-ab01-f6cecaaa3fd8/original.png?w=1200&h=630",
+          "language": "ja"
+        },
+        {
+          "title": "映画「SHIROBAKO」のメインキャストとして賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和が出演決定！2027年4月23日(金)全国劇場公開！",
+          "description": "「乃木坂46」のオフィシャルウェブサイト。最新の出演情報やスケジュール、メンバープロフィール、ディスコグラフィ、ライブ情報などを掲載しています。",
+          "url": "https://www.nogizaka46.com/s/n46/news/detail/102518?ima=0734",
+          "source": {
+            "name": "乃木坂46公式サイト"
+          },
+          "publishedAt": "2026-12-19T12:06:41Z",
+          "image": "https://www.nogizaka46.com/files/46/news/102518_20327_1.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "映画「SHIROBAKO」のメインキャストとして賀喜遥香、遠藤さくら、筒井あやめ、中西アルノ、井上和が出演決定！2027年4月23日(金)全国劇場公開！",
+          "description": "「乃木坂46」のオフィシャルウェブサイト。最新の出演情報やスケジュール、メンバープロフィール、ディスコグラフィ、ライブ情報などを掲載しています。",
+          "url": "https://www.nogizaka46.com/s/n46/news/detail/102518",
+          "source": {
+            "name": "乃木坂46公式サイト"
+          },
+          "publishedAt": "2026-12-19T12:06:41Z",
+          "image": "https://www.nogizaka46.com/files/46/news/102518_20327_1.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "1万台が完売した『サイバーパンク』のスマートグラス。さらにサイバーになって帰ってきた",
+          "description": "VITUREとCD PROJEKT REDのコラボ第2弾となるXRグラス「VITURE Luma Cyber Ultra」が登場。6DoF対応で頭の動きや顔の接近を認識し、152インチ相当の大画面でのゲーム体験が向上する。価格は599ドル。",
+          "url": "https://www.gizmodo.jp/article/viture-luma-cyber-ultra_smart-glasses/",
+          "source": {
+            "name": "Gizmodo"
+          },
+          "publishedAt": "2026-12-19T12:00:00Z",
+          "image": "https://media.loom-app.com/loom/2026/12/16/661d0977-e611-4226-ae8c-937dc2f3aa26/original.jpg?w=1200&h=630",
+          "language": "ja"
+        },
         {
           "title": "J1通算144得点の小林悠が現役ラストマッチ、ギネス記録も持つ川崎F一筋のストライカーがスパイクを脱ぐ「ボロボロになるまでやり切った」（サッカーキング）",
           "description": "川崎フロンターレ一筋17シーズン目の元日本代表FW小林悠が現役ラストマッチを迎えた。【動画】小林悠、17年間の現役生活を終えた瞬間 19日、2026/27明治安田J1リーグ 第20節の川崎フロンター",
@@ -26,205 +114,117 @@
           "publishedAt": "2026-12-19T11:01:19Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-01274979-fnnprimev-000-1-view.jpg?exp=10800",
           "language": "ja"
-        },
-        {
-          "title": "スピッツが『日本レコード大賞』に初出演 全出演アーティスト＆歌唱曲出そろう【一覧あり】",
-          "description": "12月30日（水）に放送される『第68回 輝く！日本レコード大賞』（TBS系 午後5時30分～10時）に、「特別賞」を受賞したの出演が決定した。 スピッツは1991年にメジャーデビューし、「ロビンソ",
-          "url": "https://news.yahoo.co.jp/articles/733d39696945c98e0a005dce4c9692c4f0eab073",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-19T10:24:04Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015008-tvlife-000-1-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "12月21日から政策金利は1.5％程度へ。変動金利・3000万円の住宅ローンは0.5％上がると月々の返済がいくら増える？（LIMO）",
-          "description": "日本銀行は2026年12月18日の金融政策決定会合で、政策金利を1.5％程度に引き上げることを決めました。新しい金利は12月21日から適用されます。◆【画像】住宅ローン3000万円の変動金利が上がっ",
-          "url": "https://news.yahoo.co.jp/articles/bc8c8f04acc203ccbbc02c6a80d087d35eedb545?page=2",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-19T09:01:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00015129-toushin-000-1-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "天問2号 カモオアレワ",
-          "description": "中国の探査機「天問2号」が12月5日、地球の準衛星「カモオアレワ」で試料を採取した。日本と米国に続く3カ国目の成果で、中国国家航天局は採取を実施した天体として最小だとしている。この小さな天体は、本当に月のかけらなのだろうか。",
-          "url": "https://wired.jp/article/tianwen-2-collects-sample-from-earths-quasi-moon-kamooalewa/",
-          "source": {
-            "name": "WIRED.jp"
-          },
-          "publishedAt": "2026-12-19T09:00:00Z",
-          "image": "https://media.wired.jp/photos/6b260c463ed6123510c60b01/16:9/w_1280,c_limit/2.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "数字もインデックスも針もない腕時計。「ベル＆ロス」の新作は、月を中心に天体が時を刻む！【世界250本限定】",
-          "description": "文字盤に浮かぶ大きな月。その周囲を巡る火星、地球、小惑星が時刻を知らせる。ベル＆ロスから、宇宙好きはもちろん、時計好きの好奇心をも刺激する世界限定250本の「BR-03 アストロ ムーン」が登場した。",
-          "url": "https://www.webuomo.jp/watch/news/v2z38w/",
-          "source": {
-            "name": "UOMO"
-          },
-          "publishedAt": "2026-12-19T09:00:00Z",
-          "image": "https://img.webuomo.jp/article/sns/image/eb/ebd61631-3cad-4fc2-bb97-ac395e58c405-1200x630.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "【高校駅伝】男子の鳥取城北が悲願Ｖへ、大牟田から部員の集団転校を経て２度目の都大路",
-          "description": "20日号砲の全国高校駅伝（たけびしスタジアム京都発着）の開会式が19日、京都市内で開催された。都道府県代表47校と、各地区代表11校を合わせた男女各58校が日… - 日刊スポーツ新聞社のニュースサイト、ニッカンスポーツ・コム（nikkansports.com）。",
-          "url": "https://www.nikkansports.com/sports/athletics/news/202612190001000.html?mode=all",
-          "source": {
-            "name": "日刊スポーツ"
-          },
-          "publishedAt": "2026-12-19T08:25:00Z",
-          "image": "https://www.nikkansports.com/sports/athletics/news/img/202612190001000-w500_0.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "【レポート】M!LK曽野舜太、1st写真集発売記念イベントでイタリア語でメッセージするも会場の反応に「この空気になりますよね（笑）」（THE FIRST TIMES）",
-          "description": "M!LKの曽野舜太が、1st写真集『曽野まんま』の発売を記念して、12月19日に東京・ベルサール渋谷ガーデンにて、写真集発売記念イベントを開催した。【画像】滅ポーズを披露する、曽野舜太■スタッフから",
-          "url": "https://news.yahoo.co.jp/articles/96b54d77fec9d001c25a8f0f28f3f6057ab4ba0f",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-19T08:23:42Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00000018-mnet-000-1-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "日銀、政策金利を31年ぶりの高水準に──BTCは約1億2000万ドルのロング清算も4万5000ドル台を維持【価格分析】（NADA NEWS）",
-          "description": "●日本銀行（BOJ）は12月18日、政策金利を1995年以来の高水準となる1.5％程度に引き上げると決めた。同日、暗号資産（仮想通貨）のビットコイン（BTC）は4万5000ドル台を回復した。●米国の",
-          "url": "https://news.yahoo.co.jp/articles/05b91137adfc02f0e5cc506e926c083e857b0f19",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-19T08:00:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261219-00417260-coindesk-000-1-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "ガジェットに「カチッと感」がほしいときは8BitDoのマイクロ・コントローラー",
-          "description": "重さ25グラム、フィジェット感のある8BitDo Microは、カチッとした物理的なフィードバックが特徴のミニコントローラー。キーボードの代わりになるので出番が多い。",
-          "url": "https://www.gizmodo.jp/article/2612-8bitdo-micro-controller/",
-          "source": {
-            "name": "Gizmodo"
-          },
-          "publishedAt": "2026-12-19T07:30:00Z",
-          "image": "https://media.loom-app.com/loom/2026/12/18/b3cc2c04-5ab7-4b23-9e01-cb7ffde3b072/original.jpg?w=1200&h=630",
-          "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Samantha Ruth Prabhu Recalls Being 'Absolutely Terrified' Of Childbirth As Son Dev Turns One Month Old",
-          "description": "Samantha also spoke about how strength training helped her through pregnancy and postpartum recovery",
-          "url": "https://www.ndtv.com/lifestyle/samantha-ruth-prabhu-recalls-being-absolutely-terrified-of-childbirth-as-son-dev-turns-one-month-old-12487262",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "description": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit",
           "source": {
-            "name": "NDTV"
+            "name": "Al Jazeera"
           },
-          "publishedAt": "2026-12-19T11:46:58Z",
-          "image": "https://c.ndtvimg.com/2026-12/xjoddwwpu_samantha_625x300_19_December_26.png?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+          "publishedAt": "2026-12-19T15:56:15Z",
+          "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440",
           "language": "en"
         },
         {
-          "title": "Thomas Müller on top form in interview after MLS triumph: \"We want the reach, after all\"",
-          "description": "After winning the 36th title of his career, the championship with the Vancouver Whitecaps, Müller makes an impression. And not just with a good joke.",
-          "url": "https://www.goal.com/en/news/we-want-the-reach-after-all-thomas-mueller-on-top-form-in-interview-after-mls-triumph/blt51969243fe36703a",
+          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "description": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
           "source": {
-            "name": "Goal.com"
+            "name": "The Guardian"
           },
-          "publishedAt": "2026-12-19T11:46:41Z",
-          "image": "https://assets.goal.com/images/v3/imago-sport-1087124433/crop/MM5DINRUGA5DENRRGA5G433XMU5DAORSGQZA====/imago-image.jpeg",
+          "publishedAt": "2026-12-19T15:55:00Z",
+          "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=07b5cf6bc5f8d52dd1ce3e76e1048f60",
           "language": "en"
         },
         {
-          "title": "\"Endgame For...': PM Modi's Avengers-Themed Post On Instagram",
-          "description": "With the post, PM Modi covered the most prominent achievements of his government, including the Ram Temple, Chandrayaan, the semiconductor push and the recently passed women's reservation in Parliament.",
-          "url": "https://www.ndtv.com/india-news/pm-narendra-modis-avengers-themed-post-on-instagram-endgame-for-12487258",
+          "title": "The S&P 500 Is Sitting On A Powder Keg: My Market Outlook Prediction For 2027",
+          "description": "The S&P 500 is expected to end 2027 at 6,206.13, at least 15% below current levels; a 20%–40% cycle decline would not be a surprise.",
+          "url": "https://seekingalpha.com/article/4979201-the-s-and-p-500-is-sitting-on-a-powder-keg-my-market-outlook-prediction-for-2027",
           "source": {
-            "name": "NDTV"
+            "name": "Seeking Alpha"
           },
-          "publishedAt": "2026-12-19T11:46:36Z",
-          "image": "https://c.ndtvimg.com/2026-12/cwfkjyekm_modi_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+          "publishedAt": "2026-12-19T15:54:46Z",
+          "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1402586564/image_1402586564.jpg?io=getty-c-og",
           "language": "en"
         },
         {
-          "title": "Govt fuel subsidy scheme to end on Dec 20: IT ministry",
-          "description": "Funds allocated for fuel subsidy exhausted: Khurram Schehzad.  FM aide says Rs75 billion allocated for fuel subsidy scheme.Tokens already issued for 800cc cars valid until Dec 30: sources. ISLAMABAD: The Prime...",
-          "url": "https://www.geo.tv/latest/695704-govt-fuel-subsidy-scheme-to-end-on-december-20-sources",
+          "title": "Oburu vows to uphold Jaramogi, Raila's legacy",
+          "description": "Oburu Oginga vows to uphold Jaramogi and Raila Odinga's legacy after his appointment as Luo patron and spokesperson in Kisumu",
+          "url": "https://www.the-star.co.ke/news/2026-12-19-oburu-vows-to-uphold-jaramogi-railas-legacy",
           "source": {
-            "name": "Geo News"
+            "name": "The Star, Kenya"
           },
-          "publishedAt": "2026-12-19T11:46:00Z",
-          "image": "https://www.geo.tv/assets/uploads/updates/2026-12-19/695704_044723_updates.jpg",
+          "publishedAt": "2026-12-19T15:54:00Z",
+          "image": "https://cdn.radioafrica.digital/image/2026/12/6f4eac07-9c2d-494a-837f-f596b92096de.webp?1797700683495",
           "language": "en"
         },
         {
-          "title": "King Advance Booking: Shah Rukh Khan delivers fourth best start to presales for a Bollywood film in national chains",
-          "description": "Shah Rukh Khan commands an enormous following, and that following has time and time again delivered strong advances for his films.",
-          "url": "https://www.pinkvilla.com/entertainment/box-office/king-advance-booking-shah-rukh-khan-delivers-fourth-best-start-to-presales-for-a-bollywood-film-in-national-chains-1407021",
+          "title": "Lleyton lashes Lions in Stormers romp",
+          "description": "Speedster Lleyton Davids scored four tries in the Stormers’ convincing bonus-point win against the Lions at Cape Town Stadium on Saturday.",
+          "url": "https://www.sarugbymag.co.za/lleyton-lashes-lions-in-stormers-romp/",
           "source": {
-            "name": "Pinkvilla"
+            "name": "SA Rugby magazine"
           },
-          "publishedAt": "2026-12-19T11:45:45Z",
-          "image": "https://www.pinkvilla.com/images/2026-12/899113403_king-3.jpg",
+          "publishedAt": "2026-12-19T15:50:52Z",
+          "image": "https://www.sarugbymag.co.za/wp-content/uploads/2026/12/Lleyton-Davids-try-Stormers-19-Dec-2026-e1797694967166.jpg",
           "language": "en"
         },
         {
-          "title": "Monaghan GP urging public to get flu vaccine",
-          "description": "Older age groups have the highest uptake levels for the flu vaccine.",
-          "url": "https://www.northernsound.ie/news/monaghan-gp-urging-public-to-get-flu-vaccine-296756",
+          "title": "The Top Stocks to Double Up on for 2027",
+          "description": "AMD and Marvell are two 2027 winning stocks to double up on right now.",
+          "url": "https://www.fool.com/investing/2026/12/19/the-top-stocks-to-double-up-on-for-2027-amd-mrvl/",
           "source": {
-            "name": "Northern Sound"
+            "name": "The Motley Fool"
           },
-          "publishedAt": "2026-12-19T11:42:54Z",
-          "image": "https://img.resized.co/northernsound-ie/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczpcXFwvXFxcL2ltZy5ub3J0aGVybnNvdW5kLmllXFxcL3Byb2RcXFwvdXBsb2Fkc1xcXC8xLTEucG5nXCIsXCJ3aWR0aFwiOjEyMDAsXCJoZWlnaHRcIjo2MjcsXCJkZWZhdWx0XCI6XCJodHRwczpcXFwvXFxcL3d3dy5ub3J0aGVybnNvdW5kLmllXFxcL2ltYWdlc1xcXC9uby1pbWFnZS5wbmdcIixcIm9wdGlvbnNcIjpbXX0iLCJoYXNoIjoiZjNkNGNjNGQ4OTZiNjJlYWRjZmZjNzk3ZWNlMzMzYTVmNWFiMzI1OSJ9/monaghan-gp-urging-public-to-get-flu-vaccine.png",
+          "publishedAt": "2026-12-19T15:50:01Z",
+          "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F921b7b3d464cb345a2dd449fef6247475b7013b3-4739x2666.jpg&w=1200&op=resize",
           "language": "en"
         },
         {
-          "title": "Beyond Politics: Reflecting on Asiedu Nketiah’s communication and leadership legacy",
-          "description": "As the National Democratic Congress (NDC) goes to the polls to elect its national executives, perhaps one conversation that has not received enough attention is the leadership legacy of its outgoing National Chairman, Johnson Asiedu Nketiah. Having served as General Secretary for 17 years and National Chairman for four years, Asiedu Nketiah’s departure marks the […]",
-          "url": "https://www.myjoyonline.com/beyond-politics-reflecting-on-asiedu-nketiahs-communication-and-leadership-legacy/",
+          "title": "Global Health 2 Course 2027: Free Online Global Health Certificate Programme Opens Registration",
+          "description": "The Global Health 2 Course 2027 is offering students and aspiring global health professionals an opportunity to expand their knowledge of international health",
+          "url": "https://www.globalsouthopportunities.com/2026/12/19/course-15/",
           "source": {
-            "name": "MyJoyOnline"
+            "name": "Global South Opportunities"
           },
-          "publishedAt": "2026-12-19T11:42:38Z",
-          "image": "https://www.myjoyonline.com/wp-content/uploads/2026/07/Asiedu-Nketiah_new.jpg",
+          "publishedAt": "2026-12-19T15:49:14Z",
+          "image": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/12/1797611002345.jpeg",
           "language": "en"
         },
         {
-          "title": "Pakistan condemns killing of 'civilian' by BSF",
-          "description": "Pakistan condemns the killing of a reportedly unarmed civilian by BSF near the India-Pakistan border amid heightened security operations.",
-          "url": "https://www.thehindu.com/news/international/pakistan-condemns-killing-of-civilian-by-bsf/article71834949.ece",
+          "title": "Chinese envoy pledges more support for Kenya-China library hub",
+          "description": "China pledges more support for the Kenya-China library hub in Nairobi, boosting cultural exchange, learning and people-to-people ties.",
+          "url": "https://www.the-star.co.ke/news/2026-12-19-chinese-envoy-pledges-more-support-for-kenya-china-library-hub",
           "source": {
-            "name": "The Hindu"
+            "name": "The Star, Kenya"
           },
-          "publishedAt": "2026-12-19T11:41:55Z",
-          "image": "https://th-i.thgim.com/public/incoming/m8bfwp/article71834968.ece/alternates/LANDSCAPE_1200/20250812312L.jpg",
+          "publishedAt": "2026-12-19T15:49:00Z",
+          "image": "https://cdn.radioafrica.digital/image/2026/12/15e82159-c391-4d97-8d0f-5111f99eacb9.webp?1797696734560",
           "language": "en"
         },
         {
-          "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-          "description": "Cambridge University said its chancellor has temporarily stepped back from some official duties following alleg...",
-          "url": "https://businessday.ng/world/article/cambridge-university-chancellor-steps-back-from-duties-over-serious-misconduct-allegations/",
+          "title": "Burnham reopens speculation about 2027 general election as Labour MPs ‘circle date’",
+          "description": "A number of Labour MPs told The Independent they still expect Andy Burnham to go to the country next year – and have already identified which day",
+          "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-general-election-date-labour-b3105671.html",
           "source": {
-            "name": "Business News Nigeria"
+            "name": "The Independent"
           },
-          "publishedAt": "2026-12-19T11:40:42Z",
-          "image": "https://cdn.businessday.ng/wp-content/uploads/2026/12/TELEMMGLPICT000431007578_17975179308120_trans_NvBQzQNjv4Bq8yhrLEsLhdWe55aaiop8G5SIdrHmH6OrtYWLVMcfiD4.webp",
+          "publishedAt": "2026-12-19T15:48:00Z",
+          "image": "https://static.independent.co.uk/2026/12/19/12/01MA73PMK5YG81PG55WCWPE9AP.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
           "language": "en"
         },
         {
-          "title": "Persistent fatigue despite getting enough sleep: Doctors reveal possible causes, warning signs and when to seek medical help",
-          "description": "Still feeling drained despite getting adequate sleep? From anaemia and thyroid disorders to sleep apnoea, here's what experts say could be behind your fatigue. | Health",
-          "url": "https://www.hindustantimes.com/lifestyle/health/persistent-fatigue-despite-getting-enough-sleep-doctors-reveal-possible-causes-warning-signs-and-when-to-seek-medical-help-101797677421909.html",
+          "title": "Micheál Martin's son marries long-term partner in Dingle",
+          "description": "Micheál Aodh Martin married his long-term partner Maryclaire Lynch in Dingle, Co Kerry, today.",
+          "url": "https://www.thejournal.ie/micheal-martin-son-marriage-7264525-Dec2026/",
           "source": {
-            "name": "Hindustan Times"
+            "name": "The Journal"
           },
-          "publishedAt": "2026-12-19T11:40:19Z",
-          "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Screenshot_2026-02-24_124005_1771917053740_1771917059635_1797677904441_8aoQ_2bbad8e1-801a-49ea-a797-f6b90103dab2_9Bxt.png",
+          "publishedAt": "2026-12-19T15:48:00Z",
+          "image": "https://img2.thejournal.ie/article/7264525/river/?height=400&version=7264539",
           "language": "en"
         }
       ]
