@@ -1,229 +1,229 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-21T14:29:14.918Z",
+  "updatedAt": "2026-12-21T22:24:28.737Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "【為替】12/21～12/25の米ドル／円を予想する",
-          "description": "先週（12月14日週）の振り返り＝米ドル高・円安、一時162円台に。今週（12月21日週）の注目点＝クリスマスで薄商い、クリスマス明けの動き要注意",
-          "url": "https://media.monex.co.jp/articles/-/30746",
+          "title": "関東広範囲で積雪 雪にも負けず高尾山登山や皇居ラン楽しむ人も 慣れない雪道でのスリップ事故で大渋滞発生",
+          "description": "お地蔵さんの頭の上にのっていたのは、かさではなく5cmほどの積もった雪。人気観光地、高尾山で知られる東京の八王子市では朝から雪が降り積もりました。20日から関東の広い範囲で降り始めた雪。21日の未明",
+          "url": "https://news.yahoo.co.jp/articles/03cb804f14455c2bba37d575e2af75f964bd8299",
           "source": {
-            "name": "マネクリ"
+            "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-21T02:10:00Z",
-          "image": "https://media.monex.co.jp/mwimgs/a/7/-/img_a7c9ac1cbc7b099076c75c9fb3211e45544367.png",
+          "publishedAt": "2026-12-21T10:00:43Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-01275858-fnn-000-1-thumb.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "東京23区中古マンション価格、半年下落 都心値下げ率はリーマン後水準",
-          "description": "東京23区の中古マンション価格の下落が半年に及んできた。住宅ローン金利の上昇や物価高などを受けて、実需層の購入予算が縮小している。都心部では投資目的の購入も鈍り、値下げ率が2008年のリーマン・ショック後以来の大きさとなっている。不動産調査会社の東京カンテイ（東京・品川）によると、中古マンションの11月の平均希望売り出し価格は東京23区で、前月比2.2%安の70平方メートルあたり1億2152万",
-          "url": "https://www.nikkei.com/article/DGXZQOUB169S50W6A211C2000000/",
+          "title": "公園で車暴走…女性はねられ死亡 4歳女児はマンホールに転落 運転手の男「車に乗った当初から違和感」",
+          "description": "大阪府岸和田市で、公園内で女性が車にはねられ死亡し、一緒にいた4歳の女の子がマンホールに転落しました。逮捕された運転手の男は「車に乗った当初から違和感があった」と供述しています。",
+          "url": "https://news.ntv.co.jp/category/society/aea9d12d555747d09037028220d7d66f",
+          "source": {
+            "name": "日テレNEWS NNN"
+          },
+          "publishedAt": "2026-12-21T09:49:01Z",
+          "image": "https://news.ntv.co.jp/gimage/n24/articles/f2a28a01bdfe47a2a6962f1e3ed833e4/2777d3db7491a3dd59459905620e632d99e68a829550462472793f1b4aebf664.jpg?w=1200",
+          "language": "ja"
+        },
+        {
+          "title": "三井住友銀行アプリ、iOS 18未満のサポート終了へ――不正出金報道が関係か 同行に理由を聞いた",
+          "description": "三井住友銀行は12月23日から、銀行アプリのiOS 18未満のサポートを順次終了する。同行はITmedia NEWSの取材に対し、古いiOSを狙った端末乗っ取りの情報を受け、以前から対応を検討していたと説明した。",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004254/",
+          "source": {
+            "name": "ITmedia"
+          },
+          "publishedAt": "2026-12-21T09:46:41Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/21/2000004254/10015476/2048",
+          "language": "ja"
+        },
+        {
+          "title": "懐かしくも新しい「折りたたみケータイ」を試す（CNET Japan）",
+          "description": "Commodoreが6月に発表した折りたたみ式携帯電話「Callback 8020」（399ドル、約6万4500円から）は、スマートフォンと従来型の携帯電話の中間を狙った端末だ。「WhatsApp」",
+          "url": "https://news.yahoo.co.jp/articles/7d16ed30816f599924bfa4a3639e4b49271514c2",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-21T09:32:00Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-35256727-cnetj-000-2-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "横山裕、怪盗集団に 風間俊介、増田貴久（NEWS）、木村昴を率いる【『ドッキリ大晦日』出演者一覧】",
+          "description": "千鳥（大悟、ノブ）と渡辺直美がMCを務める、12月31日放送の日本テレビ系『ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館』（後6：00～後9：00）のゲスト第4弾が21日、発表された。横山裕（SU",
+          "url": "https://news.yahoo.co.jp/articles/46efd91c299f2cb5fd0ac651e4aa0b09916f3f77",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-21T09:00:00Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000455-oric-000-1-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "冬ボーナス「3社に1社」100万円超、AI特需で増額業種8割 日経調査",
+          "description": "日本経済新聞社がまとめた2026年冬のボーナス調査によると、1人あたりの支給額（加重平均）は前年比4.89%増の105万4319円で、4年連続で過去最高を更新した。人工知能（AI）関連の特需が幅広い業種に波及し、支給額が100万円を超えた企業は初めて3社に1社に達した。上場企業を中心に直近3年間を比較できる460社を対象に12月1日時点のデータを集計した。支給額は6年連続で増え、1975年の調",
+          "url": "https://www.nikkei.com/article/DGXZQOUC11AC80R11C26A2000000/",
           "source": {
             "name": "日本経済新聞"
           },
-          "publishedAt": "2026-12-21T02:00:00Z",
-          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4046537017122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2132caefd52fb061ada553c75cea680d",
+          "publishedAt": "2026-12-21T09:00:00Z",
+          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4049114017122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2335d06537672fd898d0786d4386c465",
           "language": "ja"
         },
         {
-          "title": "【ウインターカップ女子】世界で実力を証明した竹内みやは、高校最後の大舞台で名門・桜花学園を５年ぶりの頂点に導けるか（webスポルティーバ）",
-          "description": "12月23日に開幕する第79回全国高等学校バスケットボール選手権大会（SoftBank ウインターカップ2026）。年々注目度が増す高校生最後の大舞台で、今年はどんな戦いが繰り広げられるのか。ここで",
-          "url": "https://news.yahoo.co.jp/articles/16f17c0b32c6ebff1242d1c465be76846f223709",
+          "title": "トランプの発言を都合よく改変？ アメリカから「不正確」と指摘された中国が取った「苦しい対応」",
+          "description": "ドナルド・トランプ米大統領の発言を巡り、中国外交部の発表が米国務省から不正確だと指摘される事態となっている。【動画】習近平との夕食会では台湾についてほとんど話さなかったと明言するトランプトランプは1",
+          "url": "https://news.yahoo.co.jp/articles/e31a79642719e457d98216c9ace60bf0f1ee2af8",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-21T01:16:27Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-01128460-sportiva-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-21T08:30:51Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00010007-newsweek-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "メモリ8GBでもタブは閉じなくていい。Edgeを1時間放置したら性能ほぼ元通り ～パソコン工房「STYLE",
-          "description": "メモリ価格の高騰を受け、エントリークラスのノートPCでは、メモリを8GBに抑えたモデルが増えてきている。今回紹介するパソコン工房の15.6型ノートPC「iiyama PC STYLE-15FH127-C7-UCEX」もその1つだ。",
-          "url": "https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2166051.html",
-          "source": {
-            "name": "PC Watch"
-          },
-          "publishedAt": "2026-12-21T01:16:10Z",
-          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/051/P01.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "関東の週間天気 クリスマスは雨に 26日はまた平地でも雪の可能性",
-          "description": "関東地方は、明日22日(火)と23日(水)は広く晴れるでしょう。24日(木)のクリスマスイブは日中の寒さが和らぎますが、25日(金)のクリスマスは雨の降る所が多くなりそうです。26日(土)はまた平地でも雪の降る可能性があり、寒さも厳しくなるでしょう。",
-          "url": "https://tenki.jp/forecaster/s_ono/2026/12/21/41712.html",
-          "source": {
-            "name": "tenki.jp"
-          },
-          "publishedAt": "2026-12-21T00:54:33Z",
-          "image": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/417/41712/main/20261221092301/large.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "関東で雪 鉄道・高速道路・空の便・物流などへの影響 停電情報 昼頃にかけて再び雪やみぞれの可能性",
-          "description": "関東では21日朝にかけて広い範囲で雪が降りました。積雪量や交通への影響などは以下の通りです（記載がないものは午前8時現在）大雪注意報神奈川県西部積雪栃木･奥日光　26cm、宇都宮　3cm（午前7時）群馬･草津　24cm、みなかみ町藤原　3cm（午前7時）山梨･河口湖　11cm（午前7時）埼玉･熊谷　1cm（午前7時）24時間降雪量関東北部の山地･平地　1㎝関東南部の平地　1㎝箱根～多摩･秩父　5㎝甲信　3㎝JR【中央本線】高尾～小淵沢 一部列車に遅れ【青梅線】青梅～奥多摩で運転再開【吾妻線】渋…",
-          "url": "https://www.fnn.jp/articles/-/1175434",
-          "source": {
-            "name": "FNNプライムオンライン"
-          },
-          "publishedAt": "2026-12-20T23:43:00Z",
-          "image": "https://fnn.ismcdn.jp/mwimgs/8/d/1200/img_8dda0598cdab8b096b8ff15124f31d34247608.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "「ブラッサム」錦戸亮「銀児は怖さと憎めなさが同居する人物」",
-          "description": "現在放送中の連続テレビ小説「ブラッサム」。珠(石橋静河)は、新進気鋭の若き小説家・西尾一路(染谷将太)との別離を経て、作家として新たな挑戦を始めます。そんな中、愛人との心中事件を起こした洋画家・夏井銀児(錦戸亮)に興味を抱き、小説執筆のため取材を試みることに。ミステリアスで、見るからに一筋縄でいかない人物、夏井を演じる",
-          "url": "https://www.steranet.jp/articles/130713",
-          "source": {
-            "name": "ステラnet"
-          },
-          "publishedAt": "2026-12-20T23:18:04Z",
-          "image": "https://www.steranet.jp/wp-content/uploads/2026/12/8300bf417a2fec9bb7015843f4a472f5.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "iPhone 18eは6.3インチ・Dynamic Islandに？ダミーで見えた17eとの差｜iPhone 18はカメラの出っ張りなしの説も",
-          "description": "Max TechのVadim Yuryev氏が公開したダミーでは、iPhone 18eは6.3インチでDynamic Islandとカメラコントロール付き。iPhone 18は出っ張りのないカメラですが、11月の別のダミーとは食い違います。17eとの違いと買い時をまとめました。",
-          "url": "https://selectra.jp/telecom/news/iphone-18e-dummy-6-3-inch-dynamic-island-iphone-18-flat-camera",
-          "source": {
-            "name": "セレクトラ"
-          },
-          "publishedAt": "2026-12-20T22:00:00Z",
-          "image": "https://images.selectra.jp/selectra.jp/news/v2/iphone-18e-dummy-6-3-inch-dynamic-island-iphone-18-flat-camera.webp",
-          "language": "ja"
-        },
-        {
-          "title": "＜有吉の壁 復活SP＞最大賞金1000万円を目指し、芸人36組が対決 モナキや猪狩蒼弥などの“今年の顔”とのコラボも",
-          "description": "有吉弘行がMC、佐藤栞里がアシスタントを務めるバラエティー「賞金1000万円争奪！ 有吉の壁 復活SP」が12月21日(月)に放送される(夜8:58-10:54、日本テレビ系)。小田原と箱根を舞台に",
-          "url": "https://news.yahoo.co.jp/articles/13bdefc03e3dd7155665ce92b804e2f872915f0a",
+          "title": "タイ南部の小島で外国人240人を発見、人身売買の疑いで捜査開始と警察（BBC News）",
+          "description": "多数の島を擁するタイ南部クラビ県でこのほど、外国人240人と、仮設の収容施設とみられる場所が見つかった。タイ当局は人身売買の疑いで捜査を開始した。今回見つかった外国人はバングラデシュとミャンマーの出",
+          "url": "https://news.yahoo.co.jp/articles/426d813915bc977b9945f70deb1a2ce98d7bff9c",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T21:56:52Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-01470040-the_tv-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-21T08:14:00Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-60332256-bbc-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "エンバペが誕生日を自ら祝うドブレーテ！ レアルがデポルティーボに3発完勝…公式戦4連勝で年越し",
-          "description": "ラ・リーガ第17節が20日に行われ、デポルティーボとレアル・マドリードが対戦した。 チャンピオンズリーグ（CL）でリーグフェーズ6連勝を飾った一方、ラ・リーガでは勝ち点の取りこぼしもあり、前節終了時",
-          "url": "https://news.yahoo.co.jp/articles/0d8c095c3ee05906eef8878ac7f6a6d23168552d",
+          "title": "タイ南部の小島で外国人240人を発見、人身売買の疑いで捜査開始と警察",
+          "description": "多数の島を擁するタイ南部クラビ県でこのほど、外国人240人と、仮設の収容施設とみられる場所が見つかった。タイ当局は人身売買の疑いで捜査を開始した。",
+          "url": "https://www.bbc.com/japanese/articles/cqdjjwm3y2gko",
+          "source": {
+            "name": "BBC"
+          },
+          "publishedAt": "2026-12-21T08:11:21Z",
+          "image": "https://ichef.bbci.co.uk/news/1200/branded_japanese/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "三井住友銀行アプリ「iOS 18以上」に緊急引き上げ 影響は？",
+          "description": "12月21日、三井住友銀行は「iOS 18未満」の端末のサポートを順次終了し、「iOS 18以上」に引き上げることを発表しました。12月23日からは順次適用するという慌ただしさですが、なぜここまで緊急",
+          "url": "https://news.yahoo.co.jp/expert/articles/58fbfc756ba66c66fad5d83927d6cbecc422ec50",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-20T21:54:47Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-02240379-soccerk-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-21T08:10:39Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/yamaguchikenta/02792222/title-1797838860917.jpeg?exp=10800",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Chen Xiuhuan doesn't expect children to support her financially but admits she would feel 'a bit sour' if they don't",
-          "description": "Would children be considered unfilial if they did not financially support their parents?This was the question local actresses Chen Xiuhuan and Evelyn Tan explored in the latest episode of the latter's podcast Fine Whine, uploaded to YouTube on Dec 17.While both mothers said they do not expect their children to give them money, Xiuhuan admitted that she would feel \"a...",
-          "url": "https://www.asiaone.com/entertainment/chen-xiuhuan-evelyn-tan-filial-piety-financially-supporting-parents",
+          "title": "Video: Miller Slapped Olympic Champion Yoka During the Weigh-in",
+          "description": "American heavyweight boxer Jarrell Miller (27-1-2, 22 KOs) and Frenchman Tony Yoka (16-3, 12 KOs) passed the final weigh-in before the fight. Miller weighed in 24.25 kg heavier: he weighed 141.75 kg, compared to his opponent’s 117.5 kg. During the weigh-in, the American slapped Yoka.",
+          "url": "https://ua.news/en/sport/video-miller-dav-liapasa-olimpiiskomu-chempionu-iotsi-pid-chas-zvazhuvannia",
           "source": {
-            "name": "AsiaOne.com"
+            "name": "UA.NEWS"
           },
-          "publishedAt": "2026-12-21T02:29:00Z",
-          "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/chen-xiuhuan-evelyn-tan-fine-whine-podcast-youtube.jpg?itok=DCa6PEWX",
+          "publishedAt": "2026-12-21T10:24:28Z",
+          "image": "https://cdn-cabinet.ua.news/uploads/images/b52166f2_c134_47ba_810d_a9750c225d66.webp",
           "language": "en"
         },
         {
-          "title": "Railways performance: a make-or-break case",
-          "description": "Pakistan Railways is preparing a freight service to Russia for January, with an initial cargo of Himalayan pink salt and rice planned for a 7,508-kilometre journey takin...",
-          "url": "https://www.investify.pk/news/100000165964/railways-performance-a-make-or-break-case",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
           "source": {
-            "name": "Investify"
+            "name": "BBC"
           },
-          "publishedAt": "2026-12-21T02:27:49Z",
-          "image": "https://i.tribune.com.pk/media/images/417348-Railways-1344019240/417348-Railways-1344019240.JPG",
+          "publishedAt": "2026-12-21T10:22:56Z",
+          "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
           "language": "en"
         },
         {
-          "title": "“I Got to Personally Apologize”: Charles Barkley Admits He Was Wrong About LaMelo Ball in Candid Confession",
-          "description": "Someone who’s not afraid to criticize modern NBA players is Charles Barkley. He’s not even trying Shaq’s reverse psychology to provoke players.",
-          "url": "https://sports.yahoo.com/nba/articles/got-personally-apologize-charles-barkley-022741111.html",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "description": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "url": "https://www.bbc.com/news/articles/ckqxxjdl92l7o",
+          "source": {
+            "name": "BBC"
+          },
+          "publishedAt": "2026-12-21T10:22:56Z",
+          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+          "language": "en"
+        },
+        {
+          "title": "Malaysia’s Khaled Nordin to replace Zahid as deputy PM; Anwar says government retains comfortable majority",
+          "description": "Earlier on Monday (Dec 21), Barisan Nasional chairman Ahmad Zahid Hamidi said all of the coalition’s ministers and deputy ministers would quit their respective posts.",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-barisan-nasional-umno-quits-pm-anwar-unity-government-6728701",
+          "source": {
+            "name": "CNA"
+          },
+          "publishedAt": "2026-12-21T10:22:48Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--ECnGw32i--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2023/06/09/fdz_7044.jpg?itok=dQeDBrOZ",
+          "language": "en"
+        },
+        {
+          "title": "BairesDev CEO Says He Looks for Developers Who Are 'Business Athletes'",
+          "description": "BairesDev CEO said that in the past, technical skills were the only requirement for software engineers. Nowadays, they need soft skills too.",
+          "url": "https://www.businessinsider.com/ceo-says-he-looks-to-hire-developers-business-athletes-2026-12",
+          "source": {
+            "name": "Business Insider"
+          },
+          "publishedAt": "2026-12-21T10:22:00Z",
+          "image": "https://i.insider.com/6b25540d480751c4521e0148?width=1200&format=jpeg",
+          "language": "en"
+        },
+        {
+          "title": "Super Metro involved in accident on Londiani-Muhoroni highway",
+          "description": "The incident comes barely two days after another passenger bus overturned along the same highway, leaving several people injured.",
+          "url": "https://www.the-star.co.ke/news/2026-12-21-super-metro-involved-in-accident-on-londiani-muhoroni-highway",
+          "source": {
+            "name": "The Star, Kenya"
+          },
+          "publishedAt": "2026-12-21T10:22:00Z",
+          "image": "https://cdn.radioafrica.digital/image/2026/12/56eb3bed-606f-4080-9a88-7522a93139d3.webp?1797850121996",
+          "language": "en"
+        },
+        {
+          "title": "Veteran diplomat Burhan Gafoor appointed Singapore Ambassador to US",
+          "description": "Mr Gafoor most recently served as Singapore's Permanent Representative to the United Nations in New York, a position he held for 10 years.",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-ambassador-us-burhan-gafoor-6729531",
+          "source": {
+            "name": "CNA"
+          },
+          "publishedAt": "2026-12-21T10:20:49Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--y7U8XJUz--/c_crop,h_1125,w_2000,x_0,y_113/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/21/hk1_5879.jpeg?itok=eqgMmPJm",
+          "language": "en"
+        },
+        {
+          "title": "New Zealand beat Australia by 77 runs to win second Test thriller",
+          "description": "New Zealand bowled out Australia for 273 in the final session of a thrilling second Test on Monday to win by 77 runs and take a 1-0 lead in the...",
+          "url": "https://www.afp.com/en/new-zealand-beat-australia-77-runs-win-second-test-thriller-0",
+          "source": {
+            "name": "AFP.com"
+          },
+          "publishedAt": "2026-12-21T10:20:29Z",
+          "image": "https://www.afp.com/sites/default/files/afp-stories/629db100805c976a81f8de96bfbad496-0-hi.jpg",
+          "language": "en"
+        },
+        {
+          "title": "JOBS FOR UGANDANS! Speaker Oboth Warns Foreign Investors… As Chinese Firm Good Brothers International Expands in Namanve!",
+          "description": "KAMPALA – Speaker of Parliament Rt. Hon. Jacob Marksons Oboth has challenged foreign investors operating...",
+          "url": "https://redpepper.co.ug/jobs-for-ugandans-speaker-oboth-warns-foreign-investors-as-chinese-firm-good-brothers-international-expands-in-namanve/153907/",
+          "source": {
+            "name": "Red Pepper"
+          },
+          "publishedAt": "2026-12-21T10:19:26Z",
+          "image": "https://redpepper.co.ug/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-07.17.00-4.jpeg",
+          "language": "en"
+        },
+        {
+          "title": "Chinese badminton star beats AI robot ... just",
+          "description": "China's 2025 badminton world champion Shi Yuqi has narrowly prevailed over an AI-controlled robot in a match. The 30-year-old lost the first game 21-4 at the weekend in the eastern Chinese city of Nanjing, but then won the next two games 21-13 and 23-21.",
+          "url": "https://sports.yahoo.com/general/articles/chinese-badminton-star-beats-ai-101827326.html",
           "source": {
             "name": "Yahoo Sports"
           },
-          "publishedAt": "2026-12-21T02:27:00Z",
-          "image": "https://s.yimg.com/lo/mysterio/api/894d07769ce539ffa4573c7f0c1c3fc5fde18723bbe6f2048fd6ac7b34c8cb4b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2F45d2dcd6dfcfd6a9cc6400f7abd4f022.jpg",
-          "language": "en"
-        },
-        {
-          "title": "Bernhard Langer embraces golf's back nine with no plans to stop",
-          "description": "ORLANDO, Fla. (AP) — Start with the 2004 Ryder Cup at Oakland Hills Country Club, where Bernhard Langer led Team Europe to a record nine-point victory and hoist",
-          "url": "https://www.pgatour.com/article/news/latest/2026/12/20/bernhard-langer-no-plans-to-stop-2027",
-          "source": {
-            "name": "PGA Tour"
-          },
-          "publishedAt": "2026-12-21T02:26:58Z",
-          "image": "https://res.cloudinary.com/pgatour-prod/w_1200,h_628,c_fill,f_auto,q_auto/pgatour/news/editorial/2026/12/20/Bernhard_topper.jpg",
-          "language": "en"
-        },
-        {
-          "title": "Glen Eden bus crash: Bus drives into house, no injuries reported",
-          "description": "Emergency services are responding after a bus drove into a West Auckland house this afternoon. Police said they received a report of a bus crashing near the...",
-          "url": "https://www.nzherald.co.nz/nz/auckland/glen-eden-bus-crash-bus-drives-into-house-no-injuries-reported/HN5DYH5CBBH45KTIKOAUEEF6RU/",
-          "source": {
-            "name": "NZ Herald"
-          },
-          "publishedAt": "2026-12-21T02:25:58Z",
-          "image": "https://www.nzherald.co.nz/resizer/v2/ZLKRNLFCORBK3FKM2DINQ53UOE.jpg?auth=9fc63e2ad791c3e5fc2179f3f01f5eec61a738ca577c431b9a13d5bee4813c61&width=1200&height=675&quality=70&focal=1039%2C1020&smart=false",
-          "language": "en"
-        },
-        {
-          "title": "Larvicidal efficacy of selected medicinal plant extracts against larvae of medically important malaria and arbovirus vectors",
-          "description": "Mosquitoes transmit serious human diseases, causing substantial morbidity and mortality globally. Widespread resistance to synthetic chemical insecticides has undermined vector control, prompting interest in plant-derived compounds as biodegradable alternatives. This study evaluated the larvicidal activities of four traditionally used Ethiopian medicinal plant species—Ocimum forskolei, Gymnema sylvestre, Lippia javanica, and Datura stramonium—against late third- to early fourth-instar larvae of Anopheles arabiensis, Anopheles stephensi, and Aedes aegypti. Dried aerial parts of O. forskolei, G. sylvestre, and L. javanica, and dried seeds of D. stramonium were extracted via cold maceration using polar (80% methanol) and non-polar (n-hexane) solvents. Extracts were screened at 2000 ppm against late third- to early fourth-instar larvae of An. arabiensis, An. stephensi, and Ae. aegypti following standard World Health Organization (WHO) bioassay guidelines, with 5% dimethyl sulfoxide (DMSO) as the negative control and temephos (0.25 ppm) as the positive control. Active extracts (≥ 40% mortality) underwent dose-response testing (250–2000 ppm) over 24 h to estimate lethal concentrations (LC50 and LC90). All 80% methanol extracts produced < 10% larval mortality at 2000 ppm and were excluded from dose-response testing. Conversely, n-hexane crude extracts exhibited varying larvicidal activity against An. arabiensis, whereas no extract showed meaningful activity against An. stephensi. At 2000 ppm, n-hexane extracts of G. sylvestre and L. javanica achieved 100.0% and 99.7% corrected mortality against An. arabiensis, respectively, while O. forskolei and D. stramonium induced 73.3% and 73.0% mortality. At 500 ppm, G. sylvestre and L. javanica caused 14.7% and 56.7% mortality against An. arabiensis, respectively, whereas O. forskolei and D. stramonium produced 64.3% and 64.7% mortality at 1000 ppm. Against Ae. aegypti, only the n-hexane extract of L. javanica showed high screening activity, causing 100.0% mortality at 2000 ppm and 29.3% at 500 ppm. Probit analysis yielded LC50 values against An. arabiensis of 659.4 ppm (LC90 = 1034.5 ppm) for L. javanica, 921.0 ppm (LC90 = 1340.3 ppm) for G. sylvestre, 1267.4 ppm for O. forskolei, and 1329.9 ppm for D. stramonium. Against Ae. aegypti, L. javanica recorded an LC50 of 1005.5 ppm (LC90 = 1503.9 ppm). Non-polar (n-hexane) crude extracts of L. javanica and G. sylvestre exhibit moderate laboratory larvicidal activity against An. arabiensis, with L. javanica also showing activity against Ae. aegypti at higher concentrations. Because crude extracts require high concentrations for complete knockdown, bioassay-guided fractionation, chemical characterization, and non-target toxicity evaluations are required to isolate and validate specific active phytocompounds before practical vector control applications can be considered.",
-          "url": "https://www.nature.com/articles/s41598-026-85191-7?error=cookies_not_supported&code=aac22a0f-cbab-4a00-9ce4-6487e0b93853",
-          "source": {
-            "name": "Nature"
-          },
-          "publishedAt": "2026-12-21T02:25:37Z",
-          "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-          "language": "en"
-        },
-        {
-          "title": "Catt Sadler announces mom's death, details final week",
-          "description": "Former red carpet host Catt Sadler detailed how \"our hearts have been breaking\" for all of 2026 as her mother left \"piece by piece\" due to dementia.",
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/20/catt-sadler-mother-linda-death-dementia/93325886007/",
-          "source": {
-            "name": "USA Today"
-          },
-          "publishedAt": "2026-12-21T02:21:00Z",
-          "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93326981007-getty-images-1446150203.jpg?crop=2846,1601,x3,y269&width=2846&height=1601&format=pjpg&auto=webp",
-          "language": "en"
-        },
-        {
-          "title": "Ghana Prisons Service launches medicines bank in Eastern Region",
-          "description": "The Ghana Prisons Service has launched a medicines and medical equipment bank in the Eastern Region to improve healthcare delivery and access to essential medical supplies for inmates.",
-          "url": "https://www.graphic.com.gh/news/general-news/ghana-prisons-service-launches-medicines-bank-in-eastern-region.html",
-          "source": {
-            "name": "Graphic Online"
-          },
-          "publishedAt": "2026-12-21T02:17:50Z",
-          "image": "https://www.graphic.com.gh/images/2026/Dec/20/bb.jpg",
-          "language": "en"
-        },
-        {
-          "title": "See the super full moon on Christmas Eve 2026 in Bangkok",
-          "description": "The closest full moon of 2026 rises over Bangkok at 6.16pm on December 24. Watch it free with the naked eye all night.",
-          "url": "https://www.timeout.com/bangkok/news/super-full-moon-122126",
-          "source": {
-            "name": "Time Out Worldwide"
-          },
-          "publishedAt": "2026-12-21T02:15:19Z",
-          "image": "https://media.timeout.com/images/106476713/image.jpg",
-          "language": "en"
-        },
-        {
-          "title": "Cleveland Cavaliers defeat Utah Jazz 119-115.",
-          "description": "Cleveland Cavaliers defeat Utah Jazz 119-115. Donovan Mitchell scores 28 points and secures three steals in the win, while James Harden added 22",
-          "url": "https://uk.sports.yahoo.com/news/cleveland-cavaliers-defeat-utah-jazz-021459609.html",
-          "source": {
-            "name": "Yahoo"
-          },
-          "publishedAt": "2026-12-21T02:14:00Z",
+          "publishedAt": "2026-12-21T10:18:27Z",
           "image": "https://s.yimg.com/cv/apiv2/default/icons/favicon_y24_48x48.svg",
           "language": "en"
         }
