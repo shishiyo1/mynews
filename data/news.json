@@ -1,230 +1,230 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-22T05:50:31.755Z",
+  "updatedAt": "2026-12-22T13:37:35.173Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "ウクライナ元軍総司令官、大統領選出馬を準備 ゼレンスキー氏と決別",
-          "description": "【ウィーン=金子夏樹】ウクライナ軍の元総司令官で駐英大使を務めるザルジニー氏が次期大統領選への出馬準備に着手する。近く駐英大使を辞職し、ウクライナに帰国する。同氏はロシアの侵略当初に防衛戦を指揮し、国民の期待が高い。ゼレンスキー大統領との対立は決定的で、同氏の政権運営に強い逆風となる。キーウ防衛戦で指揮、ゼレンスキー氏と確執ザルジニー氏は18日、ゼレンスキー氏に宛てて辞表を提出した。ザルジニ",
-          "url": "https://www.nikkei.com/article/DGXZQOGR21BGJ0R21C26A2000000/",
+          "title": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正",
+          "description": "米Appleは12月21日（現地時間）、「iOS 27.3.1」および「iPadOS 27.3.1」をリリースした。CVE番号ベースで3件の脆弱性を修正するセキュリティアップデートで、悪用された可能性のあるものも含まれている。内容は以下のとおり。",
+          "url": "https://forest.watch.impress.co.jp/docs/news/2166739.html",
           "source": {
-            "name": "日本経済新聞"
+            "name": "窓の杜"
           },
-          "publishedAt": "2026-12-21T17:43:12Z",
-          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4067333021122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.48&fp-y=0.23&h=630&w=1200&s=70af2fc906d322a450558b398c6796fe",
+          "publishedAt": "2026-12-22T01:15:00Z",
+          "image": "https://forest.watch.impress.co.jp/img/wf/list/2166/739/image_top.png",
           "language": "ja"
         },
         {
-          "title": "BUDDiiS、全国ツアー開催決定「いつも支えてくれてるバディに恩返しがしたい」【コメント全文】（オリコン）",
-          "description": "「EBiDAN」所属のダンスボーカルグループ・BUDDiiSが、2027年春に全国ツアー『BUDDiiS vol.13 Hall Tour -WiiSH-』を開催することを21日、発表した。【画像】",
-          "url": "https://news.yahoo.co.jp/articles/f1d61c50ae22d9d84b040491424eab74ab82e071",
+          "title": "【箱根駅伝2027】駅伝をこよなく愛する西村菜那子が占うシード権争い ５区のニュースター、不思議な縁がある選手にも注目",
+          "description": "【６位予想は「期待していない時のほうが伸びる」大学】（前編：３冠を狙う早稲田大を「復路で逆転する」と予想した大学は？＞＞）　2027年１月２、３日に開催される第103回箱根駅伝。早稲田大の学生駅伝３冠、青山学院大の箱根駅伝４連覇などに注…",
+          "url": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/12/22/_2027/",
+          "source": {
+            "name": "webスポルティーバ"
+          },
+          "publishedAt": "2026-12-22T01:05:00Z",
+          "image": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/images/8aa7faeb064de5f0ffc19e892d34ff306416699e.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "【箱根駅伝2027】駅伝をこよなく愛する西村菜那子が占うシード権争い ５区のニュースター、不思議な縁がある選手にも注目 (2ページ目)",
+          "description": "【６位予想は「期待していない時のほうが伸びる」大学】（前編：３冠を狙う早稲田大を「復路で逆転する」と予想した大学は？＞＞）　2027年１月２、３日に開催される第103回箱根駅伝。早稲田大の学生駅伝３冠、青山学院大の箱根駅伝４連覇などに注…",
+          "url": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/12/22/_2027/?page=2",
+          "source": {
+            "name": "webスポルティーバ"
+          },
+          "publishedAt": "2026-12-22T01:05:00Z",
+          "image": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/images/8aa7faeb064de5f0ffc19e892d34ff306416699e.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "ThinkPad赤ポチの生みの親が語る、AIに任せきりで失うのは「学び方そのもの」（ギズモード・ジャパン）",
+          "description": "2027年は主体性がカギになる。さいきんよく聞く言葉です。2027年はネット上のアルゴリズムを追うだけではなく、主体的な取捨選択が重要になってくるという意味。一方で、AIエージェントが私たちの代わり",
+          "url": "https://news.yahoo.co.jp/articles/4390d3ebf34d1722eb1032a2e8a32d9524fe2c89",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-21T14:00:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000483-oric-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-22T00:30:02Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000006-giz-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "冬ボーナス1万5000円「その金額のボーナスなんて聞いたことがないと姉に言われた」40代経理女性(あるじゃん（All About マネー）)",
-          "description": "冬のボーナスシーズン到来。ここではAll Aboutが実施した「2026年冬のボーナスに関するアンケート」から、2026年11月27日に回答のあった、40代女性のケースをご紹介します。回答者プロフィールペンネーム：kukuka年代性別：40代女性同居家族構成：本人、長男住まいの地...",
-          "url": "https://finance.yahoo.co.jp/news/detail/a797a216804192e9e1bc537f164aa3667895af63",
+          "title": "AI開発に関する能力はあえて制限、Claude Opus 5.6が価格据え置きで登場",
+          "description": "Anthropicは12月21日(現地時間)、AIモデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表し、提供開始した。100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル(約647円)/出力20ドル(約3,233円)、Sonnet 5.6が入力2ドル(約323円)/出力10ドル(約1,617円)。いずれも前世代から据え置いた(1ドル=161.65円で換算)。Claudeのアプリでは両モデルを全有料プランで利用でき、無料プランではSonnet 5.6が標準となる。",
+          "url": "https://pc.watch.impress.co.jp/docs/news/2166729.html",
+          "source": {
+            "name": "PC Watch"
+          },
+          "publishedAt": "2026-12-22T00:19:04Z",
+          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/729/1.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "井上尚弥VSキャリントン興行「THE NEXT LEVEL」は弟・井上拓真のV3戦がセミファイナル 前座には藤木勇我、坂井優太、中山聖也が出場予定",
+          "description": "プロボクシング4団体世界スーパーバンタム級統一王者の井上尚弥（33）＝大橋＝が、来年3月9日に東京ドームでWBC世界フェザー級王者のブルース・〝シュシュ〟・キャリントン（29）＝米国＝に挑戦すると2",
+          "url": "https://news.yahoo.co.jp/articles/cbd0056b75e2021068e91065f00ce83206f9d85f",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-21T23:10:24Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000026-sanspo-000-2-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "新Apple TV 4KにSilentPowerのLAN/HDMIアクセサリーを組み合わせ、画質・音質グレードアップに挑戦してみた",
+          "description": "現在、Netflixなどの動画配信サービスを利用する場合、Google TV OSなどを内蔵した薄型テレビを使う人が多いだろう。テレビ放送はもちろん、Blu-rayレコーダーやゲーム機なども接続されているし、テレビのリモコンでそのまま動画配信も見られるのだから、これが一番簡単だ。",
+          "url": "https://av.watch.impress.co.jp/docs/topic/special/2164770.html",
+          "source": {
+            "name": "AV Watch"
+          },
+          "publishedAt": "2026-12-21T23:00:00Z",
+          "image": "https://av.watch.impress.co.jp/img/avw/list/2164/770/DSC02370.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "２２日の東京株式市場見通し＝半導体株伸び悩み反落も(ウエルスアドバイザー)",
+          "description": "日経平均予想レンジ　６万９００円－６万１７００円\n　２２日の東京株式市場は、日経平均株価が４営業日ぶりに小幅反落すると...",
+          "url": "https://finance.yahoo.co.jp/news/detail/e12037706cb0ba8f6ca5c0a394c21f9dfa141df7",
           "source": {
             "name": "Yahoo!ファイナンス"
           },
-          "publishedAt": "2026-12-21T13:20:01Z",
+          "publishedAt": "2026-12-21T22:48:33Z",
           "image": "https://s.yimg.jp/images/finance/common/image/ogp.png",
           "language": "ja"
         },
         {
-          "title": "井上尚弥の挑戦を受けるキャリントン「自分がなぜ最高なのかを世界に証明してやる」（サンケイスポーツ）",
-          "description": "プロボクシング4団体世界スーパーバンタム級統一王者の井上尚弥（33）＝大橋＝が、来年3月9日に東京ドームでWBC世界フェザー級王者のブルース・〝シュシュ〟・キャリントン（29）＝米国＝に挑戦すると2",
-          "url": "https://news.yahoo.co.jp/articles/feb172ef4f67101d5342074d455e7136d3b5312e",
+          "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も",
+          "description": "米グーグルは12月21日（現地時間）、AIにコードの作成から動作確認までを任せられるソフトウェア開発環境「Google Antigravity」のスマートフォン版を公開した。PCを離れていても、スマホでAIの作業状況を確認し、追加の指示を出したり、コマンドの実行を承認したりできる。",
+          "url": "https://japan.cnet.com/article/35256756/",
           "source": {
-            "name": "Yahoo!ニュース"
+            "name": "CNET Japan"
           },
-          "publishedAt": "2026-12-21T13:04:34Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000159-sanspo-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-21T22:35:00Z",
+          "image": "https://japan.cnet.com/storage/2026/12/22/456f83f28bed441a899f2b6f1ce8a66d/large.jpg",
           "language": "ja"
         },
         {
-          "title": "『CDTV』年越しカウントダウン、出演アーティスト75組一挙発表 KEY TO LIT、乃木坂46、M!LKら【出演一覧掲載】",
-          "description": "ニュース｜　12月31日放送のTBS系音楽番組『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』（後11：45～翌朝5：00）の出演アーティスト75組が21日、発表された。　同番組では、“3大Fes.”を放送中。そのフィナーレを飾るのが『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』となる。2026年の音楽シーンを彩ったヒットソングから、2027年にブレイク必至の注目アーティスト、“踊ってみた企画”や“名曲ライブ！ライブ！”まで、アーティストたちが年越しから熱いライブを届ける。",
-          "url": "https://www.oricon.co.jp/news/2501394/full/",
+          "title": "2027年の金（ゴールド）相場の見通し",
+          "description": "図1は、筆者が考える、2027年のニューヨーク金（ゴールド）先物価格の推移です。年の序盤に下落した後、後半にかけて大きく上昇し、年末にかけてやや下落する、という推移をイメージしています。　図2は、その背景を示しています。年序盤の下落につ…",
+          "url": "https://media.rakuten-sec.net/articles/-/54379",
           "source": {
-            "name": "オリコンニュース"
+            "name": "トウシル"
           },
-          "publishedAt": "2026-12-21T13:00:00Z",
-          "image": "https://contents.oricon.co.jp/upimg/news/2502000/2501394/20261221_182902_p_o_94189266.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "『CDTV』年越しカウントダウン、出演アーティスト75組一挙発表 KEY TO LIT、乃木坂46、M!LKら【出演一覧掲載】",
-          "description": "12月31日放送のTBS系音楽番組『CDTVライブ！ライブ！年越しカウントダウンFes.2026→2027』（後11：45～翌朝5：00）の出演アーティスト75組が21日、発表された。【写真】キラキ",
-          "url": "https://news.yahoo.co.jp/articles/1d5a3b64972829f684db9108157d5852ddb61deb",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-21T13:00:00Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000501-oric-000-3-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "豪快キャプテン、Ｍ―１優勝即大阪凱旋ライブで新ネタ披露もグダグダで「ごめんなさい」優勝賞金≠結婚資金「親が出してくれるんちゃう？」（スポーツ報知）",
-          "description": "２０日の「Ｍ-１グランプリ２０２６」で優勝した漫才コンビ・豪快キャプテンが２１日、本拠地の大阪・よしもと漫才劇場に凱旋。ライブイベント「新ネタライブ！！ハイキック寄席！！」にトリとして出演した。地元",
-          "url": "https://news.yahoo.co.jp/articles/f0717ad9e434ea8f75aa9d4e477659d94817b43f",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-21T12:33:40Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-12211278-sph-000-3-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "36万円の折りたたみiPhone Duo、性能は18 Proと互角も「取り回し」に課題",
-          "description": "アップル初の折りたたみスマートフォン「iPhone Duo」の実機検証が相次いで報じられている。A20 Proを搭載し、Geekbench 7やGeekbench AIではiPhone 18 Proとほ…",
-          "url": "https://finance.biggo.jp/news/370ae865-5e58-49c4-b62b-7d614aaeaa3f",
-          "source": {
-            "name": "BigGo ファイナンス"
-          },
-          "publishedAt": "2026-12-21T12:26:00Z",
-          "image": "https://img.biggo.com/4gvxjm_jGam4d8cfuChoUrznpZync06x5OJnV0CJMGM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzM3MGFlODY1LTVlNTgtNDljNC1iNjJiLTdkNjE0YWFlYWEzZl8xNzk3ODU2MjcxX2RlZmF1bHQud2VicA.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "防衛相への報告メール 内容判明",
-          "description": "いわゆる「私的訓練」で陸上自衛隊員が死亡した事件をめぐり、3回にわたる小泉防衛相側へのメールでの報告の内容が関係者への取材でわかりました。防衛省から中継です。",
-          "url": "https://news.yahoo.co.jp/pickup/6607097",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-21T11:41:10Z",
-          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/21/7bb1f84eeced8a746329124e53acdbab2f995ce05ef8e51ffdb5c41fdba9cc6c.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "トラックボールデビューにおすすめしたい「人差し指ボール」。ペリックスの新作いいよ（ギズモード・ジャパン）",
-          "description": "実はトラックボール・ビギナーにおすすめの一台。最近、にわかに人気のトラックボール。ボールを指で転がすことでPCのカーソルを操作するポインティングデバイスで、2026年はいろんな会社からさまざまな新製",
-          "url": "https://news.yahoo.co.jp/articles/4a2bb607575724ddf1a5fd230f83829793fbd392",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-21T11:30:01Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000016-giz-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-21T22:30:00Z",
+          "image": "https://media.rakuten-sec.net/mwimgs/c/f/-/img_cfaaecffe38ddd102580b2ce01c6b782613395.jpg",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Save $500 on the Sony HT-A5000 for a big home theater upgrade",
-          "description": "Save $500 on the Sony HT-A5000 at Best Buy. This 5.1.2-channel soundbar brings Dolby Atmos, DTS:X, and up-firing speakers for $499.99.",
-          "url": "https://www.soundguys.com/sony-ht-a5000-deal-167760/",
+          "title": "Court orders removal of Roberts-Smith article, social media posts",
+          "description": "The former SAS soldier took action in the NSW Supreme Court, alleging this masthead had breached a non-publication order.",
+          "url": "https://www.smh.com.au/national/nsw/court-orders-removal-of-roberts-smith-article-social-media-posts-20261222-p61o7e.html",
           "source": {
-            "name": "SoundGuys"
+            "name": "SMH.com.au"
           },
-          "publishedAt": "2026-12-21T17:50:00Z",
-          "image": "https://www.soundguys.com/wp-content/uploads/2026/12/Sony-HT-A5000-Featured-2.jpg",
+          "publishedAt": "2026-12-22T01:36:58Z",
+          "image": "https://static.ffx.io/images/$zoom_1.0605%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/403053461fdc55e6fb70f7ea6659af649a627814b6aff906d6f64f0053884334",
           "language": "en"
         },
         {
-          "title": "Researchers uncover how cancer immunotherapy triggers rare hormone deficiency",
-          "description": "Cancer immunotherapy can rarely trigger arginine vasopressin deficiency, a condition that causes excessive urination and thirst.",
-          "url": "https://www.news-medical.net/news/20261221/Researchers-uncover-how-cancer-immunotherapy-triggers-rare-hormone-deficiency.aspx",
+          "title": "backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
+          "description": "Akasa Air plans additional aircraft orders within two years and aims to list publicly by 2030. CEO Vinay Dube says the airline is assessing deliveries after 2032, when its current aircraft order book should be complete. It operates 47 Boeing 737 MAX aircraft, expects 50 by early 2027, and has not yet reported a profit. Akasa’s domestic share reached 6.",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136936277.cms?from=mdr",
           "source": {
-            "name": "News-Medical"
+            "name": "The Economic Times"
           },
-          "publishedAt": "2026-12-21T17:49:00Z",
-          "image": "https://www.news-medical.net/image-handler/picture/2014/7/Hormone-620x480.jpg",
+          "publishedAt": "2026-12-22T01:36:20Z",
+          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-38948,resizemode-75,msid-136936277/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet.jpg",
           "language": "en"
         },
         {
-          "title": "Former Prince Andrew appears by video at trial of a man accused of threatening him",
-          "description": "The former Prince Andrew appeared by video in a court on Monday to give evidence in the trial of a man accused of threatening him near his home on King Charles III's Sandringham Estate.",
-          "url": "https://www.pbs.org/newshour/world/former-prince-andrew-appears-by-video-at-trial-of-a-man-accused-of-threatening-him",
+          "title": "Congress scales down UP seat demand to 100; SP seeks list of seats",
+          "description": "After weeks of public sparring over seat-sharing and alliance terms, the Congress and SP have resumed negotiations, with both sides saying talks are moving forward.",
+          "url": "https://indianexpress.com/article/india/congress-samajwadi-party-up-seat-sharing-talks-11014778/",
           "source": {
-            "name": "PBS"
+            "name": "The Indian Express"
           },
-          "publishedAt": "2026-12-21T17:48:03Z",
-          "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-21T172212Z_1101724661_RC2HCPAL7XW5_RTRMADP_3_BRITAIN-ROYALS-ANDREW-1024x768.jpg",
+          "publishedAt": "2026-12-22T01:36:00Z",
+          "image": "https://images.indianexpress.com/2026/12/Congress-SP-meeting.jpg",
           "language": "en"
         },
         {
-          "title": "JD Vance Gets Brutally Mogged",
-          "description": "Erika Kirk’s TPUSA was supposed to be a safe space. Oops.",
-          "url": "https://www.thebulwark.com/p/jd-vance-gets-brutally-mogged-tpusa-amfest-mcentee",
+          "title": "MERS cases in China unusual but not alarming: Experts",
+          "description": "No secondary cases had been detected among 367 contacts of the three MERS cases in Urumqi, though investigations were ongoing, said the World Health Organization.",
+          "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-unusual-not-alarming-6730346",
           "source": {
-            "name": "The Bulwark"
+            "name": "CNA"
           },
-          "publishedAt": "2026-12-21T17:44:35Z",
-          "image": "https://substackcdn.com/image/fetch/$s_!SCUJ!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88682ac9-2a6a-4bac-af71-8b642ace427e_3000x1688.gif",
+          "publishedAt": "2026-12-22T01:35:51Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--jk4_htp---/c_crop,h_576,w_1024,x_0,y_53/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/afp-20150605-hkg10185925-v1-midres-hongkonghealthmers.jpg?itok=GASJiHj5",
           "language": "en"
         },
         {
-          "title": "Proton takes on Google Translate with a privacy-focused translation service",
-          "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "title": "Drought risk to pastoral livelihoods in West Africa: a multidimensional assessment integrating expert-based analytic hierarchy process and spatial analysis",
+          "description": "Drought poses recurring challenges to pastoral livelihoods in West Africa, requiring a comprehensive understanding of its risk factors. This study employs a multidimensional approach, integrating hazard, exposure, and vulnerability components to assess drought risk using the Analytic Hierarchy Process (AHP), a multicriteria decision-making technique and cluster analyses. By combining satellite and georeferenced data, statistical analysis, and expert opinions, the research identifies key variables and assigns weights to 8 factors influencing drought vulnerability. The study examines access to water and feed resources, access to markets and veterinary services, as well as environmental, and socio-economic factors. AHP facilitates the systematic comparison of these criteria which combined with cluster analyses enable vulnerability analyses, drought risk mapping and hotspots identification. By incorporating expert knowledge, this approach complements data-driven risk assessments and offers relevant insights for policymakers. The findings can help prioritize targeted interventions to strengthen resilience and adaptive capacity in pastoral communities facing increasing drought risks under climate change.",
+          "url": "https://www.nature.com/articles/s41598-026-85289-y?error=cookies_not_supported&code=ae253963-6e8d-4859-b30e-c2f10eb776a9",
           "source": {
-            "name": "TechCrunch"
+            "name": "Nature"
           },
-          "publishedAt": "2026-12-21T17:42:29Z",
-          "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+          "publishedAt": "2026-12-22T01:34:16Z",
+          "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85289-y/MediaObjects/41598_2026_85289_Fig1_HTML.png",
           "language": "en"
         },
         {
-          "title": "Alphabet Stock Jumps as Google Unleashes New Gemini AI Model",
-          "description": "Alphabet NASDAQ:GOOGL shares gained about 3.7% early Monday trading after Google released Gemini Helium, a new artificial intelligence model aimed at speeding up software development and handling complex tasks involving multiple AI agents.The model is available through the Gemini API and AI Studio…",
-          "url": "https://www.tradingview.com/news/gurufocus:d7d643c3a094b:0-alphabet-stock-jumps-as-google-unleashes-new-gemini-ai-model/",
+          "title": "Samsung outlines five future priorities for its mobile devices",
+          "description": "Its new head of mobile, Won-Joon Choi, wants to make Galaxy a brand that existing customers are proud to use and recommend to others.",
+          "url": "https://www.hardwarezone.com.sg/mobile/samsung-five-priorities-galaxy-future",
           "source": {
-            "name": "TradingView"
+            "name": "HardwareZone Singapore"
           },
-          "publishedAt": "2026-12-21T17:42:11Z",
-          "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+          "publishedAt": "2026-12-22T01:33:54Z",
+          "image": "https://cassette.sphdigital.com.sg/image/hardwarezone/1cb49de01ef49a96f386af79524fa3faab695cb7a742a0c5724cdb57e8cb9bdd",
           "language": "en"
         },
         {
-          "title": "Two dead after multi-vehicle crash on M5 in Somerset",
-          "description": "Avon and Somerset Police said two passengers died at the scene of the collision on the southbound carriageway",
-          "url": "https://www.independent.co.uk/news/uk/home-news/m5-crash-somerset-two-dead-bridgwater-b3106708.html",
+          "title": "Tyre recycler Unioleo opens below IPO price in ACE Market debut",
+          "description": "Waste tyre recycler Unioleo Holdings Bhd (KL:UNIOLEO) opened lower in its ACE Market trading debut on Tuesday amid broader market weakness.",
+          "url": "https://theedgemalaysia.com/node/830632",
           "source": {
-            "name": "The Independent"
+            "name": "The Edge Malaysia"
           },
-          "publishedAt": "2026-12-21T17:41:00Z",
-          "image": "https://static.independent.co.uk/2026/12/21/11/28/j23-8890a30d.jpeg?trim=0,1,0,0&width=1200&height=800&crop=1200:800",
+          "publishedAt": "2026-12-22T01:33:51Z",
+          "image": "https://assets.theedgemarkets.com/BEN_9516_20261222101625_theedgemalaysia.jpg",
           "language": "en"
         },
         {
-          "title": "HSE asking West Cork patients to use emergency alternatives for non-life-threatening conditions",
-          "description": "The HSE has urged people in West Cork to consider alternatives to Emergency Departments (EDs) for non-life-threatening conditions as services face continued high demand this winter.The Injury Unit at Bantry General Hospital is open from 8am to 8pm for patients aged five and older",
-          "url": "https://www.southernstar.ie/news/hse-asking-west-cork-patients-to-use-emergency-alternatives-for-non-life-threatening-conditions-4384930",
+          "title": "Doomsday' Post-Credit Scene Added to All Showings",
+          "description": "The 'Avengers: Doomsday' post-credit scene has been added to all screenings of the Marvel epic after previously being exclusive to Infinity Vision.",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
           "source": {
-            "name": "The Southern Star"
+            "name": "Variety"
           },
-          "publishedAt": "2026-12-21T17:41:00Z",
-          "image": "https://i.resized.co/southernstar/eyJkYXRhIjoie1widXJsXCI6XCJodHRwczpcXFwvXFxcL2ltYWdlcy5zb3V0aGVybnN0YXIuaWVcXFwvdXBsb2Fkc1xcXC8yMDI2XFxcLzAyXFxcLzI0MTIzMTIxXFxcL0JBTlRSWS1IT1NQSVRBTC5qcGdcIixcIndpZHRoXCI6MTIwMCxcImhlaWdodFwiOjYzMCxcImRlZmF1bHRcIjpcImh0dHBzOlxcXC9cXFwvd3d3LnNvdXRoZXJuc3Rhci5pZVxcXC9pbWFnZXNcXFwvcGxhY2Vob2xkZXIucG5nXCIsXCJvcHRpb25zXCI6W119IiwiaGFzaCI6ImMzNDQ0NWY3NTQ0ODFhY2I4ZWQ5YmE3YjJlODUyZjRiYzc0NjhiMGMifQ==/hse-asking-west-cork-patients-to-use-emergency-alternatives-for-non-life-threatening-conditions.jpg",
+          "publishedAt": "2026-12-22T01:33:00Z",
+          "image": "https://variety.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050.jpeg?w=1000&h=563&crop=1",
           "language": "en"
         },
         {
-          "title": "Tanzania Targets US$2 Billion in Horticultural Exports",
-          "description": "Tanzania targets US$2 billion in annual horticultural exports by 2030 through market access, cold storage and the revival of dormant flower farms.",
-          "url": "https://uchumi360.com/i/a/tanzania-targets-billion-horticultural",
+          "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
+          "description": "Investing.com -- Gold prices held onto losses on Monday as rising energy prices intensified concerns over persistent inflation, pushing U.S. Treasury yields higher and reinforcing expectations of further interest-rate increases by the Federal Reserve.",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html",
           "source": {
-            "name": "Uchumi360"
+            "name": "Yahoo Finance"
           },
-          "publishedAt": "2026-12-21T17:40:26Z",
-          "image": "https://uchumi360.com/social-card/6b2964177e00d_1797874711-9f37521d4cb24fb9-1200x630.jpg",
+          "publishedAt": "2026-12-22T01:31:00Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
           "language": "en"
         },
         {
-          "title": "Rare Milky Way nova erupts twice in less than a decade",
-          "description": "Astronomers have discovered a rare repeating explosion called AT 2026lck in a star system in the Milky Way. The system erupted in 2017 and again in 2026. The paper was posted to the arXiv preprint server on Dec. 8.",
-          "url": "https://phys.org/news/2026-12-rare-milky-nova-erupts-decade.html",
+          "title": "Plan to make Rohit captain for Zimbabwe series ditched",
+          "description": "Board of Control for Cricket in India (BCCI) sources said not everyone was on board when it came to going back to Rohit, even if it was for just one series",
+          "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-captain-plan-india-ditched-zimbabwe-series-bcci-11015577/",
           "source": {
-            "name": "Phys.org"
+            "name": "The Indian Express"
           },
-          "publishedAt": "2026-12-21T17:40:04Z",
-          "image": "https://scx2.b-cdn.net/gfx/news/2026/astronomers-discover-a-9.jpg",
+          "publishedAt": "2026-12-22T01:30:47Z",
+          "image": "https://images.indianexpress.com/2026/12/Rohit-Sharma-SL.jpg",
           "language": "en"
         }
       ]
