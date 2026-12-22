@@ -1,230 +1,230 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-22T13:37:35.173Z",
+  "updatedAt": "2026-12-22T20:42:13.899Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
         {
-          "title": "Apple、「iOS 27.3.1」「iPadOS 27.3.1」～標的型攻撃に悪用されたとみられる脆弱性3件を修正",
-          "description": "米Appleは12月21日（現地時間）、「iOS 27.3.1」および「iPadOS 27.3.1」をリリースした。CVE番号ベースで3件の脆弱性を修正するセキュリティアップデートで、悪用された可能性のあるものも含まれている。内容は以下のとおり。",
-          "url": "https://forest.watch.impress.co.jp/docs/news/2166739.html",
+          "title": "クリスマス後に年末寒波 26日～27日は西日本で警報級の大雪か 帰省に影響も",
+          "description": "25日のクリスマスは広い範囲で雨が降り、その後は年末寒波が襲来する見込みです。26日(土)から27日(日)にかけては、中国地方から北陸など西日本でも警報級の大雪となる可能性があり、関東でも雪の降る所があるでしょう。年末にかけて寒気が次々と流れ込む見込みで、帰省や旅行などは雪や寒さに十分な注意が必要です。",
+          "url": "https://tenki.jp/forecaster/gureweather/2026/12/22/41732.html",
           "source": {
-            "name": "窓の杜"
+            "name": "tenki.jp"
           },
-          "publishedAt": "2026-12-22T01:15:00Z",
-          "image": "https://forest.watch.impress.co.jp/img/wf/list/2166/739/image_top.png",
+          "publishedAt": "2026-12-22T08:38:19Z",
+          "image": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/417/41732/main/20261222173016/large.jpg",
           "language": "ja"
         },
         {
-          "title": "【箱根駅伝2027】駅伝をこよなく愛する西村菜那子が占うシード権争い ５区のニュースター、不思議な縁がある選手にも注目",
-          "description": "【６位予想は「期待していない時のほうが伸びる」大学】（前編：３冠を狙う早稲田大を「復路で逆転する」と予想した大学は？＞＞）　2027年１月２、３日に開催される第103回箱根駅伝。早稲田大の学生駅伝３冠、青山学院大の箱根駅伝４連覇などに注…",
-          "url": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/12/22/_2027/",
+          "title": "年末年始はゲームざんまい！ Nintendo Switch 2 で今「買い」のおすすめタイトル９選",
+          "description": "Amazon.co.jpで任天堂のゲーム機「Nintendo Switch 2」が5万9980円で販売中。年末年始のお休みにオススメのソフトと合わせて紹介しましょう。",
+          "url": "https://ascii.jp/elem/000/004/463/4463266/",
           "source": {
-            "name": "webスポルティーバ"
+            "name": "ASCII.jp"
           },
-          "publishedAt": "2026-12-22T01:05:00Z",
-          "image": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/images/8aa7faeb064de5f0ffc19e892d34ff306416699e.jpg",
+          "publishedAt": "2026-12-22T08:00:00Z",
+          "image": "https://ascii.jp/img/2026/12/22/4569244/xl/b58f26e7addef9fd.jpg?20200122",
           "language": "ja"
         },
         {
-          "title": "【箱根駅伝2027】駅伝をこよなく愛する西村菜那子が占うシード権争い ５区のニュースター、不思議な縁がある選手にも注目 (2ページ目)",
-          "description": "【６位予想は「期待していない時のほうが伸びる」大学】（前編：３冠を狙う早稲田大を「復路で逆転する」と予想した大学は？＞＞）　2027年１月２、３日に開催される第103回箱根駅伝。早稲田大の学生駅伝３冠、青山学院大の箱根駅伝４連覇などに注…",
-          "url": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/12/22/_2027/?page=2",
+          "title": "年末年始はゲームざんまい！ Nintendo Switch 2 で今「買い」のおすすめタイトル９選",
+          "description": "Amazon.co.jpで任天堂のゲーム機「Nintendo Switch 2」が5万9980円で販売中。年末年始のお休みにオススメのソフトと合わせて紹介しましょう。",
+          "url": "https://ascii.jp/elem/000/004/463/4463266/?rss",
           "source": {
-            "name": "webスポルティーバ"
+            "name": "ASCII.jp"
           },
-          "publishedAt": "2026-12-22T01:05:00Z",
-          "image": "https://sportiva.shueisha.co.jp/clm/othersports/rikujo/2026/images/8aa7faeb064de5f0ffc19e892d34ff306416699e.jpg",
+          "publishedAt": "2026-12-22T08:00:00Z",
+          "image": "https://ascii.jp/img/2026/12/22/4569244/xl/b58f26e7addef9fd.jpg?20200122",
           "language": "ja"
         },
         {
-          "title": "ThinkPad赤ポチの生みの親が語る、AIに任せきりで失うのは「学び方そのもの」（ギズモード・ジャパン）",
-          "description": "2027年は主体性がカギになる。さいきんよく聞く言葉です。2027年はネット上のアルゴリズムを追うだけではなく、主体的な取捨選択が重要になってくるという意味。一方で、AIエージェントが私たちの代わり",
-          "url": "https://news.yahoo.co.jp/articles/4390d3ebf34d1722eb1032a2e8a32d9524fe2c89",
+          "title": "年末年始はゲームざんまい！ Nintendo Switch 2 で今「買い」のおすすめタイトル９選",
+          "description": "Amazon.co.jpで任天堂のゲーム機「Nintendo Switch 2」が5万9980円で販売中。年末年始のお休みにオススメのソフトと合わせて紹介しましょう。",
+          "url": "https://weekly.ascii.jp/elem/000/004/463/4463266/",
+          "source": {
+            "name": "週刊アスキー"
+          },
+          "publishedAt": "2026-12-22T08:00:00Z",
+          "image": "https://ascii.jp/img/2026/12/22/4569244/l/b58f26e7addef9fd.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "Epic Games、利用規約の“AI学習禁止”条項に「ダブルスタンダード」との批判殺到。CEOは「深読みしすぎ」と反論",
+          "description": "Epic Gamesが、2027年1月21日より発効予定の同社のサービス利用規約の改定版を公開。既に存在した“AI学習の禁止”に関する条項が改めて注目され、物議を醸している。",
+          "url": "https://automaton-media.com/articles/newsjp/20261222-486478/",
+          "source": {
+            "name": "AUTOMATON"
+          },
+          "publishedAt": "2026-12-22T07:52:19Z",
+          "image": "https://automaton-media.com/wp-content/uploads/2026/12/20261222-486478-header.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "「党首に質問せえや」小沢一郎氏、自由党の幹事長に 目をつむりながらも…選挙戦略は饒舌",
+          "description": "立憲民主党に離党届を提出した羽田次郎参院議員らは22日、新党「自由党」の設立準備会を開き、党首に羽田氏、幹事長に小沢一郎前衆院議員を充てる人事を決めた。準備会後、小沢氏は記者団に対し、自民党が衆院で圧倒的多数を占める現状を踏まえ、「当面、…",
+          "url": "https://www.sankei.com/article/20261222-TYQCSVBWVZDJDANK6HROIWCCYQ/?outputType=asynd",
+          "source": {
+            "name": "産経ニュース"
+          },
+          "publishedAt": "2026-12-22T07:46:37Z",
+          "image": "https://www.sankei.com/resizer/v2/3FR6L6DYWZG77GLVTRRFTHNHYI.JPG?auth=7ed976fcf8cb2a2b243fe359f953070c07d8916245a2ae735588ab5d49740fa0&quality=50&smart=true&width=1200&height=675",
+          "language": "ja"
+        },
+        {
+          "title": "『映画ちいかわ』大きな3面スクリーンで観られるスクリーンX、ULTRA 4DX上映が2027年1月1日よりスタート。島二郎の登場シーンもビッグ3面",
+          "description": "『映画ちいかわ 人魚の島のひみつ』のSCREENX（スクリーンX）、ULTRA 4DX、Dolby Cinema（ドルビーシネマ）での上映が2027年1月1日（金）より開始。",
+          "url": "https://www.famitsu.com/article/202612/98238",
+          "source": {
+            "name": "ファミ通"
+          },
+          "publishedAt": "2026-12-22T07:37:00Z",
+          "image": "https://cimg.kgl-systems.io/camion/files/98238/thumbnail_iiSu.jpg?x=1280",
+          "language": "ja"
+        },
+        {
+          "title": "『映画ちいかわ』年始からの入場者特典を一挙発表！ 第17弾でフィナーレに",
+          "description": "2027年1月1日(金･祝)より配布される『映画ちいかわ 人魚の島のひみつ』の入場者特典が一挙に発表された。第13弾から第15弾までの内容に加え、第16弾および第17弾として「チャームミニフィギュア",
+          "url": "https://news.yahoo.co.jp/articles/85d7f0e806f8b6951c0497b10e6f86bf358dc5a9",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-22T00:30:02Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000006-giz-000-1-view.jpg?exp=10800",
+          "publishedAt": "2026-12-22T07:30:00Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00015005-piaeigat-000-1-view.jpg?exp=10800",
           "language": "ja"
         },
         {
-          "title": "AI開発に関する能力はあえて制限、Claude Opus 5.6が価格据え置きで登場",
-          "description": "Anthropicは12月21日(現地時間)、AIモデル「Claude Opus 5.6」および「Claude Sonnet 5.6」を発表し、提供開始した。100万トークンあたりのAPI価格は、Opus 5.6が入力4ドル(約647円)/出力20ドル(約3,233円)、Sonnet 5.6が入力2ドル(約323円)/出力10ドル(約1,617円)。いずれも前世代から据え置いた(1ドル=161.65円で換算)。Claudeのアプリでは両モデルを全有料プランで利用でき、無料プランではSonnet 5.6が標準となる。",
-          "url": "https://pc.watch.impress.co.jp/docs/news/2166729.html",
+          "title": "メガバンクや決済アプリでOS・アプリ更新の呼びかけ相次ぐ、iOS 18未満終了やAndroid旧版の停止も",
+          "description": "メガバンクやネット銀行、決済各社は、スマートフォン向けOSやアプリの最新化を求める案内を相次いで発表した。古いOSの脆弱性（セキュリティ上の欠陥）を狙う不正プログラム感染や不正出金への対策が背景にあり、iOSやAndroidの旧環境では使えないアプリも増えている。",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2166936.html",
           "source": {
-            "name": "PC Watch"
+            "name": "ケータイ Watch"
           },
-          "publishedAt": "2026-12-22T00:19:04Z",
-          "image": "https://pc.watch.impress.co.jp/img/pcw/list/2166/729/1.jpg",
+          "publishedAt": "2026-12-22T07:12:51Z",
+          "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2166/936/1797921154132.jpg",
           "language": "ja"
         },
         {
-          "title": "井上尚弥VSキャリントン興行「THE NEXT LEVEL」は弟・井上拓真のV3戦がセミファイナル 前座には藤木勇我、坂井優太、中山聖也が出場予定",
-          "description": "プロボクシング4団体世界スーパーバンタム級統一王者の井上尚弥（33）＝大橋＝が、来年3月9日に東京ドームでWBC世界フェザー級王者のブルース・〝シュシュ〟・キャリントン（29）＝米国＝に挑戦すると2",
-          "url": "https://news.yahoo.co.jp/articles/cbd0056b75e2021068e91065f00ce83206f9d85f",
+          "title": "『6SixTONES』最終回のメインゲストは浜田雅功！『九条の大罪』で共演した柳楽優弥とムロツヨシのサプライズ登場に、松村北斗がたじたじ（THE FIRST TIMES）",
+          "description": "SixTONESのデビュー6周年を記念して、TBS（6ch）で年6回放送される大型特別番組『6SixTONES』が、12月29日の放送をもっていよいよ最終回。浜田雅功、柳楽優弥、ムロツヨシ、小芝風花",
+          "url": "https://news.yahoo.co.jp/articles/89a02299f7303b1040e2662711d2c72441dfc7d3",
           "source": {
             "name": "Yahoo!ニュース"
           },
-          "publishedAt": "2026-12-21T23:10:24Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000026-sanspo-000-2-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "新Apple TV 4KにSilentPowerのLAN/HDMIアクセサリーを組み合わせ、画質・音質グレードアップに挑戦してみた",
-          "description": "現在、Netflixなどの動画配信サービスを利用する場合、Google TV OSなどを内蔵した薄型テレビを使う人が多いだろう。テレビ放送はもちろん、Blu-rayレコーダーやゲーム機なども接続されているし、テレビのリモコンでそのまま動画配信も見られるのだから、これが一番簡単だ。",
-          "url": "https://av.watch.impress.co.jp/docs/topic/special/2164770.html",
-          "source": {
-            "name": "AV Watch"
-          },
-          "publishedAt": "2026-12-21T23:00:00Z",
-          "image": "https://av.watch.impress.co.jp/img/avw/list/2164/770/DSC02370.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "２２日の東京株式市場見通し＝半導体株伸び悩み反落も(ウエルスアドバイザー)",
-          "description": "日経平均予想レンジ　６万９００円－６万１７００円\n　２２日の東京株式市場は、日経平均株価が４営業日ぶりに小幅反落すると...",
-          "url": "https://finance.yahoo.co.jp/news/detail/e12037706cb0ba8f6ca5c0a394c21f9dfa141df7",
-          "source": {
-            "name": "Yahoo!ファイナンス"
-          },
-          "publishedAt": "2026-12-21T22:48:33Z",
-          "image": "https://s.yimg.jp/images/finance/common/image/ogp.png",
-          "language": "ja"
-        },
-        {
-          "title": "Google、開発環境「Antigravity」のスマホ版を公開 外出先からAIに指示、作業の承認も",
-          "description": "米グーグルは12月21日（現地時間）、AIにコードの作成から動作確認までを任せられるソフトウェア開発環境「Google Antigravity」のスマートフォン版を公開した。PCを離れていても、スマホでAIの作業状況を確認し、追加の指示を出したり、コマンドの実行を承認したりできる。",
-          "url": "https://japan.cnet.com/article/35256756/",
-          "source": {
-            "name": "CNET Japan"
-          },
-          "publishedAt": "2026-12-21T22:35:00Z",
-          "image": "https://japan.cnet.com/storage/2026/12/22/456f83f28bed441a899f2b6f1ce8a66d/large.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "2027年の金（ゴールド）相場の見通し",
-          "description": "図1は、筆者が考える、2027年のニューヨーク金（ゴールド）先物価格の推移です。年の序盤に下落した後、後半にかけて大きく上昇し、年末にかけてやや下落する、という推移をイメージしています。　図2は、その背景を示しています。年序盤の下落につ…",
-          "url": "https://media.rakuten-sec.net/articles/-/54379",
-          "source": {
-            "name": "トウシル"
-          },
-          "publishedAt": "2026-12-21T22:30:00Z",
-          "image": "https://media.rakuten-sec.net/mwimgs/c/f/-/img_cfaaecffe38ddd102580b2ce01c6b782613395.jpg",
+          "publishedAt": "2026-12-22T07:00:15Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000024-mnet-000-1-view.jpg?exp=10800",
           "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Court orders removal of Roberts-Smith article, social media posts",
-          "description": "The former SAS soldier took action in the NSW Supreme Court, alleging this masthead had breached a non-publication order.",
-          "url": "https://www.smh.com.au/national/nsw/court-orders-removal-of-roberts-smith-article-social-media-posts-20261222-p61o7e.html",
+          "title": "Maureen McLaughlin (née Fahey), Shrove, Derry and formerly of Glasgow",
+          "description": "The death has occurred of Maureen McLaughlin (née Fahey), Shrove/Derry, and formerly of Glasgow, peacefully at her home surrounded by her loving family. Predeceased by her husband Lawrence and grandson Ruariadh. Much-loved mother of Kay (Mark), Larry (Irene), Eileen (Ernie), Michael (Annemarie). Loving granny of Blair, Dara, Joe, Tania, Iona & Scott and much-loved great-granny […]",
+          "url": "https://highlandradio.com/obituaries_test/maureen-mclaughlin-nee-fahey-shrove-derry-and-formerly-of-glasgow/",
           "source": {
-            "name": "SMH.com.au"
+            "name": "Highland Radio"
           },
-          "publishedAt": "2026-12-22T01:36:58Z",
-          "image": "https://static.ffx.io/images/$zoom_1.0605%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/q_86%2Ce_sharpen:60%2Cf_auto/403053461fdc55e6fb70f7ea6659af649a627814b6aff906d6f64f0053884334",
+          "publishedAt": "2026-12-22T08:41:41Z",
+          "image": "https://highlandradio.com/wp-content/uploads/2026/12/Maureen-McLaughlin.jpg",
           "language": "en"
         },
         {
-          "title": "backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
-          "description": "Akasa Air plans additional aircraft orders within two years and aims to list publicly by 2030. CEO Vinay Dube says the airline is assessing deliveries after 2032, when its current aircraft order book should be complete. It operates 47 Boeing 737 MAX aircraft, expects 50 by early 2027, and has not yet reported a profit. Akasa’s domestic share reached 6.",
-          "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136936277.cms?from=mdr",
+          "title": "Ursid Meteor Shower 2026: Will India see shooting stars on Dec 22-23? Check peak time and best locations",
+          "description": "The Ursid meteor shower will peak on December 22–23, 2026. Skywatchers in India can look for shooting stars during the early morning hours of December 23. Check the peak time and best viewing locations.",
+          "url": "https://www.moneycontrol.com/science/ursid-meteor-shower-2026-will-india-see-shooting-stars-on-dec-22-23-check-peak-time-and-best-locations-article-14109308.html",
           "source": {
-            "name": "The Economic Times"
+            "name": "Moneycontrol.com"
           },
-          "publishedAt": "2026-12-22T01:36:20Z",
-          "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-38948,resizemode-75,msid-136936277/industry/transportation/airlines-/-aviation/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet.jpg",
+          "publishedAt": "2026-12-22T08:41:10Z",
+          "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261222083916_Ursid-m.png",
           "language": "en"
         },
         {
-          "title": "Congress scales down UP seat demand to 100; SP seeks list of seats",
-          "description": "After weeks of public sparring over seat-sharing and alliance terms, the Congress and SP have resumed negotiations, with both sides saying talks are moving forward.",
-          "url": "https://indianexpress.com/article/india/congress-samajwadi-party-up-seat-sharing-talks-11014778/",
-          "source": {
-            "name": "The Indian Express"
-          },
-          "publishedAt": "2026-12-22T01:36:00Z",
-          "image": "https://images.indianexpress.com/2026/12/Congress-SP-meeting.jpg",
-          "language": "en"
-        },
-        {
-          "title": "MERS cases in China unusual but not alarming: Experts",
-          "description": "No secondary cases had been detected among 367 contacts of the three MERS cases in Urumqi, though investigations were ongoing, said the World Health Organization.",
-          "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-unusual-not-alarming-6730346",
+          "title": "Malaysia’s Anwar says some BN ministers told king they are willing to stay in government",
+          "description": "Prime Minister Anwar Ibrahim says he will defer further decisions on his Cabinet line-up pending the submission of resignation letters from Barisan Nasional ministers and deputy ministers.",
+          "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-bn-ministers-king-willing-stay-government-cabinet-reshuffle-6731381",
           "source": {
             "name": "CNA"
           },
-          "publishedAt": "2026-12-22T01:35:51Z",
-          "image": "https://dam.mediacorp.sg/image/upload/s--jk4_htp---/c_crop,h_576,w_1024,x_0,y_53/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/22/afp-20150605-hkg10185925-v1-midres-hongkonghealthmers.jpg?itok=GASJiHj5",
+          "publishedAt": "2026-12-22T08:41:10Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--DwsJ3ecP--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-22T074302Z_2_LYNXMPEMBL0FE_RTROPTP_3_MALAYSIA-POLITICS.JPG?itok=xXxxGTsL",
           "language": "en"
         },
         {
-          "title": "Drought risk to pastoral livelihoods in West Africa: a multidimensional assessment integrating expert-based analytic hierarchy process and spatial analysis",
-          "description": "Drought poses recurring challenges to pastoral livelihoods in West Africa, requiring a comprehensive understanding of its risk factors. This study employs a multidimensional approach, integrating hazard, exposure, and vulnerability components to assess drought risk using the Analytic Hierarchy Process (AHP), a multicriteria decision-making technique and cluster analyses. By combining satellite and georeferenced data, statistical analysis, and expert opinions, the research identifies key variables and assigns weights to 8 factors influencing drought vulnerability. The study examines access to water and feed resources, access to markets and veterinary services, as well as environmental, and socio-economic factors. AHP facilitates the systematic comparison of these criteria which combined with cluster analyses enable vulnerability analyses, drought risk mapping and hotspots identification. By incorporating expert knowledge, this approach complements data-driven risk assessments and offers relevant insights for policymakers. The findings can help prioritize targeted interventions to strengthen resilience and adaptive capacity in pastoral communities facing increasing drought risks under climate change.",
-          "url": "https://www.nature.com/articles/s41598-026-85289-y?error=cookies_not_supported&code=ae253963-6e8d-4859-b30e-c2f10eb776a9",
-          "source": {
-            "name": "Nature"
-          },
-          "publishedAt": "2026-12-22T01:34:16Z",
-          "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85289-y/MediaObjects/41598_2026_85289_Fig1_HTML.png",
-          "language": "en"
-        },
-        {
-          "title": "Samsung outlines five future priorities for its mobile devices",
-          "description": "Its new head of mobile, Won-Joon Choi, wants to make Galaxy a brand that existing customers are proud to use and recommend to others.",
-          "url": "https://www.hardwarezone.com.sg/mobile/samsung-five-priorities-galaxy-future",
-          "source": {
-            "name": "HardwareZone Singapore"
-          },
-          "publishedAt": "2026-12-22T01:33:54Z",
-          "image": "https://cassette.sphdigital.com.sg/image/hardwarezone/1cb49de01ef49a96f386af79524fa3faab695cb7a742a0c5724cdb57e8cb9bdd",
-          "language": "en"
-        },
-        {
-          "title": "Tyre recycler Unioleo opens below IPO price in ACE Market debut",
-          "description": "Waste tyre recycler Unioleo Holdings Bhd (KL:UNIOLEO) opened lower in its ACE Market trading debut on Tuesday amid broader market weakness.",
-          "url": "https://theedgemalaysia.com/node/830632",
+          "title": "Four chieftains, one other must issue public apology, retract letter sent to palace",
+          "description": "The four Negeri Sembilan chieftains and one other, who have been found guilty of contempt of court for breaching a court order amid the ongoing constitutional crisis, must issue a court-approved public apology and pay RM10,000 for bond of good behaviour.",
+          "url": "https://theedgemalaysia.com/node/830699",
           "source": {
             "name": "The Edge Malaysia"
           },
-          "publishedAt": "2026-12-22T01:33:51Z",
-          "image": "https://assets.theedgemarkets.com/BEN_9516_20261222101625_theedgemalaysia.jpg",
+          "publishedAt": "2026-12-22T08:39:18Z",
+          "image": "https://assets.theedgemarkets.com/20261204_BLD_SEREMBAN_COURT_ZHD-5_20261222164702_theedgemalaysia.jpg",
           "language": "en"
         },
         {
-          "title": "Doomsday' Post-Credit Scene Added to All Showings",
-          "description": "The 'Avengers: Doomsday' post-credit scene has been added to all screenings of the Marvel epic after previously being exclusive to Infinity Vision.",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+          "title": "Cabinet changes on hold pending BN leaders’ official resignations, says Anwar",
+          "description": "Malaysian PM Anwar Ibrahim said that he will defer any decision on the composition of his Cabinet and government. Read more at straitstimes.com.",
+          "url": "https://www.straitstimes.com/asia/se-asia/cabinet-changes-on-hold-pending-bn-leaders-official-resignations-says-anwar",
           "source": {
-            "name": "Variety"
+            "name": "The Straits Times"
           },
-          "publishedAt": "2026-12-22T01:33:00Z",
-          "image": "https://variety.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050.jpeg?w=1000&h=563&crop=1",
+          "publishedAt": "2026-12-22T08:39:00Z",
+          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/632d0afd589b1aaecfc9d7a8dfdc0689f4096f55d062edd247532a8bf705c679?t=og",
           "language": "en"
         },
         {
-          "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
-          "description": "Investing.com -- Gold prices held onto losses on Monday as rising energy prices intensified concerns over persistent inflation, pushing U.S. Treasury yields higher and reinforcing expectations of further interest-rate increases by the Federal Reserve.",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-hold-losses-rising-013158506.html",
+          "title": "China threatens 'countermeasures' over new US chip restrictions",
+          "description": "Washington's push to tighten AI chip export controls has drawn criticism not just from China but also from its European allies.",
+          "url": "https://www.channelnewsasia.com/east-asia/china-threatens-countermeasures-new-us-chip-restrictions-egregious-6731696",
           "source": {
-            "name": "Yahoo Finance"
+            "name": "CNA"
           },
-          "publishedAt": "2026-12-22T01:31:00Z",
-          "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+          "publishedAt": "2026-12-22T08:38:57Z",
+          "image": "https://dam.mediacorp.sg/image/upload/s--Uh8hGeKf--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-21T213655Z_1_LYNXMPEMBK1Q3_RTROPTP_3_NVIDIA-CEO-LUTNICK-CHINA.JPG?itok=VemjlbtP",
           "language": "en"
         },
         {
-          "title": "Plan to make Rohit captain for Zimbabwe series ditched",
-          "description": "Board of Control for Cricket in India (BCCI) sources said not everyone was on board when it came to going back to Rohit, even if it was for just one series",
-          "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-captain-plan-india-ditched-zimbabwe-series-bcci-11015577/",
+          "title": "Klay Thompson Makes NBA History With Strong Performance During Heat-Bulls",
+          "description": "Klay Thompson made NBA history with an impressive shooting display during their win over the Bulls on Monday night. The post Klay Thompson Makes NBA History With Strong Performance During Heat-Bulls appeared first on HEAVY.",
+          "url": "https://sports.yahoo.com/nba/articles/klay-thompson-makes-nba-history-083850255.html",
           "source": {
-            "name": "The Indian Express"
+            "name": "Yahoo Sports"
           },
-          "publishedAt": "2026-12-22T01:30:47Z",
-          "image": "https://images.indianexpress.com/2026/12/Rohit-Sharma-SL.jpg",
+          "publishedAt": "2026-12-22T08:38:50Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/ee2952402f8859200502d06a4ac6c7bad31cdf8d9a9ed16e5cbdd4dd25eaded4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F9fc1a7229799e2294f7aa01307186893.jpg",
+          "language": "en"
+        },
+        {
+          "title": "Grab fees to rise from January 2027",
+          "description": "Grab rides and deliveries to cost more from January 2027 as platform and partner fee rises in Singapore. Read more at straitstimes.com.",
+          "url": "https://www.straitstimes.com/singapore/grab-to-increase-platform-and-partner-fees-from-jan-1",
+          "source": {
+            "name": "The Straits Times"
+          },
+          "publishedAt": "2026-12-22T08:38:00Z",
+          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/ad6d47fafd4362b7ab5ac4e5fa7e0b712d5e7da754e247aaf3e0c793d972fe45?t=og",
+          "language": "en"
+        },
+        {
+          "title": "CSIR-CRI lauds govt.’s plan to use its purchasing power to grow Ghana’s agricultural sector",
+          "description": "By Florence Afriyie Mensah, GNA Fumesua (Ash), Dec 21, GNA – Management of the Council for Scientific and Industrial Research-Crops Research Institute (CSIR-CRI) has welcomed government’s plan of…",
+          "url": "https://gna.org.gh/2026/12/csir-cri-lauds-govt-s-plan-to-use-its-purchasing-power-to-grow-ghanas-agricultural-sector/",
+          "source": {
+            "name": "Ghana News Agency"
+          },
+          "publishedAt": "2026-12-22T08:35:12Z",
+          "image": "https://gna.org.gh/web/wp-content/uploads/2026/12/ksi-Science-Institute-Awards-2.jpg",
+          "language": "en"
+        },
+        {
+          "title": "Why Singapore is a billing hub for MNCs like Nvidia",
+          "description": "Why Singapore is a billing hub for Nvidia and other global chipmakers, and how it benefits the Republic. Read more at straitstimes.com.",
+          "url": "https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia",
+          "source": {
+            "name": "The Straits Times"
+          },
+          "publishedAt": "2026-12-22T08:35:00Z",
+          "image": "https://cassette.sphdigital.com.sg/image/straitstimes/3bb5497897963d2f04fcf0db30b65d536d5ef622dfddb1129e74fded4bc76deb?t=og",
           "language": "en"
         }
       ]
