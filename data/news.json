@@ -1,10 +1,109 @@
 {
   "provider": "GNews via GitHub Actions",
-  "updatedAt": "2026-12-29T23:11:27.731Z",
+  "updatedAt": "2026-12-30T05:20:42.839Z",
   "windowLabel": "GitHub Pages 互換版",
   "categories": {
     "general": {
       "jp": [
+        {
+          "title": "北朝鮮IT技術者、AIで身分偽り帯広企業に潜入 核開発の外貨稼ぎか",
+          "description": "北朝鮮IT工作員とみられる人物が北海道帯広市の企業にリモート拠点を設け、システム開発を担っている実態が判明した。身分偽装やプログラム作成に人工知能（AI）を使って企業間取引に入り込み、外貨を稼いでいた。AIが進化し、悪意のある人物も容易にビジネスに関われるようになってきた。日本経済新聞は北朝鮮技術者に関する漏洩データを入手。サイバーセキュリティーや法務の専門家と共同で海外企業への潜入手口を調べ",
+          "url": "https://www.nikkei.com/article/DGXZQOUE2540X0V21C26A1000000/",
+          "source": {
+            "name": "日本経済新聞"
+          },
+          "publishedAt": "2026-12-29T17:00:00Z",
+          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4037143015122026000000-4.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.17&fp-y=0.26&h=630&w=1200&s=0e28f7bb7ddc51dd8c0fb13a03375c1c",
+          "language": "ja"
+        },
+        {
+          "title": "プーチン氏、キューバ大統領と電話協議 「揺るぎない連帯」表明",
+          "description": "ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話協議した。米国によるキューバへの攻撃を「国際法の基本原則や規範に違反する」と非難した。キューバに「揺るぎない連帯」を表明した。ロシア大統領府が発表した。ロシアはソ連時代からキューバと関係が深い。ロシアは1月に米国が攻撃した南米ベネズエラのマドゥロ政権とも友好関係にあった。ロシア外務省は12月28日の声明で、キューバへの攻撃につ",
+          "url": "https://www.nikkei.com/article/DGXZQOGR293GN0Z21C26A2000000/",
+          "source": {
+            "name": "日本経済新聞"
+          },
+          "publishedAt": "2026-12-29T16:35:17Z",
+          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101636029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.57&fp-y=0.31&h=630&w=1200&s=238fc2ad9c64f7bc5fa375b5e374523d",
+          "language": "ja"
+        },
+        {
+          "title": "Epic Gamesが「The Survivalists」の期間限定無料配布を開始、次回の無料タイトルもシークレット",
+          "description": "「doope!」は、国内外の様々なゲームニュースをお届けする情報サイトです。",
+          "url": "https://doope.jp/2026/12174212.html",
+          "source": {
+            "name": "doope!"
+          },
+          "publishedAt": "2026-12-29T16:05:09Z",
+          "image": "https://doope.jp/wp-content/uploads/2016/06/cropped-fav-32x32.png",
+          "language": "ja"
+        },
+        {
+          "title": "大分の路上ではねられ男女2人死亡（共同通信）",
+          "description": "大分県警によると、29日午後6時5分ごろ、同県宇佐市の国道で交通事故が起きたと110番があった。路上にいた高齢とみられる男女2人が軽乗用車にはねられ、死亡した。",
+          "url": "https://news.yahoo.co.jp/articles/6062d0fcaacf0e9108b0559d54404dc62077e5d8",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-29T15:23:33Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "記事執筆後も愛用中。2026年買ってよかった「本日の一品」ベスト3",
+          "description": "いまやすっかり市民権を得たワイヤレス充電器だが、近年はQi2 25W（Qi2.2）の登場もあって、充電が低速かつマグネット吸着をサポートしない古いQi対応製品からのリプレースも進んでいる。Amazonベーシックの「Qi2 25Wワイヤレス充電スタンド」は、そんなQi2規格に対応したワイヤレス充電器だ。",
+          "url": "https://k-tai.watch.impress.co.jp/docs/column/todays_goods/2165382.html",
+          "source": {
+            "name": "ケータイ Watch"
+          },
+          "publishedAt": "2026-12-29T15:00:00Z",
+          "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2165/382/sub.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "米当局、テスラ車370万台を調査 電動ドアハンドルに不具合",
+          "description": "【ニューヨーク=川上梓】米運輸省高速道路交通安全局（NHTSA）は29日までに、米電気自動車（EV）大手テスラの約370万台を対象に技術的な調査を始めたと発表した。電動ドアハンドルが作動せず、乗客が車内に閉じ込められる事例が報告されているという。対象は米国で販売した2020〜26年式の「モデルY」、17〜26年式の「モデル3」、13〜26年式の「モデルS」、16〜26年式の「モデルX」、23〜",
+          "url": "https://www.nikkei.com/article/DGXZQOGN293A20Z21C26A2000000/",
+          "source": {
+            "name": "日本経済新聞"
+          },
+          "publishedAt": "2026-12-29T14:19:04Z",
+          "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4101531029122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=62dc80f4bf2dd6f0cf5a384f2816b637",
+          "language": "ja"
+        },
+        {
+          "title": "選手権優勝世代の10番のメッセージに共感。静岡学園10番MF松永悠輝が「みんなに頼るってことも大事」に待望の全国舞台で4得点に関与（ゲキサカ）",
+          "description": "[12.29 選手権1回戦 静岡学園高 10-0 興南高 フクアリ] 選手権優勝世代の10番のメッセージに共感。静岡学園高(静岡)は横浜FC内定の10番MF松永悠輝(3年=湘南U-15出身)が自身の",
+          "url": "https://news.yahoo.co.jp/articles/950b6d26755df560192d3ae6acbe4a054d37352a",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-29T13:16:02Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-45979492-gekisaka-000-3-view.jpg?exp=10800",
+          "language": "ja"
+        },
+        {
+          "title": "箱根 花の2区は今回も激戦必至",
+          "description": "来年1月2、3日に行われる第103回箱根駅伝の区間エントリーが29日、発表された。",
+          "url": "https://news.yahoo.co.jp/pickup/6608094",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-29T13:04:41Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/976eb6ac1695df2b4de7ea49a4ac2d3c8173a4aa37ccf5e9f0cb592bf81d6c68.jpg",
+          "language": "ja"
+        },
+        {
+          "title": "植松死刑囚は棺の中で穏やかな顔だった…執行の日に起きたこと、そして事件解明の道が閉ざされたこと（篠田博之）",
+          "description": "2026年12月28日、約10年間深くかかわってきた植松聖死刑囚に刑が執行された。私にとっても大変な１日だった。執行直後の植松死刑囚がどんな状態だったか、遺品はどうなったかなど生々しい情報はストレー",
+          "url": "https://news.yahoo.co.jp/expert/articles/6ff3129e06d33eb5e62951dca6d15c7def23ed78",
+          "source": {
+            "name": "Yahoo!ニュース"
+          },
+          "publishedAt": "2026-12-29T11:34:03Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/shinodahiroyuki/02798450/title-1798542585834.jpeg?exp=10800",
+          "language": "ja"
+        },
         {
           "title": "親はiPhone、子はAndroid。3年間使ってわかった「OSが違っても案外困らない」理由（ライフハッカー・ジャパン）",
           "description": "私自身はずっとiPhoneユーザー。けれど、長男が中学校に入学するとき、初めてのスマホとして選んだのはAndroidでした。親がiPhoneなのに、子どもはAndroid。利用時間を制限したり、位置",
@@ -15,216 +114,117 @@
           "publishedAt": "2026-12-29T11:01:02Z",
           "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000006-biz_lifeh-000-1-view.jpg?exp=10800",
           "language": "ja"
-        },
-        {
-          "title": "親はiPhone、子はAndroid。3年間使ってわかった「OSが違っても案外困らない」理由",
-          "description": "親はiPhone、長男はAndroid、次男はiPhone。子どものスマホ選びでOSを統一しなかった理由とは？ Googleの「ファミリー リンク」を使った見守りや、3年間使って感じたメリット、気になったことを紹介します。",
-          "url": "https://www.lifehacker.jp/article/2612-kids-android-iphone-family-link/",
-          "source": {
-            "name": "ライフハッカー"
-          },
-          "publishedAt": "2026-12-29T11:00:00Z",
-          "image": "https://media.loom-app.com/loom/2026/12/21/58e26f16-0f03-4802-b8fa-2b01dbabe0fa/original.jpg?w=1200&h=630&f=jpg",
-          "language": "ja"
-        },
-        {
-          "title": "【紅白リハ】EBiDAN、囲み取材に総勢67人が全員参加 報道陣は異例の椅子移動で対応",
-          "description": "スターダストプロモーションの男性アーティスト集団・EBiDAN（エビダン）が29日、東京・渋谷のNHKホールで行われた『第77回NHK紅白歌合戦』（31日午後7時20分）のリハーサルに参加し、囲み取",
-          "url": "https://news.yahoo.co.jp/articles/34ff8c3f5c8b4386586a75c55f52678ecf2b5f80",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-29T10:02:12Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-01125360-encount-000-3-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "【箱根駅伝】早大・花田監督「2、3区で先頭に立てたら」往路で“三羽がらす”そろい踏みも「可能性ある」（スポニチアネックス）",
-          "description": "来年1月2、3日に行われる第103回箱根駅伝の区間エントリーが29日、発表された。【写真あり】瀬古利彦氏が箱根駅伝を予想！往路5区で早大・工藤慎作を脅かす選手名 16年ぶりの総合優勝＆3冠を目指す早",
-          "url": "https://news.yahoo.co.jp/articles/230dd3cab345ffa095739ce1d918739809b2723c",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-29T09:31:22Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000274-spnannex-000-7-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "「やはり新作は良いですよ。何せ好き放題できるから」―『戦刃アレスタ』家庭用版とエムツーのこれからを堀井直樹氏に訊く【インタビュー前編】",
-          "description": "移植の舞台裏と『戦刃アレスタ』家庭用版の開発経緯",
-          "url": "https://www.gamespark.jp/article/2026/12/29/176614.html",
-          "source": {
-            "name": "Game*Spark"
-          },
-          "publishedAt": "2026-12-29T09:00:03Z",
-          "image": "https://www.gamespark.jp/imgs/ogp_f/1235740.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "8,000万ドルを集めたゲーム会社は、なぜ新作発売10日で閉鎖を決めたのか",
-          "description": "ブリザード・エンターテインメントの元幹部が率いるゲームスタジオが、新作「Arkheron」の早期アクセスを開始してからわずか10日で閉鎖を発表した。実際に遊んだ人には好評だったゲームは、なぜ続けられなかったのか。",
-          "url": "https://wired.jp/article/why-bonfire-studios-is-closing-after-arkheron-launch/",
-          "source": {
-            "name": "WIRED.jp"
-          },
-          "publishedAt": "2026-12-29T09:00:00Z",
-          "image": "https://media.wired.jp/photos/6b32350022479201e2860ad0/16:9/w_1280,c_limit/Ark_Keyart_Main_wLogo.jpeg",
-          "language": "ja"
-        },
-        {
-          "title": "佐藤二朗がフジテレビと和解報告 騒動後はスピンオフドラマ制作中止、局側の対応を“手のひら返し”と見る向きも",
-          "description": "12月28日、俳優の佐藤二朗が自身のXを更新。フジテレビと和解したことを報告し、騒然となった。【画像】「思ってたのと違う」佐藤二朗と橋本愛の“接触シーン”佐藤は、《ご報告です》とつづり、《この度、フ",
-          "url": "https://news.yahoo.co.jp/articles/37ac559cd15cd73da9a5fb2f17c5b9f1a22004f9",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-29T08:40:28Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000047-flash-000-2-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "亀梨和也＆田中みな実、第1子誕生を報告「小さな命の誕生に心から感謝」「小さな我が子に日々たくさんの幸せを」【コメント全文】（オリコン）",
-          "description": "歌手で俳優の亀梨和也（40）と妻でフリーアナウンサー・俳優の田中みな実（40）が29日、第1子誕生を報告した。【全身ショット】妊娠中は…横から見るとお腹ふっくら？ドレス姿がうつくしい田中みな実 亀梨",
-          "url": "https://news.yahoo.co.jp/articles/fa74dcdf0af1ab366153fcb1da38addcf499f090",
-          "source": {
-            "name": "Yahoo!ニュース"
-          },
-          "publishedAt": "2026-12-29T08:07:11Z",
-          "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261229-00000426-oric-000-11-view.jpg?exp=10800",
-          "language": "ja"
-        },
-        {
-          "title": "亀梨和也＆田中みな実、第1子誕生を報告「小さな命の誕生に心から感謝」「小さな我が子に日々たくさんの幸せを」【コメント全文】",
-          "description": "ニュース｜　歌手で俳優の亀梨和也（40）と妻でフリーアナウンサー・俳優の田中みな実（40）が29日、第1子誕生を報告した。　亀梨は公式サイトで「この度、第一子が誕生いたしましたことをご報告させていただきます」と伝え「小さな命の誕生に心から感謝するとともに、命の尊さを改めて感じております」とつづった。",
-          "url": "https://www.oricon.co.jp/news/2503229/full/",
-          "source": {
-            "name": "オリコンニュース"
-          },
-          "publishedAt": "2026-12-29T08:07:00Z",
-          "image": "https://contents.oricon.co.jp/upimg/news/2504000/2503229/20261229_171805_p_o_98937971.jpg",
-          "language": "ja"
-        },
-        {
-          "title": "元日から全国的に冬の嵐 警報級の暴風や大雪の恐れ 強烈寒波がUターンを直撃",
-          "description": "31日の大晦日は低気圧の影響で、沖縄や九州から東北南部で雨、東北北部や北海道で雪が降るでしょう。1月1日の元日から冬型の気圧配置が強まり、強い寒気が流れ込む予想です。全国的に風が強まり、警報級の暴風や暴風雪となる恐れがあります。日本海側を中心に雪も強まり、警報級の大雪となる可能性もあります。Uターンで移動の多い時期ですが、交通機関に影響が出る恐れがあり、警戒が必要です。",
-          "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/29/41821.html",
-          "source": {
-            "name": "tenki.jp"
-          },
-          "publishedAt": "2026-12-29T07:41:46Z",
-          "image": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/418/41821/main/20261229154712/large.jpg",
-          "language": "ja"
         }
       ],
       "world": [
         {
-          "title": "Bunyoro Kingdom urges investors and farmers to embrace commercial agriculture",
-          "description": "Bunyoro Kitara Kingdom is urging investors and farmers to forge strategic partnerships and embrace commercial agriculture to tap into the growing economic opportunities expected to emerge from the region’s rapid infrastructural and industrial transformation. Kingdom Prime Minister Andrew Byakutaga says the anticipated developments, including Hoima City Stadium, Kabalega International Airport and Kabalega",
-          "url": "https://ntv.co.ug/news/bunyoro-kingdom-urges-investors-and-farmers-to-embrace-commercial-agriculture",
+          "title": "Windows File History may be lying about your backups, so go check the drive yourself",
+          "description": "Microsoft fixed the September File History break, but December reports describe successful backups that copied nothing new.",
+          "url": "https://www.windowscentral.com/microsoft/windows-help/windows-file-history-backup-failure-check",
           "source": {
-            "name": "NTV Uganda"
+            "name": "Windows Central"
           },
-          "publishedAt": "2026-12-29T11:11:04Z",
-          "image": "https://ntv.co.ug/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-2.07.42-PM.png",
+          "publishedAt": "2026-12-29T17:19:47Z",
+          "image": "https://cdn.mos.cms.futurecdn.net/iDNraWNZSErVPHreyPjAD9-2448-80.jpg",
           "language": "en"
         },
         {
-          "title": "Experts warn against kids’ excessive smartphone use during winter break",
-          "description": "“Prolonged use of smartphones and tablets hinders children’s brain development,” said Ryuta Kawashima, professor of brain science at Tohoku University.",
-          "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+          "title": "Logitech Keys To Go 2 Review - Refined Ultra Portable Travel Keyboard",
+          "description": "After using it for several works as a work keyboard for offsite assignments, here’s our Logitech Keys To Go 2 review where we suss out if it's a worthy",
+          "url": "https://hitechcentury.com/logitech-keys-to-go-2-review/",
           "source": {
-            "name": "The Japan Times"
+            "name": "Hitech Century"
           },
-          "publishedAt": "2026-12-29T11:11:00Z",
-          "image": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/29/581699.JPG?v=3.1",
+          "publishedAt": "2026-12-29T17:18:51Z",
+          "image": "https://hitechcentury.com/wp-content/uploads/2026/12/20261230_010855_compress13.jpg",
           "language": "en"
         },
         {
-          "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-          "description": "UN security council to hold emergency talks today. Plus, Putin apologizes to Finland for ‘unintentional’ missile incident",
-          "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+          "title": "Are jandals still NZ's favourite summer shoe? Rivals are on its heels",
+          "description": "Two of the country's major retailers say the shoe that has carried Kiwis to the beach, the bach and the barbecue for generations is getting a run for its money.",
+          "url": "https://www.1news.co.nz/2026/12/30/are-jandals-still-nzs-favourite-summer-shoe-rivals-are-on-its-heels/",
+          "source": {
+            "name": "1News"
+          },
+          "publishedAt": "2026-12-29T17:16:54Z",
+          "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/two-of-the-countrys-major-retailers-say-the-shoe-that-has-ca-PGR5GSZNSVFAFHDANE6QQFNW4Q.png?auth=fa55b6feb100ed87fc1fdba7278cfbf3f20f9e170cb52882451d0d0b40acaf3a&quality=70&width=600&height=315&focal=1004%2C483",
+          "language": "en"
+        },
+        {
+          "title": "Worthing overturns Aldershot lead as De-Graft hits eight-minute hat-trick",
+          "description": "Worthing FC beat Aldershot Town 3-1 after Razzaq Coleman De-Graft scored an eight-minute hat-trick.",
+          "url": "https://uk.sports.yahoo.com/news/worthing-overturns-aldershot-lead-graft-171548516.html",
+          "source": {
+            "name": "Yahoo"
+          },
+          "publishedAt": "2026-12-29T17:15:48Z",
+          "image": "https://s.yimg.com/lo/mysterio/api/9eab0f0f8ea107a2a1b52587fa20f9279527817a39d189dc25d4b759613fcf61/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_argus_uk_644%2Fb94abd48bad8071b6c3923b877b375d5.jpg_up.jpg",
+          "language": "en"
+        },
+        {
+          "title": "JJ McCarthy to miss time for broken thumb with Giants locked in tight playoff race",
+          "description": "The quarterback will miss the Giants’ game against the Dallas Cowboys on Sunday, when they could clinch the NFC East with a win and a Washington loss",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/jj-mccarthy-thumb-injury-status-new-york-giants",
           "source": {
             "name": "The Guardian"
           },
-          "publishedAt": "2026-12-29T11:10:22Z",
-          "image": "https://i.guim.co.uk/img/media/4a16af6304890ec7ae57ce828d0397f18c5b36ed/206_0_4026_3220/master/4026.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9858bb8d2edff8f7c7b35c5bb34bae74",
+          "publishedAt": "2026-12-29T17:15:00Z",
+          "image": "https://i.guim.co.uk/img/media/72c59b932e3b53e7e7c9ae95476a5aab8ed77b05/368_0_3683_2947/master/3683.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6fbe9691770c26905141324b8e943e34",
           "language": "en"
         },
         {
-          "title": "Man dies near Redditch in M42 central reservation crash",
-          "description": "The man in his 50s crashes his car into the central reservation on the M42 motorway.",
-          "url": "https://www.bbc.co.uk/news/articles/ck2001p9gnwyo",
+          "title": "World Darts Championship: Stephen Bunting dominates Raymond van Barneveld as Dave Chisnall and Cam Crabtree both win",
+          "description": "Stephen Bunting defeats Raymond van Barneveld as Dave Chisnall and Cam Crabtree also make it through to the last 16; you can watch the World Championship live on Sky Sports Darts up until the final on January 3",
+          "url": "https://www.skysports.com/darts/news/13628301/world-darts-championship-stephen-bunting-dominates-raymond-van-barneveld-as-dave-chisnall-and-cam-crabtree-both-win",
+          "source": {
+            "name": "Sky Sports"
+          },
+          "publishedAt": "2026-12-29T17:15:00Z",
+          "image": "https://e0.365dm.com/26/12/1600x900/skysports-stephen-bunting-raymond-van-barneveld_7443802.jpg?20261229171847&outputformat=webp",
+          "language": "en"
+        },
+        {
+          "title": "Chris Curry obituary",
+          "description": "Founder of Acorn Computers, builder of the BBC Micro system that gave many British school pupils their first taste of computing",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary",
+          "source": {
+            "name": "The Guardian"
+          },
+          "publishedAt": "2026-12-29T17:13:00Z",
+          "image": "https://i.guim.co.uk/img/media/257a05393d7c7dad794395e761c1091ce18c03f5/573_0_4172_3337/master/4172.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fa863450ee7cf5cf4f6e98f842ce9dc8",
+          "language": "en"
+        },
+        {
+          "title": "Michigan flu activity 'high,' putting pressure on hospitals",
+          "description": "Nearly 1,400 Michiganders were hospitalized with flu, COVID-19 or RSV last week as part of a respiratory virus surge that's hitting hospitals hard.",
+          "url": "https://www.freep.com/story/news/health/2026/12/29/michigan-flu-activity-high-hospitals/93400361007/",
+          "source": {
+            "name": "Detroit Free Press"
+          },
+          "publishedAt": "2026-12-29T17:12:00Z",
+          "image": "https://www.freep.com/gcdn/authoring/authoring-images/2026/12/18/USAT/93302582007-getty-images-2152773304.jpg?crop=3839,2159,x0,y0&width=3200&height=1800&format=pjpg&auto=webp",
+          "language": "en"
+        },
+        {
+          "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+          "description": "The head coach said his team’s batters ‘lacked application’ against South Africa, while the captain, Joe Root, defended Harry Brook who he described as ‘a genius’",
+          "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+          "source": {
+            "name": "The Guardian"
+          },
+          "publishedAt": "2026-12-29T17:12:00Z",
+          "image": "https://i.guim.co.uk/img/media/9e6df43f41954f2b3f451dab41c49f02fde37080/333_0_3333_2666/master/3333.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8490084caf9e232935d8378165149ac6",
+          "language": "en"
+        },
+        {
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+          "url": "https://www.bbc.com/news/articles/cmeqqj05qlj4o",
           "source": {
             "name": "BBC"
           },
-          "publishedAt": "2026-12-29T11:09:00Z",
-          "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/90f4/live/3d329270-0378-11f2-bee4-d9097f1e3b0d.jpg",
-          "language": "en"
-        },
-        {
-          "title": "Action for AIDS Singapore receives ransom demand over alleged data breach",
-          "description": "The organisation said it took the threat very seriously and was investigating the validity of the claim.",
-          "url": "https://www.channelnewsasia.com/singapore/action-aids-singapore-receives-ransom-demand-over-alleged-data-breach-6741216",
-          "source": {
-            "name": "CNA"
-          },
-          "publishedAt": "2026-12-29T11:07:00Z",
-          "image": "https://dam.mediacorp.sg/image/upload/s--sWVDF99f--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/29/image-2026-12-29t183450.148.png?itok=oNHLvZiI",
-          "language": "en"
-        },
-        {
-          "title": "AirPods Pro 3 bug can fill iPhone storage with hundreds of copies of the same 18 MB update",
-          "description": "A wrong version number on Apple's server makes some iPhones unpack the same AirPods Pro 3 firmware again and again. One developer reports more than 120 GB of System Data after four weeks. Here is how to check your iPhone and stop the bug for now.",
-          "url": "https://www.notebookcheck.net/AirPods-Pro-3-bug-can-fill-iPhone-storage-with-hundreds-of-copies-of-the-same-18-MB-update.1490888.0.html",
-          "source": {
-            "name": "Notebookcheck"
-          },
-          "publishedAt": "2026-12-29T11:04:46Z",
-          "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/airpods-pro-3-teaser.jpg",
-          "language": "en"
-        },
-        {
-          "title": "Jaywon set to release new ‘This Year’ video",
-          "description": "Jaywon to drop a refreshed video for his 2012 anthem \"This Year (Odun Yi)\" featuring Kairove on Dec. 31 ahead of 2027 celebrations.",
-          "url": "https://www.galaxytvonline.com/news/entertainment/jaywon-to-release-new-this-year-video-on-dec-31",
-          "source": {
-            "name": "Galaxy Television"
-          },
-          "publishedAt": "2026-12-29T11:04:01Z",
-          "image": "https://www.galaxytvonline.com/article-images/jaywon-to-release-new-this-year-video-on-dec-31.jpg",
-          "language": "en"
-        },
-        {
-          "title": "U.S. stock futures slide: Cuba bombing hurts airline shares as Trump complains about lack of support",
-          "description": "The negativity in America contrasted with global markets. Europe was broadly up in early trading. In Asia, markets in South Korea, Japan and China all rose.",
-          "url": "https://fortune.com/2026/12/29/stock-futures-cuba-airline-shares-trump-macron/",
-          "source": {
-            "name": "Fortune"
-          },
-          "publishedAt": "2026-12-29T11:04:00Z",
-          "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2312021289.jpg?resize=1200,600",
-          "language": "en"
-        },
-        {
-          "title": "NASA Is Monitoring a Vast, Growing Anomaly in Earth's Magnetic Field",
-          "description": "For years, NASA has monitored a strange anomaly in Earth's magnetic field: a giant region of lower magnetic intensity in the skies, stretching out between South America and southwest Africa.",
-          "url": "https://www.sciencealert.com/nasa-is-monitoring-a-vast-growing-anomaly-in-earths-magnetic-field",
-          "source": {
-            "name": "ScienceAlert"
-          },
-          "publishedAt": "2026-12-29T11:03:45Z",
-          "image": "https://www.sciencealert.com/images/2026/12/Anomaly-in-Earth-magnetic-field-being-tracked-by-NASA-1200x675.png",
-          "language": "en"
-        },
-        {
-          "title": "Canada Lists 65 Occupations Selected for French",
-          "description": "Ontario issued 105 invitations to apply for permanent residence to French-speaking foreign nationals already living in Canada on work or study permits",
-          "url": "https://yen.com.gh/world/318203-3-canadas-ontario-lists-65-occupations-selected-french-speaking-permanent-residency-applicants/",
-          "source": {
-            "name": "Yen News"
-          },
-          "publishedAt": "2026-12-29T11:01:55Z",
-          "image": "https://cdn.yen.com.gh/images/1200x675/220c1edf602f8d9d.jpeg?v=1",
+          "publishedAt": "2026-12-29T17:09:57Z",
+          "image": "https://ichef.bbci.co.uk/news/1024/branded_news/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
           "language": "en"
         }
       ]
